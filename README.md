@@ -14,6 +14,7 @@ scipy==1.7.3
 seaborn==0.12.2
 networkx==2.6.3
 ```
+The code has been tested on the same version. Using `pip` to install all the dependencies normally takes no more than 5 minutes.
 
 ## Figure 1
 ```
