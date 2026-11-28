@@ -1,0 +1,512 @@
+shock,city,cat,centrality,seg_increase,mob_reduction
+HurricaneEta,Miami,Activities Related to Credit Intermediation,0.1084322450069387,0.25513454971850125,0.1196852285645698
+HurricaneEta,Miami,"Administration of Public Programs, Space Research, National Security and International Affairs",0.1045502850819568,0.16911444119778338,0.2032126260536773
+HurricaneEta,Miami,Administrative and Support Services,0.1075876659919294,0.27685617787024364,0.1333057729634415
+HurricaneEta,Miami,"Advertising, Public Relations, and Other Services",0.1155771763539691,0.19221515868140296,0.1282321878480108
+HurricaneEta,Miami,Automobile Dealers,0.1321173031155797,0.24036574610820827,0.1121228307111089
+HurricaneEta,Miami,"Automotive Parts, Accessories, and Tire Stores",0.1293744502248004,0.17428362398469555,0.122256946121659
+HurricaneEta,Miami,Automotive Repair and Maintenance,0.1257893020382222,0.23881621347121845,0.1365426502468278
+HurricaneEta,Miami,"Beer, Wine, and Distilled Alcoholic Beverage Supplies",0.1065035996925109,0.436675984882037,0.2141368676407807
+HurricaneEta,Miami,"Beer, Wine, and Liquor Stores",0.1191200749770041,0.19373603226932112,0.0858008696193541
+HurricaneEta,Miami,Book Stores and News Dealers,0.1167410602418606,0.2491890167381514,0.15216296360596
+HurricaneEta,Miami,Child Day Care Services,0.120192187244746,0.18394634117586403,0.1390351731019545
+HurricaneEta,Miami,Clothing and Shoe Stores,0.136321755631646,0.17043393054486874,0.0183724785650382
+HurricaneEta,Miami,"Community Food and Housing, and Emergency and Other Relief Services",0.0904266480267505,0.024367776588890652,0.0612910355781842
+HurricaneEta,Miami,"Construction, Utilities and Waste Management",0.141463360462519,0.2156358172289873,0.0512529282561927
+HurricaneEta,Miami,Continuing Care Retirement Communities and Other Residential Care Facilities,0.1024259289175215,0.1753862627078167,0.2075005970386855
+HurricaneEta,Miami,"Data Processing, Hosting, and Related Services",0.1050205596783443,0.2798754558780308,0.2367368775408784
+HurricaneEta,Miami,Depository Credit Intermediation,0.1214683562353779,0.2148222296622401,0.1137857503141303
+HurricaneEta,Miami,Drinking Places (Alcoholic Beverages),0.1211519520587581,0.21987975192489362,0.1423920381967451
+HurricaneEta,Miami,Electronic and Precision Equipment Repair and Maintenance,0.1084414845312279,0.16571189537730574,0.0590897846677721
+HurricaneEta,Miami,Electronics and Appliance Stores,0.1255947463032142,0.23829280964985528,0.04689635380897
+HurricaneEta,Miami,Elementary and Secondary Schools,0.1361543055289619,0.15680323797443624,0.2130292571314687
+HurricaneEta,Miami,"Florists, Lawn and Garden Equipment and Supplies Stores",0.1277601665200913,0.24507317511583399,0.1048776376399354
+HurricaneEta,Miami,Furniture and Home Furnishing Stores,0.1370485400523414,0.20219458945635416,0.0901983936079819
+HurricaneEta,Miami,Gasoline Stations,0.1424496955941523,0.12462892161631393,0.0983184383971119
+HurricaneEta,Miami,General Medical and Surgical Hospitals,0.1279266499744528,0.14049595185642189,0.1272510661010651
+HurricaneEta,Miami,General Merchandise Stores,0.1431983462224748,0.0695545309706741,0.0157186722477775
+HurricaneEta,Miami,Grocery Stores,0.1435968254323967,0.11837174115582857,0.0724706477674748
+HurricaneEta,Miami,Grocery and Farm Product Raw Material Supplies,0.1127022519896471,0.18328363458779484,0.1179281545077099
+HurricaneEta,Miami,Health and Personal Care Stores,0.1440851322744652,0.16119395421760832,0.071543946699106
+HurricaneEta,Miami,Heavy Industries,0.1159130650887662,0.24949543662587279,0.1183501702707051
+HurricaneEta,Miami,Individual and Family Services,0.1051132479229791,0.10885384624123094,0.0801694571687791
+HurricaneEta,Miami,"Insurance, Funds, and Trusts",0.1172644134465471,0.1485702952818038,0.1227800117557896
+HurricaneEta,Miami,"Jewelry, Luggage, and Leather Goods Stores",0.1213873576341377,0.20874894049315298,0.1008751978148286
+HurricaneEta,Miami,"Junior Colleges, Colleges, Universities, and Professional Schools",0.1195621521836927,0.20544984516337253,0.2535393527881771
+HurricaneEta,Miami,"Justice, Public Order, Executive, Legislative, and Other General Government Support",0.1112626398671425,0.18409548593525124,0.1240501534583108
+HurricaneEta,Miami,Legal and Accounting Services,0.110263783457588,0.21501637545886942,0.1214707814394376
+HurricaneEta,Miami,Lessors of Real Estate,0.1443486082997535,0.062057662037733184,0.0484412104814181
+HurricaneEta,Miami,Light Industries,0.1203954889453072,0.1996990886089899,0.1083095728914414
+HurricaneEta,Miami,Management of Companies and Enterprises,0.1063802146415123,0.28732503107851515,0.2505108218485394
+HurricaneEta,Miami,"Management, Scientific, Technical, and Design Services",0.1116447351836168,0.2255599318403959,0.1205668693861627
+HurricaneEta,Miami,Medical and Diagnostic Laboratories,0.1120211244556101,0.2480012842462462,0.1709910802126556
+HurricaneEta,Miami,Nondepository Credit Intermediation,0.0984895545747155,0.1749501752506201,0.2650217648594353
+HurricaneEta,Miami,Nursing Care Facilities (Skilled Nursing Facilities),0.1033523108392434,0.15447246556125188,0.1297905410751361
+HurricaneEta,Miami,"Office Supplies, Stationery, and Gift Stores",0.1347049146753151,0.18826816487540993,0.2018328252047596
+HurricaneEta,Miami,Offices of Dentists,0.1272250952174125,0.16230322389269955,0.1180725571059039
+HurricaneEta,Miami,Offices of Other Health Practitioners,0.1327099172917361,0.2171195729657051,0.1312090920327525
+HurricaneEta,Miami,Offices of Physicians,0.1290341169032623,0.1966436418441792,0.1442754626005798
+HurricaneEta,Miami,Other Information Services,0.1221358614750787,0.2670888902886825,0.5887619094329891
+HurricaneEta,Miami,"Outpatient Care Centers, Home Health Care Services, and Other Ambulatory Health Care Services",0.1245909057850062,0.24000133060169926,0.1248896106826306
+HurricaneEta,Miami,"Parks, Recreational Camps, Museums, Historical Sites, and Similar Institutions",0.1359392568203198,0.18809378166135018,0.0556985081643279
+HurricaneEta,Miami,Performing Arts Companies and Motion Picture Theaters,0.1187656522248476,0.17465594732274933,0.1366558335629895
+HurricaneEta,Miami,Personal and Household Goods Repair and Maintenance,0.1083143914101629,0.26501984059628203,0.0981562771845105
+HurricaneEta,Miami,Personal and Laundry Services,0.1360675817342095,0.18047317547621192,0.1117083355113799
+HurricaneEta,Miami,"Real Estate Agents and Brokers, and Rental and Leasing Services",0.1199216399473891,0.21118478470091095,0.1188991368147867
+HurricaneEta,Miami,"Religious, Grantmaking, Civic, Professional, and Similar Organizations",0.1285013780794524,0.17120255457104744,0.0827816285501281
+HurricaneEta,Miami,Restaurants and Other Eating Places,0.1513612570184653,0.1666726377182764,0.0827471041848774
+HurricaneEta,Miami,"Securities, Commodity Contracts, and Other Financial Investments and Related Activities",0.1126582473579659,0.13925265744291082,0.0879891062315921
+HurricaneEta,Miami,"Sound Recording Industries, Broadcasting (except Internet) and Telecommunications",0.114857118865958,0.1535152791631979,0.0485546565578759
+HurricaneEta,Miami,Specialty Food Stores,0.1240282201405409,0.19634215867965638,0.0959851567813033
+HurricaneEta,Miami,Specialty Hospitals,0.1102365466936195,0.2868489204240565,0.1735590547012818
+HurricaneEta,Miami,"Spectator Sports, Sports Facilities, and Other Recreation Industries",0.1353039541368791,0.16406894148359916,0.0883609138017748
+HurricaneEta,Miami,"Sporting Goods, Hobby, and Musical Instrument Stores",0.1420616237459293,0.1975551636038126,0.0327241780263986
+HurricaneEta,Miami,Technical and Trade Schools,0.1201275466192395,0.1961944873734134,0.1651289167955167
+HurricaneEta,Miami,Transportation and Warehousing,0.1301287071641544,0.18335768682115214,0.0827170415199149
+HurricaneEta,Miami,"Traveler Arrangement, Reservation and Accommodation",0.1230504433223971,0.20480548911102878,0.1132808141823036
+HurricaneEta,Miami,Used Merchandise Stores and Other Miscellaneous Store Retailers,0.1438054448071176,0.20538814636676178,0.095560781209905
+HurricaneEta,Tampa,Activities Related to Credit Intermediation,0.1060871481241985,0.09976933989220765,0.0492634572269013
+HurricaneEta,Tampa,"Administration of Public Programs, Space Research, National Security and International Affairs",0.1115985447962751,0.22959426166413877,0.2667959529210542
+HurricaneEta,Tampa,Administrative and Support Services,0.1046612480174331,0.11806635895797073,0.1818122408310608
+HurricaneEta,Tampa,"Advertising, Public Relations, and Other Services",0.1171609162817055,0.16872661480330836,0.1528086657302459
+HurricaneEta,Tampa,Automobile Dealers,0.1335370470689514,0.2595291385008656,0.1548207898897041
+HurricaneEta,Tampa,"Automotive Parts, Accessories, and Tire Stores",0.1355462143068679,0.19781670411381702,0.10822690032037
+HurricaneEta,Tampa,Automotive Repair and Maintenance,0.1310228280214427,0.23443024195044315,0.1723918244969386
+HurricaneEta,Tampa,"Beer, Wine, and Distilled Alcoholic Beverage Supplies",0.1144117031101503,0.3340891015910471,0.2038109834086817
+HurricaneEta,Tampa,"Beer, Wine, and Liquor Stores",0.1198871423388718,0.14050889090951543,0.0880219145110712
+HurricaneEta,Tampa,Book Stores and News Dealers,0.1087067728960903,0.17224752249142392,0.1361551568878445
+HurricaneEta,Tampa,Child Day Care Services,0.1225413439625012,0.154743786152559,0.1912284000702328
+HurricaneEta,Tampa,Clothing and Shoe Stores,0.1284038849671123,0.13811332067244142,-0.00523109577988
+HurricaneEta,Tampa,"Community Food and Housing, and Emergency and Other Relief Services",0.0930609139759989,0.18766596186610535,0.2184203292345077
+HurricaneEta,Tampa,"Construction, Utilities and Waste Management",0.1458548680528631,0.23194900067988725,0.0541930084917048
+HurricaneEta,Tampa,Continuing Care Retirement Communities and Other Residential Care Facilities,0.1081593247172153,0.02607206690738508,0.0478842186159429
+HurricaneEta,Tampa,"Data Processing, Hosting, and Related Services",0.111937530346502,0.41159122085048006,0.4670002351593238
+HurricaneEta,Tampa,Depository Credit Intermediation,0.1245842736586901,0.17159356573164644,0.1153060827495107
+HurricaneEta,Tampa,Drinking Places (Alcoholic Beverages),0.1284299666183764,0.20994833036152347,0.1392533514121214
+HurricaneEta,Tampa,Electronic and Precision Equipment Repair and Maintenance,0.1045903752778647,0.3377168352522405,0.1503246977638836
+HurricaneEta,Tampa,Electronics and Appliance Stores,0.1307230789784486,0.23519241823809092,0.0110913867568066
+HurricaneEta,Tampa,Elementary and Secondary Schools,0.13683736033207,0.19271530207391027,0.3001256487200499
+HurricaneEta,Tampa,"Florists, Lawn and Garden Equipment and Supplies Stores",0.1234037316902786,0.20113922506237653,0.1267031687094142
+HurricaneEta,Tampa,Furniture and Home Furnishing Stores,0.1369768832496623,0.2268625612380751,0.0408202143736225
+HurricaneEta,Tampa,Gasoline Stations,0.1405237150444755,0.11561857599460353,0.1197022209016717
+HurricaneEta,Tampa,General Medical and Surgical Hospitals,0.1281577684735662,0.21038798803966752,0.1225192533274126
+HurricaneEta,Tampa,General Merchandise Stores,0.1424244867279341,0.057847981562874656,0.0217271491181304
+HurricaneEta,Tampa,Grocery Stores,0.1416408576666386,0.15227543751615027,0.0981521171361298
+HurricaneEta,Tampa,Grocery and Farm Product Raw Material Supplies,0.1103210092043555,0.2411070929353616,0.108656061224129
+HurricaneEta,Tampa,Health and Personal Care Stores,0.1445343716347949,0.16967915454378182,0.0960828299206458
+HurricaneEta,Tampa,Heavy Industries,0.1117865055956456,0.26181681537845364,0.1949597369280788
+HurricaneEta,Tampa,Individual and Family Services,0.11861212287375,0.13243744654852838,0.2352843379645115
+HurricaneEta,Tampa,"Insurance, Funds, and Trusts",0.1138670712933671,0.2195071389841381,0.1720467245060131
+HurricaneEta,Tampa,"Jewelry, Luggage, and Leather Goods Stores",0.1233790724223992,0.15527840511547833,0.0685520073032315
+HurricaneEta,Tampa,"Junior Colleges, Colleges, Universities, and Professional Schools",0.10765651288486,0.253715273644115,0.246214713153513
+HurricaneEta,Tampa,"Justice, Public Order, Executive, Legislative, and Other General Government Support",0.1155314365499899,0.11463934292411407,0.1149706963434437
+HurricaneEta,Tampa,Legal and Accounting Services,0.1031152797177308,0.17093145968971413,0.1518924958963983
+HurricaneEta,Tampa,Lessors of Real Estate,0.144932494944523,0.0877725279580764,0.0535884975735929
+HurricaneEta,Tampa,Light Industries,0.1192196407960502,0.2060075262870458,0.1410992457446353
+HurricaneEta,Tampa,Management of Companies and Enterprises,0.1000117552836116,0.3008454500061808,0.1304015138606254
+HurricaneEta,Tampa,"Management, Scientific, Technical, and Design Services",0.1070282364107505,0.28276080299948914,0.1972726889666699
+HurricaneEta,Tampa,Medical and Diagnostic Laboratories,0.1148337371275712,0.4191201404727803,0.1867785672082313
+HurricaneEta,Tampa,Nondepository Credit Intermediation,0.104001319967562,0.4148265103786695,0.1743583469578536
+HurricaneEta,Tampa,Nursing Care Facilities (Skilled Nursing Facilities),0.1051925383501601,0.22009863352728498,0.0872603616439859
+HurricaneEta,Tampa,"Office Supplies, Stationery, and Gift Stores",0.1299008019426138,0.1784101229397631,0.2354081979680255
+HurricaneEta,Tampa,Offices of Dentists,0.1297375421275763,0.1933984027408112,0.1470358874631766
+HurricaneEta,Tampa,Offices of Other Health Practitioners,0.1315720655888191,0.22564577221305993,0.1432834375193348
+HurricaneEta,Tampa,Offices of Physicians,0.1341403197829691,0.20506789271993386,0.1419225506825842
+HurricaneEta,Tampa,Other Information Services,0.1171273724098299,0.43884358408228885,0.5999577298090251
+HurricaneEta,Tampa,"Outpatient Care Centers, Home Health Care Services, and Other Ambulatory Health Care Services",0.1273923511384848,0.20548388146932917,0.1312725652285244
+HurricaneEta,Tampa,"Parks, Recreational Camps, Museums, Historical Sites, and Similar Institutions",0.1365094239149291,0.21459564596695757,0.0933333375232432
+HurricaneEta,Tampa,Performing Arts Companies and Motion Picture Theaters,0.1173854716306777,0.09334972179241999,0.1687080915908756
+HurricaneEta,Tampa,Personal and Household Goods Repair and Maintenance,0.1109817686973724,0.0942397210241659,0.1154061905849279
+HurricaneEta,Tampa,Personal and Laundry Services,0.1327995829206399,0.2049658889943681,0.1588846064767448
+HurricaneEta,Tampa,"Real Estate Agents and Brokers, and Rental and Leasing Services",0.120835998854107,0.12625378240261367,0.1570689904426645
+HurricaneEta,Tampa,"Religious, Grantmaking, Civic, Professional, and Similar Organizations",0.1268342962957501,0.1525179334576385,0.1234594211306004
+HurricaneEta,Tampa,Restaurants and Other Eating Places,0.1491989701995184,0.17501961943755404,0.1043183226532963
+HurricaneEta,Tampa,"Securities, Commodity Contracts, and Other Financial Investments and Related Activities",0.1079918708969445,0.15181383432275347,0.0342514866781737
+HurricaneEta,Tampa,"Sound Recording Industries, Broadcasting (except Internet) and Telecommunications",0.1134356288738333,0.2422397936541996,0.0782010582792673
+HurricaneEta,Tampa,Specialty Food Stores,0.1179199846350444,0.32574651438635127,0.171864289405342
+HurricaneEta,Tampa,Specialty Hospitals,0.1150675795831056,0.23969789845007494,0.1483348593057676
+HurricaneEta,Tampa,"Spectator Sports, Sports Facilities, and Other Recreation Industries",0.1334047018415513,0.19139367050854614,0.1126329681562035
+HurricaneEta,Tampa,"Sporting Goods, Hobby, and Musical Instrument Stores",0.1389952781584467,0.1735091048967005,0.0319219225920339
+HurricaneEta,Tampa,Technical and Trade Schools,0.1184241237661169,0.25207931927257415,0.1548400476025935
+HurricaneEta,Tampa,Transportation and Warehousing,0.1174835141739114,0.27930474768191654,0.1602308719559751
+HurricaneEta,Tampa,"Traveler Arrangement, Reservation and Accommodation",0.1257716215397309,0.2713607298464923,0.120439651981128
+HurricaneEta,Tampa,Used Merchandise Stores and Other Miscellaneous Store Retailers,0.1489131354447328,0.21188054935678124,0.1140183805882093
+HurricaneEta,Cape Coral,Activities Related to Credit Intermediation,0.1115149168440751,0.44034090909090917,0.2023983680655653
+HurricaneEta,Cape Coral,"Administration of Public Programs, Space Research, National Security and International Affairs",0.1227180160615877,0.35720484738632363,0.2161695280009687
+HurricaneEta,Cape Coral,"Advertising, Public Relations, and Other Services",0.1133554391378593,0.3584347409317807,0.2096103530361824
+HurricaneEta,Cape Coral,Automobile Dealers,0.1355196217028802,0.2791889870600347,0.1798173818360387
+HurricaneEta,Cape Coral,"Automotive Parts, Accessories, and Tire Stores",0.1412270213397575,0.26736146977932024,0.0938114663016728
+HurricaneEta,Cape Coral,Automotive Repair and Maintenance,0.124991693902386,0.2523045139512426,0.1106282882961774
+HurricaneEta,Cape Coral,"Beer, Wine, and Distilled Alcoholic Beverage Supplies",0.1128621490755477,0.3746798944445771,0.1707096789848971
+HurricaneEta,Cape Coral,"Beer, Wine, and Liquor Stores",0.1137349816643857,0.18529379486415629,0.0345859214783224
+HurricaneEta,Cape Coral,Book Stores and News Dealers,0.1176326726545975,0.2568338280724258,0.0485389835507893
+HurricaneEta,Cape Coral,Child Day Care Services,0.122512204688033,0.26596545666958515,0.1117326032499906
+HurricaneEta,Cape Coral,Clothing and Shoe Stores,0.1309103882674674,0.15645239250407972,0.081128733647733
+HurricaneEta,Cape Coral,"Construction, Utilities and Waste Management",0.1421080312629333,0.2055377600014206,0.0863729885465069
+HurricaneEta,Cape Coral,Continuing Care Retirement Communities and Other Residential Care Facilities,0.1079709806353998,0.15812578992593254,0.0235418602334649
+HurricaneEta,Cape Coral,Depository Credit Intermediation,0.1272178753427418,0.17350472979008216,0.1506518153747501
+HurricaneEta,Cape Coral,Drinking Places (Alcoholic Beverages),0.1271908868227023,0.15094531479162965,0.1280091823320868
+HurricaneEta,Cape Coral,Electronic and Precision Equipment Repair and Maintenance,0.1162137339788716,0.2612660673868673,0.0891001576679415
+HurricaneEta,Cape Coral,Electronics and Appliance Stores,0.1272141905565028,0.27717978023668854,0.0793398376631352
+HurricaneEta,Cape Coral,Elementary and Secondary Schools,0.1381139497700811,0.13862802402746158,0.1963028555006579
+HurricaneEta,Cape Coral,"Florists, Lawn and Garden Equipment and Supplies Stores",0.1271535615399059,0.21331809303738922,0.158693399693016
+HurricaneEta,Cape Coral,Furniture and Home Furnishing Stores,0.1317083192529648,0.253422872327443,0.114394785082563
+HurricaneEta,Cape Coral,Gasoline Stations,0.1453514943821642,0.18914246650136157,0.0863518858312739
+HurricaneEta,Cape Coral,General Medical and Surgical Hospitals,0.1386061354697816,0.09794331061747436,0.1507750231025947
+HurricaneEta,Cape Coral,General Merchandise Stores,0.1423989846238557,0.09530760030503946,-0.0051429674053189
+HurricaneEta,Cape Coral,Grocery Stores,0.1420536445732376,0.16036373156686154,0.0895158958918957
+HurricaneEta,Cape Coral,Grocery and Farm Product Raw Material Supplies,0.1151125561998241,0.32128972435366876,0.0982188244744341
+HurricaneEta,Cape Coral,Health and Personal Care Stores,0.1451145652682854,0.1451791278783719,0.069291443433075
+HurricaneEta,Cape Coral,Heavy Industries,0.1124242079084026,0.5576429985493847,0.0227862234689766
+HurricaneEta,Cape Coral,Individual and Family Services,0.1001536059876261,0.16417310365829202,0.1183655486467371
+HurricaneEta,Cape Coral,"Insurance, Funds, and Trusts",0.1115434828791368,0.21353369240498676,0.1620920684821958
+HurricaneEta,Cape Coral,"Jewelry, Luggage, and Leather Goods Stores",0.1324925373413884,0.19588090315996023,0.0084186779962517
+HurricaneEta,Cape Coral,"Justice, Public Order, Executive, Legislative, and Other General Government Support",0.1195389097009451,0.24779746310217954,0.2606045580730502
+HurricaneEta,Cape Coral,Legal and Accounting Services,0.1048471908599087,0.24034461240160798,0.2885684274586738
+HurricaneEta,Cape Coral,Lessors of Real Estate,0.150502672933535,0.07623777545063548,0.0365431757207476
+HurricaneEta,Cape Coral,Light Industries,0.1222488643385728,0.28585050934111345,0.1545144633324794
+HurricaneEta,Cape Coral,Management of Companies and Enterprises,0.1102129776444043,0.21324917772411728,0.1461894823695492
+HurricaneEta,Cape Coral,"Management, Scientific, Technical, and Design Services",0.1076143967669668,0.1288034196688043,0.1124795830845305
+HurricaneEta,Cape Coral,Medical and Diagnostic Laboratories,0.107983884258464,0.4509003651163123,0.2791691535565523
+HurricaneEta,Cape Coral,Nursing Care Facilities (Skilled Nursing Facilities),0.1130645910558631,0.6170619494733582,0.2596810761884939
+HurricaneEta,Cape Coral,"Office Supplies, Stationery, and Gift Stores",0.1294463405544565,0.10280640827274069,0.1897538712502181
+HurricaneEta,Cape Coral,Offices of Dentists,0.122566029246917,0.23891518336454495,0.1216290737026309
+HurricaneEta,Cape Coral,Offices of Other Health Practitioners,0.1254373555292387,0.18767135401030713,0.0238014389003704
+HurricaneEta,Cape Coral,Offices of Physicians,0.1377903727740449,0.24555620064312061,0.1279617797309307
+HurricaneEta,Cape Coral,Other Information Services,0.1198411337515327,0.4461762530937066,0.480283593301354
+HurricaneEta,Cape Coral,"Outpatient Care Centers, Home Health Care Services, and Other Ambulatory Health Care Services",0.1295229454033088,0.2696050139716074,0.1044747305239397
+HurricaneEta,Cape Coral,"Parks, Recreational Camps, Museums, Historical Sites, and Similar Institutions",0.1403094796409752,0.23537662359863426,0.1217168503868801
+HurricaneEta,Cape Coral,Performing Arts Companies and Motion Picture Theaters,0.1096897217721102,0.3159596389483715,-0.0494721845955665
+HurricaneEta,Cape Coral,Personal and Household Goods Repair and Maintenance,0.1122769735156784,0.14657824059997973,0.217757038588224
+HurricaneEta,Cape Coral,Personal and Laundry Services,0.1286108171717309,0.16981340658268623,0.1541882836357368
+HurricaneEta,Cape Coral,"Real Estate Agents and Brokers, and Rental and Leasing Services",0.1248018746014928,0.2261038457201564,0.1218092951612889
+HurricaneEta,Cape Coral,"Religious, Grantmaking, Civic, Professional, and Similar Organizations",0.1337957926175806,0.1442796241623717,0.0646107307305311
+HurricaneEta,Cape Coral,Restaurants and Other Eating Places,0.1491164326416353,0.16339488774673314,0.0897701479965563
+HurricaneEta,Cape Coral,"Securities, Commodity Contracts, and Other Financial Investments and Related Activities",0.1027410520716278,0.1665523240570145,0.0868423872965686
+HurricaneEta,Cape Coral,"Sound Recording Industries, Broadcasting (except Internet) and Telecommunications",0.1151584680171397,0.08525133005425695,-0.0005932229987736
+HurricaneEta,Cape Coral,Specialty Food Stores,0.1221241941386719,0.18764848695993142,0.17265559766377
+HurricaneEta,Cape Coral,Specialty Hospitals,0.12289503190452,0.1690178053367262,0.1002432150593402
+HurricaneEta,Cape Coral,"Spectator Sports, Sports Facilities, and Other Recreation Industries",0.1275410839225252,0.21297229969828674,0.0569205010857426
+HurricaneEta,Cape Coral,"Sporting Goods, Hobby, and Musical Instrument Stores",0.1359665228664768,0.19597232072868023,-0.0064363639061706
+HurricaneEta,Cape Coral,Technical and Trade Schools,0.1141909289977602,0.049882467834598876,0.0147088034556072
+HurricaneEta,Cape Coral,Transportation and Warehousing,0.1240404476457545,0.14691829290903768,0.0216620428812366
+HurricaneEta,Cape Coral,"Traveler Arrangement, Reservation and Accommodation",0.1187759960456739,0.3043633673045653,0.2295505774606729
+HurricaneEta,Cape Coral,Used Merchandise Stores and Other Miscellaneous Store Retailers,0.1449949121881791,0.20833341915646725,0.0852317998738939
+HurricaneEta,Sarasota,"Administration of Public Programs, Space Research, National Security and International Affairs",0.1098966045980922,0.5780671417052332,0.3157668864171183
+HurricaneEta,Sarasota,"Advertising, Public Relations, and Other Services",0.1174365032559635,0.2870617560480191,0.2613543998147459
+HurricaneEta,Sarasota,Automobile Dealers,0.1366335942116141,0.295508301958224,0.0224680151662824
+HurricaneEta,Sarasota,"Automotive Parts, Accessories, and Tire Stores",0.1369050326609349,0.2214619918236239,0.1498043765417852
+HurricaneEta,Sarasota,Automotive Repair and Maintenance,0.120199558853221,0.25723945380607316,0.1890022140963117
+HurricaneEta,Sarasota,"Beer, Wine, and Distilled Alcoholic Beverage Supplies",0.1207948119391488,0.14407904538767777,0.1914132585606527
+HurricaneEta,Sarasota,"Beer, Wine, and Liquor Stores",0.128256027634905,0.1314325465683472,0.0809406854234117
+HurricaneEta,Sarasota,Book Stores and News Dealers,0.1201589398637516,0.18766914905891138,0.0044426482420175
+HurricaneEta,Sarasota,Child Day Care Services,0.1295195978184771,0.076096483526674,0.1328071101873743
+HurricaneEta,Sarasota,Clothing and Shoe Stores,0.1314976341834823,0.20831283117782812,-0.0383378429049924
+HurricaneEta,Sarasota,"Construction, Utilities and Waste Management",0.1385635667800751,0.24297568921612958,0.0996571911165926
+HurricaneEta,Sarasota,Continuing Care Retirement Communities and Other Residential Care Facilities,0.1126694519697891,0.07076765034098914,-0.0291483700492873
+HurricaneEta,Sarasota,Depository Credit Intermediation,0.130458925194858,0.3466038424086533,0.1385813128180954
+HurricaneEta,Sarasota,Drinking Places (Alcoholic Beverages),0.1286507729320013,0.41318013637890594,0.1402796258152595
+HurricaneEta,Sarasota,Electronic and Precision Equipment Repair and Maintenance,0.1130201139411348,0.11281501870258434,0.1925383411546682
+HurricaneEta,Sarasota,Electronics and Appliance Stores,0.127763365100579,0.32186872043896964,0.1536481113983853
+HurricaneEta,Sarasota,Elementary and Secondary Schools,0.1349018881411748,0.13824112339499836,0.2661695564479601
+HurricaneEta,Sarasota,"Florists, Lawn and Garden Equipment and Supplies Stores",0.1281964219874889,0.20268616046478766,0.1726027472452309
+HurricaneEta,Sarasota,Furniture and Home Furnishing Stores,0.1280688385931742,0.10761721116664409,0.0641792651666892
+HurricaneEta,Sarasota,Gasoline Stations,0.1426913732961804,0.09475635543802587,0.1442080441510744
+HurricaneEta,Sarasota,General Medical and Surgical Hospitals,0.1297195564751532,0.053981776174475055,0.1420419420357524
+HurricaneEta,Sarasota,General Merchandise Stores,0.1432747410995135,0.061795931469337914,0.0212088894218307
+HurricaneEta,Sarasota,Grocery Stores,0.1437473194398867,0.14891848771827787,0.074670584488328
+HurricaneEta,Sarasota,Grocery and Farm Product Raw Material Supplies,0.1094314232010216,0.09966534790659046,-0.0933625705620855
+HurricaneEta,Sarasota,Health and Personal Care Stores,0.1404598558970587,0.1883135319238024,0.0744389523491275
+HurricaneEta,Sarasota,Heavy Industries,0.1134435917135365,0.25773777634509765,-0.0348220357502906
+HurricaneEta,Sarasota,Individual and Family Services,0.1061017954742558,0.3030451099436085,0.1453384795181772
+HurricaneEta,Sarasota,"Insurance, Funds, and Trusts",0.1112742243389436,0.18980786171473635,0.0155642789160646
+HurricaneEta,Sarasota,"Jewelry, Luggage, and Leather Goods Stores",0.1208282595772081,0.33018828318292287,0.1391861242377443
+HurricaneEta,Sarasota,"Junior Colleges, Colleges, Universities, and Professional Schools",0.1199828534490556,-0.03686753931791611,0.1775487105170853
+HurricaneEta,Sarasota,"Justice, Public Order, Executive, Legislative, and Other General Government Support",0.11506036565924,0.11465862279219427,0.0142008860062387
+HurricaneEta,Sarasota,Legal and Accounting Services,0.1062736940795056,0.024388268124882515,0.14820694459399
+HurricaneEta,Sarasota,Lessors of Real Estate,0.1437482924696724,0.07931544694066446,0.0490355255118547
+HurricaneEta,Sarasota,Light Industries,0.1182400132103238,0.2553863800026643,0.1598582862125708
+HurricaneEta,Sarasota,Management of Companies and Enterprises,0.1238992712762172,0.37648503907604486,0.1441411435271203
+HurricaneEta,Sarasota,"Management, Scientific, Technical, and Design Services",0.099661367910048,0.2416863544611735,0.0696195703160093
+HurricaneEta,Sarasota,Medical and Diagnostic Laboratories,0.1132694902718238,0.27169025242727995,0.1153770134953478
+HurricaneEta,Sarasota,Nursing Care Facilities (Skilled Nursing Facilities),0.1157021722563998,0.39962026319285554,0.1749556867365739
+HurricaneEta,Sarasota,"Office Supplies, Stationery, and Gift Stores",0.1254360263811061,0.2370067546241691,0.1873112943439346
+HurricaneEta,Sarasota,Offices of Dentists,0.1281394895471032,0.222920545363821,0.192780553724022
+HurricaneEta,Sarasota,Offices of Other Health Practitioners,0.1329251556325786,0.21204016848358279,0.1507422031776864
+HurricaneEta,Sarasota,Offices of Physicians,0.1317814913262948,0.2735146561396154,0.2151228068643292
+HurricaneEta,Sarasota,Other Information Services,0.1064082106021279,0.4228756447137869,0.4828759807075153
+HurricaneEta,Sarasota,"Outpatient Care Centers, Home Health Care Services, and Other Ambulatory Health Care Services",0.125793353712334,0.25124085313267086,0.1630372573835609
+HurricaneEta,Sarasota,"Parks, Recreational Camps, Museums, Historical Sites, and Similar Institutions",0.1275911417187963,0.17677843656431388,0.1117524380125335
+HurricaneEta,Sarasota,Performing Arts Companies and Motion Picture Theaters,0.0836410514238253,0.03434687387226453,0.2298897940351287
+HurricaneEta,Sarasota,Personal and Household Goods Repair and Maintenance,0.1078177530928555,0.36614242179682954,0.0462545088702761
+HurricaneEta,Sarasota,Personal and Laundry Services,0.130251284288344,0.09987558352173642,0.1065528229642153
+HurricaneEta,Sarasota,"Real Estate Agents and Brokers, and Rental and Leasing Services",0.1277295132395726,0.22442329053615667,0.1420502421883866
+HurricaneEta,Sarasota,"Religious, Grantmaking, Civic, Professional, and Similar Organizations",0.1316897338734336,0.19920133768266637,0.0710528384551531
+HurricaneEta,Sarasota,Restaurants and Other Eating Places,0.144294194482646,0.17504666354767304,0.080117685098931
+HurricaneEta,Sarasota,"Securities, Commodity Contracts, and Other Financial Investments and Related Activities",0.1061211053436801,0.1458483583880633,0.313750504424819
+HurricaneEta,Sarasota,"Sound Recording Industries, Broadcasting (except Internet) and Telecommunications",0.1041755307136322,0.08499056305563531,-0.1512752521014736
+HurricaneEta,Sarasota,Specialty Food Stores,0.1157029728299594,0.24853073391144212,0.1402530946113702
+HurricaneEta,Sarasota,Specialty Hospitals,0.1202633406063145,0.2268500748366254,0.1760829663182114
+HurricaneEta,Sarasota,"Spectator Sports, Sports Facilities, and Other Recreation Industries",0.1317702205716998,0.13861369909449334,0.0744690559933
+HurricaneEta,Sarasota,"Sporting Goods, Hobby, and Musical Instrument Stores",0.1383028436652787,0.07227753818205658,0.0643691776049145
+HurricaneEta,Sarasota,Technical and Trade Schools,0.1189304288780739,0.19146508699128684,0.2017376867134208
+HurricaneEta,Sarasota,Transportation and Warehousing,0.1221063801667009,0.24820893754371579,0.1700475218568547
+HurricaneEta,Sarasota,"Traveler Arrangement, Reservation and Accommodation",0.1322982018124693,0.19398762562718436,0.0995827959253584
+HurricaneEta,Sarasota,Used Merchandise Stores and Other Miscellaneous Store Retailers,0.1451949671911249,0.186125122143368,0.1181637377712885
+CAWildfire,Los Angeles,Activities Related to Credit Intermediation,0.1113122339281748,0.11602534740088641,0.1079281844074552
+CAWildfire,Los Angeles,"Administration of Public Programs, Space Research, National Security and International Affairs",0.1144370989693377,0.13852139118341647,0.110671861539564
+CAWildfire,Los Angeles,Administrative and Support Services,0.110067058806088,0.10595093524182352,0.1181972566611744
+CAWildfire,Los Angeles,"Advertising, Public Relations, and Other Services",0.1147468497388858,0.16198598877810827,0.1371963102105891
+CAWildfire,Los Angeles,Automobile Dealers,0.1305383473531491,0.13441180789541368,0.0639873959572722
+CAWildfire,Los Angeles,"Automotive Parts, Accessories, and Tire Stores",0.1263758774633122,0.1404875739078579,0.0696247704572929
+CAWildfire,Los Angeles,Automotive Repair and Maintenance,0.127876723554201,0.13246095135561217,0.005541968390063
+CAWildfire,Los Angeles,"Beer, Wine, and Distilled Alcoholic Beverage Supplies",0.1092134177311958,0.13966191892642205,0.0993922105078663
+CAWildfire,Los Angeles,"Beer, Wine, and Liquor Stores",0.1201711226126325,0.09579191982379483,0.0402851677458681
+CAWildfire,Los Angeles,Book Stores and News Dealers,0.120702361770656,0.17293201138930217,0.131644512757631
+CAWildfire,Los Angeles,Child Day Care Services,0.1279678048230642,0.12512885579960817,0.1792675446610784
+CAWildfire,Los Angeles,Clothing and Shoe Stores,0.1319142825906109,0.12833741218491992,0.0271432690182632
+CAWildfire,Los Angeles,"Community Food and Housing, and Emergency and Other Relief Services",0.1086578276121147,0.15881585642149273,0.1363580842307302
+CAWildfire,Los Angeles,"Construction, Utilities and Waste Management",0.1322569470867565,0.12807950926389539,0.0210523257755379
+CAWildfire,Los Angeles,Continuing Care Retirement Communities and Other Residential Care Facilities,0.1122209705010197,0.088583252290508,0.0678623515356547
+CAWildfire,Los Angeles,"Data Processing, Hosting, and Related Services",0.1137830497560832,-0.011637509290841433,0.0039566661784878
+CAWildfire,Los Angeles,Depository Credit Intermediation,0.1153644443489441,0.13723487686301683,0.0830614288596805
+CAWildfire,Los Angeles,Drinking Places (Alcoholic Beverages),0.1252268754629594,0.13128006513130014,0.102166892438859
+CAWildfire,Los Angeles,Electronic and Precision Equipment Repair and Maintenance,0.1096788603680683,0.1492333325178253,0.1259291594989287
+CAWildfire,Los Angeles,Electronics and Appliance Stores,0.1273744719957028,0.14041965389735397,0.0294491599764268
+CAWildfire,Los Angeles,Elementary and Secondary Schools,0.1312431296949351,0.0888691183747564,0.2339779349142337
+CAWildfire,Los Angeles,"Florists, Lawn and Garden Equipment and Supplies Stores",0.1324060065887919,0.13426324522548527,0.0852311858768209
+CAWildfire,Los Angeles,Furniture and Home Furnishing Stores,0.1303046895760914,0.13422121423232006,0.0026730202296051
+CAWildfire,Los Angeles,Gasoline Stations,0.143462100172284,0.07967154927240185,0.1120867766368969
+CAWildfire,Los Angeles,General Medical and Surgical Hospitals,0.1307917387153545,0.12939544416913099,0.0469301569817898
+CAWildfire,Los Angeles,General Merchandise Stores,0.1437173095666703,0.06256933474568553,-0.0105608462279983
+CAWildfire,Los Angeles,Grocery Stores,0.1385956896643324,0.08888932478111133,0.0749695876623396
+CAWildfire,Los Angeles,Grocery and Farm Product Raw Material Supplies,0.1183607014757428,0.10581764372428114,0.0069729872579559
+CAWildfire,Los Angeles,Health and Personal Care Stores,0.141490708693568,0.10560363798917727,0.0714771292839656
+CAWildfire,Los Angeles,Heavy Industries,0.1166328140205694,0.1414335534306968,0.0554057284392297
+CAWildfire,Los Angeles,Individual and Family Services,0.1072226131755383,0.13656769618421466,0.2476568258690646
+CAWildfire,Los Angeles,"Insurance, Funds, and Trusts",0.1104595438240712,0.10528593836964999,0.0831328709408449
+CAWildfire,Los Angeles,"Jewelry, Luggage, and Leather Goods Stores",0.1222505605449491,0.11299955926441196,0.0338540350517214
+CAWildfire,Los Angeles,"Junior Colleges, Colleges, Universities, and Professional Schools",0.1226096053492168,0.07109162111925517,0.2462369882753995
+CAWildfire,Los Angeles,"Justice, Public Order, Executive, Legislative, and Other General Government Support",0.1148566318164311,0.08844303326201618,0.094884059298806
+CAWildfire,Los Angeles,Legal and Accounting Services,0.1125772663417473,0.1758229150830544,0.1377391980736758
+CAWildfire,Los Angeles,Lessors of Real Estate,0.1290652752030797,0.06089383983859098,0.0158291985499903
+CAWildfire,Los Angeles,Light Industries,0.1254027350845341,0.15635385493640822,0.0874949857500258
+CAWildfire,Los Angeles,Management of Companies and Enterprises,0.1094890595951733,0.18701258820505443,0.0508747643571879
+CAWildfire,Los Angeles,"Management, Scientific, Technical, and Design Services",0.1098074933365786,0.2348444799726584,0.1660336185069837
+CAWildfire,Los Angeles,Medical and Diagnostic Laboratories,0.109491560797343,0.077135953231438,0.1045257571805928
+CAWildfire,Los Angeles,Nondepository Credit Intermediation,0.1091272525188582,0.10874431626814329,0.0103687131961579
+CAWildfire,Los Angeles,Nursing Care Facilities (Skilled Nursing Facilities),0.1121904640195238,0.1701969389607462,0.0895037314108523
+CAWildfire,Los Angeles,"Office Supplies, Stationery, and Gift Stores",0.1321007190358682,0.11961508607224,-0.0045688074421743
+CAWildfire,Los Angeles,Offices of Dentists,0.1184586308344598,0.1324789050927569,0.1081781875276506
+CAWildfire,Los Angeles,Offices of Other Health Practitioners,0.1328401439445393,0.14616906224249437,0.0864959963619329
+CAWildfire,Los Angeles,Offices of Physicians,0.1226644737740809,0.13981953641256245,0.0743781440229385
+CAWildfire,Los Angeles,Other Information Services,0.1114394034881021,0.1333367819669833,0.1979227774885838
+CAWildfire,Los Angeles,"Outpatient Care Centers, Home Health Care Services, and Other Ambulatory Health Care Services",0.1221650535625576,0.13158381189430612,0.1006189693631768
+CAWildfire,Los Angeles,"Parks, Recreational Camps, Museums, Historical Sites, and Similar Institutions",0.1333584935871225,0.12920806379889366,0.1149008273354871
+CAWildfire,Los Angeles,Performing Arts Companies and Motion Picture Theaters,0.1201651434397572,0.1434614299527001,0.1802525683992541
+CAWildfire,Los Angeles,Personal and Household Goods Repair and Maintenance,0.115379819084853,0.1840927272322427,0.1407385446202723
+CAWildfire,Los Angeles,Personal and Laundry Services,0.1321907688798109,0.13874709283084624,0.0687575418629341
+CAWildfire,Los Angeles,"Real Estate Agents and Brokers, and Rental and Leasing Services",0.1224432304116431,0.14127555478567358,0.1360659759508891
+CAWildfire,Los Angeles,"Religious, Grantmaking, Civic, Professional, and Similar Organizations",0.1317784893686377,0.14033813046254207,0.1213462075909004
+CAWildfire,Los Angeles,Restaurants and Other Eating Places,0.1491466568373139,0.1098404379959424,0.0881232075255785
+CAWildfire,Los Angeles,"Securities, Commodity Contracts, and Other Financial Investments and Related Activities",0.1103666919621884,0.1757959099274793,0.0751765513532544
+CAWildfire,Los Angeles,"Sound Recording Industries, Broadcasting (except Internet) and Telecommunications",0.1152528321839268,0.11823667073811286,-0.0314966172052749
+CAWildfire,Los Angeles,Specialty Food Stores,0.1230237822298401,0.10439764522397066,0.1184858502864023
+CAWildfire,Los Angeles,Specialty Hospitals,0.1113736436336469,0.11522964287603402,-0.0351501855880147
+CAWildfire,Los Angeles,"Spectator Sports, Sports Facilities, and Other Recreation Industries",0.1283931323403401,0.12892833843701074,0.1268860483294793
+CAWildfire,Los Angeles,"Sporting Goods, Hobby, and Musical Instrument Stores",0.1388601795202253,0.1280061798978557,0.0443880247704229
+CAWildfire,Los Angeles,Technical and Trade Schools,0.1205637136218116,0.13621472773526083,0.1559445238602881
+CAWildfire,Los Angeles,Transportation and Warehousing,0.124797521594333,0.10571225195724611,0.045994921149473
+CAWildfire,Los Angeles,"Traveler Arrangement, Reservation and Accommodation",0.1253850744561206,0.13908496302038448,0.0739189781630094
+CAWildfire,Los Angeles,Used Merchandise Stores and Other Miscellaneous Store Retailers,0.1412891027499003,0.1377345561506704,0.0919548841863416
+CAWildfire,Oxnard,Activities Related to Credit Intermediation,0.1058138960011339,0.2631352864307409,0.0105760325937238
+CAWildfire,Oxnard,"Administration of Public Programs, Space Research, National Security and International Affairs",0.1088999749696841,0.09464056562242189,0.1546628097679242
+CAWildfire,Oxnard,"Advertising, Public Relations, and Other Services",0.1100294266200397,0.11984685545799209,0.0723588501642978
+CAWildfire,Oxnard,Automobile Dealers,0.1177422672478279,0.25992100996000056,0.0349467649143058
+CAWildfire,Oxnard,"Automotive Parts, Accessories, and Tire Stores",0.1236224022125299,0.17974198091554255,0.1168221707544111
+CAWildfire,Oxnard,Automotive Repair and Maintenance,0.1268138716982415,0.15091543729681117,0.1322834373372141
+CAWildfire,Oxnard,"Beer, Wine, and Distilled Alcoholic Beverage Supplies",0.1195279572695465,0.3590114749854274,0.0939292611067399
+CAWildfire,Oxnard,"Beer, Wine, and Liquor Stores",0.1059082132995542,0.08995604183289342,0.09508114984828
+CAWildfire,Oxnard,Book Stores and News Dealers,0.1285032911126046,0.1191663944123142,0.1619453141571541
+CAWildfire,Oxnard,Child Day Care Services,0.1173920798654982,0.1359945703395725,0.1953654418723185
+CAWildfire,Oxnard,Clothing and Shoe Stores,0.1294515297052024,0.019282366447251807,-0.0535717272038637
+CAWildfire,Oxnard,"Construction, Utilities and Waste Management",0.1510015882108698,0.10146281074578747,0.0238754740237051
+CAWildfire,Oxnard,Continuing Care Retirement Communities and Other Residential Care Facilities,0.1196093133796296,0.1572880817579262,-0.0025571493651923
+CAWildfire,Oxnard,Depository Credit Intermediation,0.114810427852566,0.1844612038831418,0.1111229154562505
+CAWildfire,Oxnard,Drinking Places (Alcoholic Beverages),0.1271704963897859,0.13049925920015779,0.1049106922772695
+CAWildfire,Oxnard,Electronic and Precision Equipment Repair and Maintenance,0.1173055043936349,0.07950410377491952,0.145459391882997
+CAWildfire,Oxnard,Electronics and Appliance Stores,0.1248553982607993,0.14252882475151474,0.0163511505329055
+CAWildfire,Oxnard,Elementary and Secondary Schools,0.1329081553579392,0.0762216766226962,0.3035284366734848
+CAWildfire,Oxnard,"Florists, Lawn and Garden Equipment and Supplies Stores",0.1136647832285232,0.08065885640329921,0.1670452200518009
+CAWildfire,Oxnard,Furniture and Home Furnishing Stores,0.1290201417588632,0.12452648897132829,-0.0245052073037813
+CAWildfire,Oxnard,Gasoline Stations,0.1506875717343503,0.11177881523345885,0.1305483915755559
+CAWildfire,Oxnard,General Medical and Surgical Hospitals,0.1191957555750743,-0.08455130468348832,0.0734735983711255
+CAWildfire,Oxnard,General Merchandise Stores,0.1392518697218367,0.0712564661473244,-0.0201734162606242
+CAWildfire,Oxnard,Grocery Stores,0.1354218801737338,0.10689310623500985,0.0863405837300734
+CAWildfire,Oxnard,Grocery and Farm Product Raw Material Supplies,0.10293645147708,0.006114558291044822,0.0918855735935922
+CAWildfire,Oxnard,Health and Personal Care Stores,0.1371878756250792,0.09734454310548338,0.0673163917019493
+CAWildfire,Oxnard,Heavy Industries,0.1143215401705315,0.046418034834451095,0.167948547577648
+CAWildfire,Oxnard,Individual and Family Services,0.1186090968152927,0.0538484922580593,0.2942354812141596
+CAWildfire,Oxnard,"Insurance, Funds, and Trusts",0.1101754129715963,0.06050492276939225,0.1400341418835833
+CAWildfire,Oxnard,"Jewelry, Luggage, and Leather Goods Stores",0.1228557485405554,0.07777095591942464,-0.0150249357995594
+CAWildfire,Oxnard,"Junior Colleges, Colleges, Universities, and Professional Schools",0.1279286123484746,0.1195141716810939,0.2941633159118533
+CAWildfire,Oxnard,"Justice, Public Order, Executive, Legislative, and Other General Government Support",0.1172759242980288,0.08191009708706208,0.0945678261746347
+CAWildfire,Oxnard,Legal and Accounting Services,0.1084936805370787,0.3021974174253833,0.1768223152695132
+CAWildfire,Oxnard,Lessors of Real Estate,0.1414770334329204,0.10443734786448262,0.019826980143999
+CAWildfire,Oxnard,Light Industries,0.1175684254572591,0.140770145625901,0.066213537900075
+CAWildfire,Oxnard,Medical and Diagnostic Laboratories,0.1164405188580972,0.05357340254128095,0.0574301698073603
+CAWildfire,Oxnard,Nursing Care Facilities (Skilled Nursing Facilities),0.1080352576589387,0.34995303593379967,0.1423050662016021
+CAWildfire,Oxnard,"Office Supplies, Stationery, and Gift Stores",0.1366317243201957,0.05942645818829204,0.1771673811079809
+CAWildfire,Oxnard,Offices of Dentists,0.1278018591665129,0.14199842421297273,0.1778445974073256
+CAWildfire,Oxnard,Offices of Other Health Practitioners,0.132011345667151,0.1319980419814942,0.1116856110412516
+CAWildfire,Oxnard,Offices of Physicians,0.126989176903239,0.18727148992395032,0.1284774856897123
+CAWildfire,Oxnard,Other Information Services,0.1085382613350361,0.062454583094291444,0.2902300798161112
+CAWildfire,Oxnard,"Outpatient Care Centers, Home Health Care Services, and Other Ambulatory Health Care Services",0.1273541388457889,0.12930202642860367,0.1289294466695493
+CAWildfire,Oxnard,"Parks, Recreational Camps, Museums, Historical Sites, and Similar Institutions",0.1342880177890014,0.1605646876303631,0.1594522558915171
+CAWildfire,Oxnard,Performing Arts Companies and Motion Picture Theaters,0.1288640196435734,0.01946132443364326,-0.0469931412234995
+CAWildfire,Oxnard,Personal and Household Goods Repair and Maintenance,0.1030761571660133,0.4005145493706887,0.1448351705368592
+CAWildfire,Oxnard,Personal and Laundry Services,0.1297077127686619,0.06616126364062387,0.1177995854735919
+CAWildfire,Oxnard,"Real Estate Agents and Brokers, and Rental and Leasing Services",0.1201480100917396,0.1469983590018761,0.1674600830074231
+CAWildfire,Oxnard,"Religious, Grantmaking, Civic, Professional, and Similar Organizations",0.1274907646589786,0.13393075992365785,0.1939025577231242
+CAWildfire,Oxnard,Restaurants and Other Eating Places,0.1507292746970674,0.10187617208866394,0.0658945831942927
+CAWildfire,Oxnard,"Securities, Commodity Contracts, and Other Financial Investments and Related Activities",0.1155902888335484,0.480906210415184,0.3371525285878206
+CAWildfire,Oxnard,"Sound Recording Industries, Broadcasting (except Internet) and Telecommunications",0.1140406176373896,0.12926392499912348,0.1880694493624758
+CAWildfire,Oxnard,Specialty Food Stores,0.109466622564548,0.08722613009187206,0.1551572141358864
+CAWildfire,Oxnard,Specialty Hospitals,0.1163635194318102,0.12799713946198382,0.1660765081517457
+CAWildfire,Oxnard,"Spectator Sports, Sports Facilities, and Other Recreation Industries",0.1441532171853018,0.13872112774803352,0.1492199610551355
+CAWildfire,Oxnard,"Sporting Goods, Hobby, and Musical Instrument Stores",0.1393773455285056,0.16322899095242563,0.0764307691040543
+CAWildfire,Oxnard,Technical and Trade Schools,0.1246609759221814,0.16290018808398862,0.0812808771837806
+CAWildfire,Oxnard,Transportation and Warehousing,0.1137738697229193,0.08379603940584786,0.0241759018935341
+CAWildfire,Oxnard,"Traveler Arrangement, Reservation and Accommodation",0.1191851505028232,0.2870411131317314,0.0180161461023107
+CAWildfire,Oxnard,Used Merchandise Stores and Other Miscellaneous Store Retailers,0.1385514643996075,0.15720125327950793,0.1162754659488384
+CAWildfire,San Francisco,Activities Related to Credit Intermediation,0.1073943558977021,0.17964672314567412,0.2708151613886453
+CAWildfire,San Francisco,"Administration of Public Programs, Space Research, National Security and International Affairs",0.1165986966281705,0.1918761931174864,0.1153099121314829
+CAWildfire,San Francisco,Administrative and Support Services,0.1115232929837878,0.14956409128317782,0.1921446195351426
+CAWildfire,San Francisco,"Advertising, Public Relations, and Other Services",0.1124753303643487,0.15259402328006377,0.0577604874120926
+CAWildfire,San Francisco,Automobile Dealers,0.1299532882147351,0.16486705234299295,0.1285993106684558
+CAWildfire,San Francisco,"Automotive Parts, Accessories, and Tire Stores",0.127455066063868,0.13523219296690708,0.1100678835193
+CAWildfire,San Francisco,Automotive Repair and Maintenance,0.1304191038258665,0.13969732823572978,0.1439411905493905
+CAWildfire,San Francisco,"Beer, Wine, and Distilled Alcoholic Beverage Supplies",0.1100273709590403,0.1904807414295088,0.0803876852180045
+CAWildfire,San Francisco,"Beer, Wine, and Liquor Stores",0.1236335900105713,0.16312403116195556,0.1436923057835298
+CAWildfire,San Francisco,Book Stores and News Dealers,0.1180821798911901,0.18012377194750506,0.1819535528978257
+CAWildfire,San Francisco,Child Day Care Services,0.1350427839896996,0.14724404882411168,0.2195954613392153
+CAWildfire,San Francisco,Clothing and Shoe Stores,0.1368351146610108,0.1423679105622565,-0.0059509008514184
+CAWildfire,San Francisco,"Community Food and Housing, and Emergency and Other Relief Services",0.1140897840711124,0.09284095997285753,0.0345780471500012
+CAWildfire,San Francisco,"Construction, Utilities and Waste Management",0.132628193000264,0.16228063201679913,0.0436272214191093
+CAWildfire,San Francisco,Continuing Care Retirement Communities and Other Residential Care Facilities,0.1135845503025139,0.09445924522727624,0.1616021168030518
+CAWildfire,San Francisco,"Data Processing, Hosting, and Related Services",0.1133684128473189,0.4909519516586594,0.301681349752365
+CAWildfire,San Francisco,Depository Credit Intermediation,0.1178242832340619,0.09067875867564401,0.0669189878214451
+CAWildfire,San Francisco,Drinking Places (Alcoholic Beverages),0.1153172288176425,0.14341599366658686,0.1132886003715451
+CAWildfire,San Francisco,Electronic and Precision Equipment Repair and Maintenance,0.1103163354731213,0.09603317823807808,0.1508665234890404
+CAWildfire,San Francisco,Electronics and Appliance Stores,0.1269364247539744,0.1679676654099732,0.0399895115466326
+CAWildfire,San Francisco,Elementary and Secondary Schools,0.1384669836243283,0.14616495317645395,0.2678883522528797
+CAWildfire,San Francisco,"Florists, Lawn and Garden Equipment and Supplies Stores",0.1318578236335563,0.1718332851489461,0.1123314473738228
+CAWildfire,San Francisco,Furniture and Home Furnishing Stores,0.1369199690347206,0.1907107074153488,0.0400659719819254
+CAWildfire,San Francisco,Gasoline Stations,0.1450201751897878,0.09242428088368428,0.1443254855311218
+CAWildfire,San Francisco,General Medical and Surgical Hospitals,0.1341638850243636,0.18495806228482806,0.0937955776782905
+CAWildfire,San Francisco,General Merchandise Stores,0.1481398175444085,0.05557334312870622,-0.0191824135484357
+CAWildfire,San Francisco,Grocery Stores,0.1428606026215048,0.1250209916798038,0.0938505363395258
+CAWildfire,San Francisco,Grocery and Farm Product Raw Material Supplies,0.1125917198504938,0.2508383132965444,0.1166791778805377
+CAWildfire,San Francisco,Health and Personal Care Stores,0.1436946829118458,0.08291054329004649,0.081678205664682
+CAWildfire,San Francisco,Heavy Industries,0.1139466892994785,0.15211699859504277,0.1590776387846119
+CAWildfire,San Francisco,Individual and Family Services,0.1055020174964885,0.16520744735757123,0.3214364242288831
+CAWildfire,San Francisco,"Insurance, Funds, and Trusts",0.1075573025382067,0.0998748704123822,0.2011723561355507
+CAWildfire,San Francisco,"Jewelry, Luggage, and Leather Goods Stores",0.119616789923769,0.18025416064972727,0.0662576078367345
+CAWildfire,San Francisco,"Junior Colleges, Colleges, Universities, and Professional Schools",0.1095566909785874,0.10076737723469598,0.2874310267794258
+CAWildfire,San Francisco,"Justice, Public Order, Executive, Legislative, and Other General Government Support",0.1195593208982599,0.16698153632623666,0.1190114600039057
+CAWildfire,San Francisco,Legal and Accounting Services,0.1104188582610924,0.07566355259688205,0.1005642044756453
+CAWildfire,San Francisco,Lessors of Real Estate,0.1366573760872236,0.05139055872784634,0.0269418773096499
+CAWildfire,San Francisco,Light Industries,0.1209440888241049,0.16217963527530121,-0.0028175867210228
+CAWildfire,San Francisco,Management of Companies and Enterprises,0.1055419207273942,0.10539448200886,0.1230445479191563
+CAWildfire,San Francisco,"Management, Scientific, Technical, and Design Services",0.1010270289661659,0.17930300031540816,0.0438825543793343
+CAWildfire,San Francisco,Medical and Diagnostic Laboratories,0.1089524304545048,0.1743857527379162,0.1197264259167327
+CAWildfire,San Francisco,Nondepository Credit Intermediation,0.1018175826630084,0.12769482325073622,0.1424167625379131
+CAWildfire,San Francisco,Nursing Care Facilities (Skilled Nursing Facilities),0.1106795430156621,0.12262721303324571,0.0801700654449183
+CAWildfire,San Francisco,"Office Supplies, Stationery, and Gift Stores",0.1250359388656313,0.14955805609210787,0.0802413629440181
+CAWildfire,San Francisco,Offices of Dentists,0.1222171877093353,0.1290205990859815,0.1205435255622003
+CAWildfire,San Francisco,Offices of Other Health Practitioners,0.1321977263554271,0.1440296499821345,0.12838419956766
+CAWildfire,San Francisco,Offices of Physicians,0.1254745692776099,0.1654821911524353,-0.0970678639347975
+CAWildfire,San Francisco,Other Information Services,0.1134889011720789,0.22695428733994283,0.2533665836877241
+CAWildfire,San Francisco,"Outpatient Care Centers, Home Health Care Services, and Other Ambulatory Health Care Services",0.1246153202948976,0.15121182807817143,0.0680655216112223
+CAWildfire,San Francisco,"Parks, Recreational Camps, Museums, Historical Sites, and Similar Institutions",0.1423571320205903,0.1725616990045552,0.1864458270533747
+CAWildfire,San Francisco,Performing Arts Companies and Motion Picture Theaters,0.1122011371646682,0.13142886203828263,0.2007080033507568
+CAWildfire,San Francisco,Personal and Household Goods Repair and Maintenance,0.1137516598488242,0.17163070302921712,0.0940580309061945
+CAWildfire,San Francisco,Personal and Laundry Services,0.1327461814027745,0.1470239829785025,0.127434579395551
+CAWildfire,San Francisco,"Real Estate Agents and Brokers, and Rental and Leasing Services",0.1188559636128266,0.16190952114339419,0.1660915392878162
+CAWildfire,San Francisco,"Religious, Grantmaking, Civic, Professional, and Similar Organizations",0.1360701463282019,0.11742179283888599,-0.0048854003793234
+CAWildfire,San Francisco,Restaurants and Other Eating Places,0.1433855035930792,0.157897197595564,0.1070571073166497
+CAWildfire,San Francisco,"Securities, Commodity Contracts, and Other Financial Investments and Related Activities",0.0998737199030141,0.18998611323930714,0.2166136477262403
+CAWildfire,San Francisco,"Sound Recording Industries, Broadcasting (except Internet) and Telecommunications",0.1142361776801851,0.10826379633979935,-0.0078269062582076
+CAWildfire,San Francisco,Specialty Food Stores,0.1280935953879469,0.15080190916847724,0.1334641656828138
+CAWildfire,San Francisco,Specialty Hospitals,0.1100504750155147,0.24521471246305235,0.1171560548675749
+CAWildfire,San Francisco,"Spectator Sports, Sports Facilities, and Other Recreation Industries",0.1269313555876315,0.15708101406391134,0.1842662412715058
+CAWildfire,San Francisco,"Sporting Goods, Hobby, and Musical Instrument Stores",0.1390772438979985,0.17558670733841072,0.0818479726371639
+CAWildfire,San Francisco,Technical and Trade Schools,0.1204253988939629,0.1443069314556923,0.2045595849823085
+CAWildfire,San Francisco,Transportation and Warehousing,0.1292551850329094,0.0919321105720434,0.0811819898894634
+CAWildfire,San Francisco,"Traveler Arrangement, Reservation and Accommodation",0.1207968880273965,0.1365323500895557,0.1221725678618225
+CAWildfire,San Francisco,Used Merchandise Stores and Other Miscellaneous Store Retailers,0.1423847011604956,0.16799077453883893,-0.0525299754986799
+CAWildfire,Sacramento,Activities Related to Credit Intermediation,0.1166826399315375,0.10089926141866706,0.1888100627044655
+CAWildfire,Sacramento,"Administration of Public Programs, Space Research, National Security and International Affairs",0.1166066611581273,0.14447326343599332,0.0698121552866927
+CAWildfire,Sacramento,Administrative and Support Services,0.1098196347109086,0.0777966999092462,-0.3606571866675188
+CAWildfire,Sacramento,"Advertising, Public Relations, and Other Services",0.113145838480268,0.22188192833554882,0.0901130356330497
+CAWildfire,Sacramento,Automobile Dealers,0.1316986031378417,0.2172832088189452,0.116188805370878
+CAWildfire,Sacramento,"Automotive Parts, Accessories, and Tire Stores",0.130925052009021,0.11338408705918691,0.0853345614864555
+CAWildfire,Sacramento,Automotive Repair and Maintenance,0.1260180890747229,0.15625301890753063,0.0862273788518814
+CAWildfire,Sacramento,"Beer, Wine, and Distilled Alcoholic Beverage Supplies",0.110505802426505,0.1251539131789383,0.1393167944726069
+CAWildfire,Sacramento,"Beer, Wine, and Liquor Stores",0.1232261711349121,0.14001691633327557,0.1129567692290496
+CAWildfire,Sacramento,Book Stores and News Dealers,0.124603735662174,0.14815950220326854,0.1314523513999203
+CAWildfire,Sacramento,Child Day Care Services,0.132254912166753,0.19755058025183064,0.2294034242406252
+CAWildfire,Sacramento,Clothing and Shoe Stores,0.1352709724116246,0.07961179478072887,-0.0056810375381187
+CAWildfire,Sacramento,"Community Food and Housing, and Emergency and Other Relief Services",0.1021791789006711,-0.032982380341756365,0.1294821293807583
+CAWildfire,Sacramento,"Construction, Utilities and Waste Management",0.1215678516658871,0.18118417934836412,0.1255543705823278
+CAWildfire,Sacramento,Continuing Care Retirement Communities and Other Residential Care Facilities,0.1126659878917087,0.3271211149807897,0.2214138090314874
+CAWildfire,Sacramento,Depository Credit Intermediation,0.1174225566585214,0.09322976496356966,0.0970448166885066
+CAWildfire,Sacramento,Drinking Places (Alcoholic Beverages),0.1288124955775531,0.1304702414149755,-0.0183712834658191
+CAWildfire,Sacramento,Electronic and Precision Equipment Repair and Maintenance,0.1137522788399663,0.3396591774859176,0.118254247859566
+CAWildfire,Sacramento,Electronics and Appliance Stores,0.1285235118406545,0.12517609325673054,-0.0496591987202457
+CAWildfire,Sacramento,Elementary and Secondary Schools,0.1306700044289492,0.13175384678509308,0.3128161650707121
+CAWildfire,Sacramento,"Florists, Lawn and Garden Equipment and Supplies Stores",0.1268382368470682,0.1866609114458951,0.1937568147556169
+CAWildfire,Sacramento,Furniture and Home Furnishing Stores,0.1313132659711302,0.1363380781534609,0.0013208262082158
+CAWildfire,Sacramento,Gasoline Stations,0.1460985806724003,0.10258839033851508,0.1406390910085226
+CAWildfire,Sacramento,General Medical and Surgical Hospitals,0.1294158953638938,0.12881340411863917,0.0569573641055208
+CAWildfire,Sacramento,General Merchandise Stores,0.1454344950950054,0.0372456414901815,-0.0572059569293416
+CAWildfire,Sacramento,Grocery Stores,0.1405740717191733,0.14601328527581914,0.0766504847946614
+CAWildfire,Sacramento,Grocery and Farm Product Raw Material Supplies,0.1120629633451407,0.13323428607361368,0.0772330776171372
+CAWildfire,Sacramento,Health and Personal Care Stores,0.1308420245597261,0.12008906589415573,0.0091918935065085
+CAWildfire,Sacramento,Heavy Industries,0.1129745261781116,0.2880217085950484,0.1731967441496034
+CAWildfire,Sacramento,Individual and Family Services,0.1036833201517822,0.08014908558158544,0.289545968750128
+CAWildfire,Sacramento,"Insurance, Funds, and Trusts",0.1157412427467647,0.13048497836262538,0.137253166286674
+CAWildfire,Sacramento,"Jewelry, Luggage, and Leather Goods Stores",0.1212070803885394,0.16726232330338087,0.0822244137740438
+CAWildfire,Sacramento,"Junior Colleges, Colleges, Universities, and Professional Schools",0.1274184593447027,0.1198848316453565,0.4012725202076325
+CAWildfire,Sacramento,"Justice, Public Order, Executive, Legislative, and Other General Government Support",0.1159996648733406,0.14639020381232162,0.1572618544030586
+CAWildfire,Sacramento,Legal and Accounting Services,0.1117031119885709,0.21920831508263158,0.1475248386810564
+CAWildfire,Sacramento,Lessors of Real Estate,0.141873945227328,0.08669919637127989,0.0157818543975159
+CAWildfire,Sacramento,Light Industries,0.1158163087391248,0.1345803483305528,0.0870161354658377
+CAWildfire,Sacramento,Management of Companies and Enterprises,0.1168516949059617,0.12604268394614768,0.1020724534481823
+CAWildfire,Sacramento,"Management, Scientific, Technical, and Design Services",0.1119189475475012,0.19731341584899442,0.2095016432150968
+CAWildfire,Sacramento,Medical and Diagnostic Laboratories,0.1118113744136576,0.15285316136515806,0.0511958090455334
+CAWildfire,Sacramento,Nondepository Credit Intermediation,0.1160974452350668,0.20672221911632813,0.0154408338313057
+CAWildfire,Sacramento,Nursing Care Facilities (Skilled Nursing Facilities),0.1115184897354661,0.06266916409331932,-0.0800296482909914
+CAWildfire,Sacramento,"Office Supplies, Stationery, and Gift Stores",0.1253552085171959,0.17084107185064368,0.1357477285474599
+CAWildfire,Sacramento,Offices of Dentists,0.1231233859834775,0.20810149717837084,0.1644341755182744
+CAWildfire,Sacramento,Offices of Other Health Practitioners,0.134610697479092,0.19340169706696025,0.1322144213581468
+CAWildfire,Sacramento,Offices of Physicians,0.1270985118289029,0.19341774168364922,0.091717309500178
+CAWildfire,Sacramento,Other Information Services,0.1033786511675234,0.16592934584827534,0.3270723602900201
+CAWildfire,Sacramento,"Outpatient Care Centers, Home Health Care Services, and Other Ambulatory Health Care Services",0.1178659814288248,0.17094907461367537,0.1293712633011168
+CAWildfire,Sacramento,"Parks, Recreational Camps, Museums, Historical Sites, and Similar Institutions",0.1338141118786795,0.16919855575631193,0.2275409252604092
+CAWildfire,Sacramento,Performing Arts Companies and Motion Picture Theaters,0.1256200359348969,0.12463590603379783,0.1978800402425511
+CAWildfire,Sacramento,Personal and Household Goods Repair and Maintenance,0.1109342452888471,0.14473636822024483,0.1987998695383228
+CAWildfire,Sacramento,Personal and Laundry Services,0.130376563733283,0.13901143732983007,0.0842639547902876
+CAWildfire,Sacramento,"Real Estate Agents and Brokers, and Rental and Leasing Services",0.1194879448128398,0.1024449507720218,0.1096273099147327
+CAWildfire,Sacramento,"Religious, Grantmaking, Civic, Professional, and Similar Organizations",0.1352927664222813,0.11376129486538795,0.0843379517557661
+CAWildfire,Sacramento,Restaurants and Other Eating Places,0.1468618078192836,0.13297098373522384,0.1006757063121162
+CAWildfire,Sacramento,"Securities, Commodity Contracts, and Other Financial Investments and Related Activities",0.1151119262963283,0.17486309504505823,0.1392752013740082
+CAWildfire,Sacramento,"Sound Recording Industries, Broadcasting (except Internet) and Telecommunications",0.111123647729481,0.3228089291178203,0.1118559065747555
+CAWildfire,Sacramento,Specialty Food Stores,0.1232474307494826,0.17951121497073863,0.0818591479333051
+CAWildfire,Sacramento,Specialty Hospitals,0.1131183279305342,0.08534842627846556,0.1050427185965018
+CAWildfire,Sacramento,"Spectator Sports, Sports Facilities, and Other Recreation Industries",0.1299742001027419,0.11701887130322615,0.1272896262929235
+CAWildfire,Sacramento,"Sporting Goods, Hobby, and Musical Instrument Stores",0.1312103661620868,0.12542885684395536,0.0192297513667474
+CAWildfire,Sacramento,Technical and Trade Schools,0.1182611570626375,0.1671857323846946,0.1652399672568275
+CAWildfire,Sacramento,Transportation and Warehousing,0.1162883302504828,0.08768422412738242,-0.0241232574998639
+CAWildfire,Sacramento,"Traveler Arrangement, Reservation and Accommodation",0.1110412178111514,0.09204401403215445,0.0712696878054114
+CAWildfire,Sacramento,Used Merchandise Stores and Other Miscellaneous Store Retailers,0.1452010572803934,0.13365635738476103,0.0763829470548886

@@ -1,0 +1,7 @@
+row,c1,c2,c3,c4
+0,\multirow{3}{*}{Segregation increase},COVID-19,Dec 2021--Feb 2022,-0.051$^{***}$
+1,,Hurricane Eta,Dec 2020,-0.036$^{***}$
+2,,California wildfire,Dec 2018,-0.011$^{*}$
+3,\multirow{3}{*}{Mobility reduction},COVID-19,Dec 2021--Feb 2022,-0.058$^{***}$
+4,,Hurricane Eta,Dec 2020,-0.045$^{***}$
+5,,California wildfire,Dec 2018,-0.042$^{***}$

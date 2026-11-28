@@ -1,0 +1,7 @@
+row,c1,c2,c3
+0,\multirow{3}{*}{Segregation increase},COVID-19,-0.057$^{***}$
+1,,Hurricane Eta,-0.025$^{***}$
+2,,California wildfire,-0.010$^{*}$
+3,\multirow{3}{*}{Mobility reduction},COVID-19,-0.073$^{***}$
+4,,Hurricane Eta,-0.026$^{***}$
+5,,California wildfire,-0.022$^{***}$

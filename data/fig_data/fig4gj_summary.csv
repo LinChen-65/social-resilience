@@ -1,0 +1,145 @@
+shock,msa,feature,period,i,core,peri,core_err,peri_err,disaster
+COVID,NewYork,visit_distance,normal,0,4.449,6.631,0.1205062500000004,0.2082875000000004,
+COVID,LosAngeles,visit_distance,normal,1,5.807,7.3085,0.1987624999999999,0.3722812500000003,
+COVID,Chicago,visit_distance,normal,2,5.545999999999999,8.062000000000001,0.1875125000000004,0.4422937499999988,
+COVID,Dallas,visit_distance,normal,3,8.1935,11.3815,0.3955625000000005,0.5934999999999997,
+COVID,Houston,visit_distance,normal,4,7.776,9.4145,0.2855250000000002,0.4126374999999997,
+COVID,Washington,visit_distance,normal,5,7.927,10.326,0.3573250000000003,0.6275874999999997,
+COVID,Philadelphia,visit_distance,normal,6,5.929,7.529,0.2690000000000001,0.423,
+COVID,Atlanta,visit_distance,normal,7,9.628,12.216,0.3476125000000003,0.4725000000000001,
+COVID,Miami,visit_distance,normal,8,6.8095,9.109,0.3089187500000001,0.3697625000000002,
+COVID,Phoenix,visit_distance,normal,9,8.309,10.1375,0.3936624999999996,0.5621968750000006,
+COVID,NewYork,visit_distance,covid,0,4.5605,6.724,0.1324999999999998,0.2377125000000002,
+COVID,LosAngeles,visit_distance,covid,1,5.688000000000001,7.62,0.2655000000000003,0.30925,
+COVID,Chicago,visit_distance,covid,2,5.555,8.331,0.2200000000000002,0.4863812499999995,
+COVID,Dallas,visit_distance,covid,3,8.448,12.262,0.3053187499999987,0.6897937499999998,
+COVID,Houston,visit_distance,covid,4,8.026,10.0685,0.4186812500000001,0.5365000000000002,
+COVID,Washington,visit_distance,covid,5,7.742,10.548,0.3454999999999999,0.7404062500000013,
+COVID,Philadelphia,visit_distance,covid,6,5.845000000000001,7.3695,0.2660749999999998,0.47675,
+COVID,Atlanta,visit_distance,covid,7,10.2055,13.248,0.3963374999999995,0.6230000000000002,
+COVID,Miami,visit_distance,covid,8,6.952,9.9745,0.3280124999999998,0.3242124999999998,
+COVID,Phoenix,visit_distance,covid,9,8.629,10.883,0.3320249999999989,0.5380000000000003,
+COVID,NewYork,dwell,normal,0,29.0,62.0,1.0,1.0,
+COVID,LosAngeles,dwell,normal,1,24.0,65.0,1.25,2.0,
+COVID,Chicago,dwell,normal,2,22.0,80.125,1.0,3.0,
+COVID,Dallas,dwell,normal,3,34.5,66.5,3.0,4.75,
+COVID,Houston,dwell,normal,4,25.5,64.0,2.0,4.0,
+COVID,Washington,dwell,normal,5,24.0,87.25,1.5,5.625,
+COVID,Philadelphia,dwell,normal,6,27.5,79.0,2.5,5.5,
+COVID,Atlanta,dwell,normal,7,33.0,59.0,2.5,4.0,
+COVID,Miami,dwell,normal,8,24.5,68.0,1.5,3.5,
+COVID,Phoenix,dwell,normal,9,25.0,65.0,2.5,4.0,
+COVID,NewYork,dwell,covid,0,25.0,56.0,1.0,2.0,
+COVID,LosAngeles,dwell,covid,1,20.0,62.0,0.5,2.0031250000000007,
+COVID,Chicago,dwell,covid,2,21.0,66.5,0.5,5.25,
+COVID,Dallas,dwell,covid,3,31.0,60.75,1.5,3.25,
+COVID,Houston,dwell,covid,4,24.0,59.0,1.5,2.753124999999997,
+COVID,Washington,dwell,covid,5,22.0,76.5,0.75,5.375,
+COVID,Philadelphia,dwell,covid,6,24.0,69.0,2.5,5.25,
+COVID,Atlanta,dwell,covid,7,30.0,49.0,2.0,3.75,
+COVID,Miami,dwell,covid,8,23.0,65.25,1.5,4.878124999999997,
+COVID,Phoenix,dwell,covid,9,23.0,56.0,1.75,3.7562499999999934,
+COVID,NewYork,covered_cbgs,normal,0,49.0,34.0,1.5,1.5,
+COVID,LosAngeles,covered_cbgs,normal,1,48.0,14.0,2.5,1.0,
+COVID,Chicago,covered_cbgs,normal,2,50.5,9.0,4.0,0.5,
+COVID,Dallas,covered_cbgs,normal,3,47.0,13.0,4.0,0.5,
+COVID,Houston,covered_cbgs,normal,4,60.5,12.0,4.5,1.0,
+COVID,Washington,covered_cbgs,normal,5,45.0,14.0,3.75,1.0,
+COVID,Philadelphia,covered_cbgs,normal,6,41.0,9.0,3.0,1.0,
+COVID,Atlanta,covered_cbgs,normal,7,39.0,12.0,3.5,0.75,
+COVID,Miami,covered_cbgs,normal,8,55.0,17.0,4.25,1.0,
+COVID,Phoenix,covered_cbgs,normal,9,56.0,11.0,5.5,0.5,
+COVID,NewYork,covered_cbgs,covid,0,27.0,14.0,1.0,0.5,
+COVID,LosAngeles,covered_cbgs,covid,1,23.0,6.0,1.5,0.0,
+COVID,Chicago,covered_cbgs,covid,2,30.0,6.0,2.0,0.0,
+COVID,Dallas,covered_cbgs,covid,3,28.0,8.0,2.5,0.5,
+COVID,Houston,covered_cbgs,covid,4,40.0,8.0,3.5,0.5,
+COVID,Washington,covered_cbgs,covid,5,23.0,6.0,2.0,0.5,
+COVID,Philadelphia,covered_cbgs,covid,6,24.0,5.0,2.0,0.5,
+COVID,Atlanta,covered_cbgs,covid,7,26.0,8.0,2.5,1.0,
+COVID,Miami,covered_cbgs,covid,8,34.0,9.0,3.0,0.5,
+COVID,Phoenix,covered_cbgs,covid,9,37.0,8.0,3.0,0.5,
+COVID,NewYork,hourly_entropy,normal,0,4.16829583405449,4.168295834054489,0.0259398437049274,0.0,
+COVID,LosAngeles,hourly_entropy,normal,1,4.220175521464344,3.8553885422075336,0.0259398437049278,0.0314536459234777,
+COVID,Chicago,hourly_entropy,normal,2,4.16829583405449,3.653107168362812,0.0259398437049278,0.0529199527234998,
+COVID,Dallas,hourly_entropy,normal,3,4.136842188131012,3.684560814286289,0.0314536459234777,0.0594740202556949,
+COVID,Houston,hourly_entropy,normal,4,4.220175521464345,3.621653522439333,0.0237868197296298,0.0573934896284054,
+COVID,Washington,hourly_entropy,normal,5,4.168295834054489,3.970175521464345,0.0314536459234777,0.0508654287290522,
+COVID,Philadelphia,hourly_entropy,normal,6,4.084962500721156,3.423533209849189,0.0263330142789715,0.0909276661791722,
+COVID,Atlanta,hourly_entropy,normal,7,4.053508854797678,3.684560814286289,0.0314536459234777,0.0335341765507668,
+COVID,Miami,hourly_entropy,normal,8,4.220175521464345,3.970175521464345,0.0314536459234773,0.0478134423519058,
+COVID,Phoenix,hourly_entropy,normal,9,4.136842188131012,3.720175521464345,0.0314536459234777,0.0544412094184827,
+COVID,NewYork,hourly_entropy,covid,0,3.918295834054489,3.7364405016961446,0.0238593130776383,0.0229875634950047,
+COVID,LosAngeles,hourly_entropy,covid,1,3.8197738350294776,3.292481250360578,0.0395861360393774,0.047239209116775,
+COVID,Chicago,hourly_entropy,covid,2,3.938721875540867,3.251629167387823,0.0324939112371223,0.0573934896284058,
+COVID,Dallas,hourly_entropy,covid,3,3.918295834054489,3.351227480952956,0.0416666666666665,0.0624263004656173,
+COVID,Houston,hourly_entropy,covid,4,4.084962500721156,3.3180303358642105,0.0395861360393774,0.0676065103715941,
+COVID,Washington,hourly_entropy,covid,5,3.8197738350294776,3.438721875540867,0.0573934896284054,0.0639475571605998,
+COVID,Philadelphia,hourly_entropy,covid,6,3.834962500721156,3.0051230440172545,0.0573934896284056,0.085952021230683,
+COVID,Atlanta,hourly_entropy,covid,7,3.8553885422075336,3.4051876989901,0.0416666666666667,0.0527514369924893,
+COVID,Miami,hourly_entropy,covid,8,4.0178941476196215,3.629247855285173,0.0416666666666665,0.0741865845366303,
+COVID,Phoenix,hourly_entropy,covid,9,4.001629167387822,3.371653522439333,0.0395861360393776,0.0518796874098552,
+HurricaneEta,Miami,visit_distance,pre,0,6.307,10.862,0.5579999999999998,0.5709999999999997,hurricane_eta_2020
+HurricaneEta,Tampa,visit_distance,pre,1,7.488,10.249,0.3179999999999996,0.6924999999999999,hurricane_eta_2020
+HurricaneEta,Cape Coral,visit_distance,pre,2,10.364,12.134,1.5665000000000004,1.0149999999999997,hurricane_eta_2020
+HurricaneEta,Sarasota,visit_distance,pre,3,8.133,8.145,0.7906249999999999,1.0665,hurricane_eta_2020
+HurricaneEta,Miami,visit_distance,in,0,6.517,10.447,0.4175249999999999,0.4847374999999996,hurricane_eta_2020
+HurricaneEta,Tampa,visit_distance,in,1,7.252499999999999,10.334,0.2733000000000007,0.7552937499999999,hurricane_eta_2020
+HurricaneEta,Cape Coral,visit_distance,in,2,10.442,10.623,1.3565000000000005,0.9994999999999994,hurricane_eta_2020
+HurricaneEta,Sarasota,visit_distance,in,3,8.456,8.546,0.6615000000000002,1.1894999999999998,hurricane_eta_2020
+HurricaneEta,Miami,dwell,pre,0,21.0,64.25,1.25,6.003125000000001,hurricane_eta_2020
+HurricaneEta,Tampa,dwell,pre,1,21.0,68.0,1.0,5.506249999999994,hurricane_eta_2020
+HurricaneEta,Cape Coral,dwell,pre,2,24.0,64.5,4.125,10.25,hurricane_eta_2020
+HurricaneEta,Sarasota,dwell,pre,3,21.0,55.0,2.0,7.512499999999999,hurricane_eta_2020
+HurricaneEta,Miami,dwell,in,0,22.0,65.0,1.0,6.006249999999994,hurricane_eta_2020
+HurricaneEta,Tampa,dwell,in,1,22.0,72.0,1.25,6.256250000000001,hurricane_eta_2020
+HurricaneEta,Cape Coral,dwell,in,2,24.0,62.25,4.25,17.125,hurricane_eta_2020
+HurricaneEta,Sarasota,dwell,in,3,22.0,59.5,2.5,11.0,hurricane_eta_2020
+HurricaneEta,Miami,covered_cbgs,pre,0,14.0,5.0,1.5,0.5,hurricane_eta_2020
+HurricaneEta,Tampa,covered_cbgs,pre,1,17.0,4.0,1.5,0.5,hurricane_eta_2020
+HurricaneEta,Cape Coral,covered_cbgs,pre,2,14.0,3.0,2.5,0.5,hurricane_eta_2020
+HurricaneEta,Sarasota,covered_cbgs,pre,3,15.0,2.0,3.0,0.5,hurricane_eta_2020
+HurricaneEta,Miami,covered_cbgs,in,0,13.0,4.0,2.0,0.5,hurricane_eta_2020
+HurricaneEta,Tampa,covered_cbgs,in,1,15.0,3.0,1.5,0.0,hurricane_eta_2020
+HurricaneEta,Cape Coral,covered_cbgs,in,2,13.0,2.0,3.0062499999999943,0.5,hurricane_eta_2020
+HurricaneEta,Sarasota,covered_cbgs,in,3,14.0,2.0,2.0,0.5,hurricane_eta_2020
+HurricaneEta,Miami,hourly_entropy,pre,0,3.9961034467110745,3.969938212779107,0.0255077685401627,0.063748958993246,hurricane_eta_2020
+HurricaneEta,Tampa,hourly_entropy,pre,1,3.9842731815974535,3.9206067231813018,0.0307769932900385,0.057900702977703,hurricane_eta_2020
+HurricaneEta,Cape Coral,hourly_entropy,pre,2,3.962745534589975,3.621956448916533,0.042655882845652,0.0811353958179612,hurricane_eta_2020
+HurricaneEta,Sarasota,hourly_entropy,pre,3,3.908819790912566,3.6462260328986575,0.0399825170883634,0.0957521340876759,hurricane_eta_2020
+HurricaneEta,Miami,hourly_entropy,in,0,3.997709433190775,3.95963983811938,0.0301313832637697,0.0680779201128385,hurricane_eta_2020
+HurricaneEta,Tampa,hourly_entropy,in,1,3.9735301725966528,3.897869165339952,0.0321792642398683,0.0783327718991619,hurricane_eta_2020
+HurricaneEta,Cape Coral,hourly_entropy,in,2,3.902756972417418,3.549465449384117,0.0497575299426327,0.0884397844293631,hurricane_eta_2020
+HurricaneEta,Sarasota,hourly_entropy,in,3,3.896198627441553,3.537232712950105,0.0519127136781822,0.0643925307739832,hurricane_eta_2020
+CAWildfire,Los Angeles,visit_distance,pre,0,5.8,9.1695,0.1869999999999998,0.3198437499999986,wildfire_california_2018_batch2
+CAWildfire,Oxnard,visit_distance,pre,1,5.993,6.344,0.7444999999999999,1.0604999999999998,wildfire_california_2018_batch2
+CAWildfire,San Francisco,visit_distance,pre,2,5.7355,10.4,0.2684999999999995,0.7206250000000001,wildfire_california_2018_batch2
+CAWildfire,Sacramento,visit_distance,pre,3,7.154,13.8775,0.3805,1.1659499999999996,wildfire_california_2018_batch2
+CAWildfire,Los Angeles,visit_distance,in,0,5.864,9.173,0.1924999999999999,0.3045625000000003,wildfire_california_2018_batch2
+CAWildfire,Oxnard,visit_distance,in,1,5.8925,6.2365,0.6844999999999999,0.7244812500000002,wildfire_california_2018_batch2
+CAWildfire,San Francisco,visit_distance,in,2,5.895,10.777,0.2812562500000002,0.657025,wildfire_california_2018_batch2
+CAWildfire,Sacramento,visit_distance,in,3,7.446,14.2405,0.3675000000000001,1.1508062500000005,wildfire_california_2018_batch2
+CAWildfire,Los Angeles,dwell,pre,0,29.5,77.5,1.5,4.25,wildfire_california_2018_batch2
+CAWildfire,Oxnard,dwell,pre,1,24.75,50.25,4.25,9.75,wildfire_california_2018_batch2
+CAWildfire,San Francisco,dwell,pre,2,32.0,75.5,2.25,5.0,wildfire_california_2018_batch2
+CAWildfire,Sacramento,dwell,pre,3,30.0,83.0,2.25,6.25,wildfire_california_2018_batch2
+CAWildfire,Los Angeles,dwell,in,0,27.0,69.0,1.25,3.2562499999999943,wildfire_california_2018_batch2
+CAWildfire,Oxnard,dwell,in,1,24.0,51.0,3.375,8.75,wildfire_california_2018_batch2
+CAWildfire,San Francisco,dwell,in,2,30.0,73.0,1.5,5.5,wildfire_california_2018_batch2
+CAWildfire,Sacramento,dwell,in,3,29.0,81.0,1.75,5.75,wildfire_california_2018_batch2
+CAWildfire,Los Angeles,covered_cbgs,pre,0,16.0,4.0,1.0,0.5,wildfire_california_2018_batch2
+CAWildfire,Oxnard,covered_cbgs,pre,1,12.0,4.0,2.0,0.5,wildfire_california_2018_batch2
+CAWildfire,San Francisco,covered_cbgs,pre,2,12.0,2.0,0.5,0.0,wildfire_california_2018_batch2
+CAWildfire,Sacramento,covered_cbgs,pre,3,12.0,4.0,1.0,0.5,wildfire_california_2018_batch2
+CAWildfire,Los Angeles,covered_cbgs,in,0,16.0,4.0,0.5,0.5,wildfire_california_2018_batch2
+CAWildfire,Oxnard,covered_cbgs,in,1,12.0,3.0,2.25,0.5,wildfire_california_2018_batch2
+CAWildfire,San Francisco,covered_cbgs,in,2,11.0,2.0,0.5,0.0,wildfire_california_2018_batch2
+CAWildfire,Sacramento,covered_cbgs,in,3,11.0,4.0,1.0,0.5,wildfire_california_2018_batch2
+CAWildfire,Los Angeles,hourly_entropy,pre,0,4.2158397462435095,3.8171021960773865,0.0208127888867215,0.0339057137354725,wildfire_california_2018_batch2
+CAWildfire,Oxnard,hourly_entropy,pre,1,4.0529669216521285,3.8276195969768656,0.0609206802869501,0.1149379680775157,wildfire_california_2018_batch2
+CAWildfire,San Francisco,hourly_entropy,pre,2,4.204225667324058,3.4594316186372978,0.0284656825104905,0.053699873180572,wildfire_california_2018_batch2
+CAWildfire,Sacramento,hourly_entropy,pre,3,4.103273629741944,4.179972684046035,0.0377373242525269,0.086415604063788,wildfire_california_2018_batch2
+CAWildfire,Los Angeles,hourly_entropy,in,0,4.232775429957341,3.844966253496752,0.0194101273132689,0.0366371501130404,wildfire_california_2018_batch2
+CAWildfire,Oxnard,hourly_entropy,in,1,4.092571711546164,3.957455128565632,0.0531961028084735,0.1110973602911189,wildfire_california_2018_batch2
+CAWildfire,San Francisco,hourly_entropy,in,2,4.212555423727381,3.4992275471326924,0.0253924303762724,0.0519767365313386,wildfire_california_2018_batch2
+CAWildfire,Sacramento,hourly_entropy,in,3,4.115785733175183,4.210058296643584,0.0322303750506365,0.0899542443431369,wildfire_california_2018_batch2

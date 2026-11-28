@@ -1,0 +1,1187 @@
+msa,group,sector,seg_proportion,mob_proportion
+COVID: NewYork,COVID,Activities Related to Credit Intermediation,0.4636363636363636,0.32727272727272727
+COVID: NewYork,COVID,"Administration of Public Programs, Space Research, National Security and International Affairs",0.35526315789473684,0.2894736842105263
+COVID: NewYork,COVID,Administrative and Support Services,0.582089552238806,0.43283582089552236
+COVID: NewYork,COVID,"Advertising, Public Relations, and Other Services",0.332703213610586,0.16446124763705103
+COVID: NewYork,COVID,Automobile Dealers,0.2817371937639198,0.18930957683741648
+COVID: NewYork,COVID,"Automotive Parts, Accessories, and Tire Stores",0.299265605875153,0.18115055079559364
+COVID: NewYork,COVID,Automotive Repair and Maintenance,0.4295774647887324,0.22065727699530516
+COVID: NewYork,COVID,"Beer, Wine, and Distilled Alcoholic Beverage Supplies",0.3794642857142857,0.27232142857142855
+COVID: NewYork,COVID,"Beer, Wine, and Liquor Stores",0.2668552569542669,0.18906176331918906
+COVID: NewYork,COVID,Book Stores and News Dealers,0.35118110236220473,0.42992125984251967
+COVID: NewYork,COVID,Child Day Care Services,0.3334593572778828,0.5187145557655954
+COVID: NewYork,COVID,Clothing and Shoe Stores,0.3247399366802352,0.2858435097241067
+COVID: NewYork,COVID,"Community Food and Housing, and Emergency and Other Relief Services",0.3684210526315789,0.4842105263157895
+COVID: NewYork,COVID,"Construction, Utilities and Waste Management",0.3049403747870528,0.19165247018739354
+COVID: NewYork,COVID,Continuing Care Retirement Communities and Other Residential Care Facilities,0.34074074074074073,0.35555555555555557
+COVID: NewYork,COVID,"Data Processing, Hosting, and Related Services",0.5,0.28378378378378377
+COVID: NewYork,COVID,Depository Credit Intermediation,0.32403297400126824,0.17247939124920736
+COVID: NewYork,COVID,Drinking Places (Alcoholic Beverages),0.38190529875986473,0.43771138669673054
+COVID: NewYork,COVID,Electronic and Precision Equipment Repair and Maintenance,0.3493975903614458,0.3132530120481928
+COVID: NewYork,COVID,Electronics and Appliance Stores,0.31930835734870316,0.2806916426512968
+COVID: NewYork,COVID,Elementary and Secondary Schools,0.27234181343770386,0.6420417482061318
+COVID: NewYork,COVID,"Florists, Lawn and Garden Equipment and Supplies Stores",0.2849887133182844,0.22799097065462753
+COVID: NewYork,COVID,Furniture and Home Furnishing Stores,0.2975517890772128,0.20401757689893282
+COVID: NewYork,COVID,Gasoline Stations,0.19012115563839702,0.09273066169617894
+COVID: NewYork,COVID,General Medical and Surgical Hospitals,0.2619760479041916,0.18413173652694612
+COVID: NewYork,COVID,General Merchandise Stores,0.11681643132220795,0.14505776636713735
+COVID: NewYork,COVID,Grocery Stores,0.20517872220658598,0.20560090064734027
+COVID: NewYork,COVID,Grocery and Farm Product Raw Material Supplies,0.3160211267605634,0.3019366197183099
+COVID: NewYork,COVID,Health and Personal Care Stores,0.2469939171028434,0.22336964209930682
+COVID: NewYork,COVID,Heavy Industries,0.39387755102040817,0.25510204081632654
+COVID: NewYork,COVID,Individual and Family Services,0.3445121951219512,0.5121951219512195
+COVID: NewYork,COVID,"Insurance, Funds, and Trusts",0.4378563283922463,0.35347776510832385
+COVID: NewYork,COVID,"Jewelry, Luggage, and Leather Goods Stores",0.35691823899371067,0.25
+COVID: NewYork,COVID,"Junior Colleges, Colleges, Universities, and Professional Schools",0.40632603406326034,0.6058394160583942
+COVID: NewYork,COVID,"Justice, Public Order, Executive, Legislative, and Other General Government Support",0.37236731255265376,0.3049705139005897
+COVID: NewYork,COVID,Legal and Accounting Services,0.4111111111111111,0.34444444444444444
+COVID: NewYork,COVID,Lessors of Real Estate,0.15027489309712888,0.09407452657299939
+COVID: NewYork,COVID,Light Industries,0.37147102526002973,0.23328380386329867
+COVID: NewYork,COVID,Management of Companies and Enterprises,0.5099601593625498,0.5737051792828686
+COVID: NewYork,COVID,"Management, Scientific, Technical, and Design Services",0.40963855421686746,0.21686746987951808
+COVID: NewYork,COVID,Medical and Diagnostic Laboratories,0.32589285714285715,0.15625
+COVID: NewYork,COVID,Nondepository Credit Intermediation,0.34545454545454546,0.18181818181818182
+COVID: NewYork,COVID,Nursing Care Facilities (Skilled Nursing Facilities),0.4010600706713781,0.3869257950530035
+COVID: NewYork,COVID,"Office Supplies, Stationery, and Gift Stores",0.28097982708933716,0.2615273775216138
+COVID: NewYork,COVID,Offices of Dentists,0.3426791277258567,0.2400484596746279
+COVID: NewYork,COVID,Offices of Other Health Practitioners,0.38325348885648824,0.28723182670277025
+COVID: NewYork,COVID,Offices of Physicians,0.3626675833619801,0.23856995531110348
+COVID: NewYork,COVID,Other Information Services,0.2903225806451613,0.6630824372759857
+COVID: NewYork,COVID,"Outpatient Care Centers, Home Health Care Services, and Other Ambulatory Health Care Services",0.3568435754189944,0.2604748603351955
+COVID: NewYork,COVID,"Parks, Recreational Camps, Museums, Historical Sites, and Similar Institutions",0.26298031865042176,0.23542642924086224
+COVID: NewYork,COVID,Performing Arts Companies and Motion Picture Theaters,0.41124260355029585,0.5680473372781065
+COVID: NewYork,COVID,Personal and Household Goods Repair and Maintenance,0.38636363636363635,0.26515151515151514
+COVID: NewYork,COVID,Personal and Laundry Services,0.3750963762528913,0.26985350809560527
+COVID: NewYork,COVID,"Real Estate Agents and Brokers, and Rental and Leasing Services",0.4114671163575042,0.2799325463743676
+COVID: NewYork,COVID,"Religious, Grantmaking, Civic, Professional, and Similar Organizations",0.39239418463081,0.4040678937191148
+COVID: NewYork,COVID,Restaurants and Other Eating Places,0.2598269409549236,0.29360444327906365
+COVID: NewYork,COVID,"Securities, Commodity Contracts, and Other Financial Investments and Related Activities",0.4498714652956298,0.37017994858611825
+COVID: NewYork,COVID,"Sound Recording Industries, Broadcasting (except Internet) and Telecommunications",0.42812006319115326,0.37756714060031593
+COVID: NewYork,COVID,Specialty Food Stores,0.2938496583143508,0.22779043280182232
+COVID: NewYork,COVID,Specialty Hospitals,0.3672316384180791,0.2401129943502825
+COVID: NewYork,COVID,"Spectator Sports, Sports Facilities, and Other Recreation Industries",0.26653696498054474,0.30800097276264593
+COVID: NewYork,COVID,"Sporting Goods, Hobby, and Musical Instrument Stores",0.30672112885258074,0.2773858150761233
+COVID: NewYork,COVID,Technical and Trade Schools,0.4186206896551724,0.3724137931034483
+COVID: NewYork,COVID,Transportation and Warehousing,0.3450899031811895,0.2503457814661134
+COVID: NewYork,COVID,"Traveler Arrangement, Reservation and Accommodation",0.40122615803814715,0.46185286103542234
+COVID: NewYork,COVID,Used Merchandise Stores and Other Miscellaneous Store Retailers,0.26585197140880795,0.24048881715471523
+COVID: LosAngeles,COVID,Activities Related to Credit Intermediation,0.40540540540540543,0.38996138996138996
+COVID: LosAngeles,COVID,"Administration of Public Programs, Space Research, National Security and International Affairs",0.3333333333333333,0.38095238095238093
+COVID: LosAngeles,COVID,Administrative and Support Services,0.3333333333333333,0.4444444444444444
+COVID: LosAngeles,COVID,"Advertising, Public Relations, and Other Services",0.3302752293577982,0.24464831804281345
+COVID: LosAngeles,COVID,Automobile Dealers,0.3361462728551336,0.22855133614627285
+COVID: LosAngeles,COVID,"Automotive Parts, Accessories, and Tire Stores",0.2680363115145724,0.1853798375537506
+COVID: LosAngeles,COVID,Automotive Repair and Maintenance,0.3662420382165605,0.2898089171974522
+COVID: LosAngeles,COVID,"Beer, Wine, and Distilled Alcoholic Beverage Supplies",0.3978494623655914,0.44623655913978494
+COVID: LosAngeles,COVID,"Beer, Wine, and Liquor Stores",0.24329501915708812,0.15613026819923373
+COVID: LosAngeles,COVID,Book Stores and News Dealers,0.34813084112149534,0.32242990654205606
+COVID: LosAngeles,COVID,Child Day Care Services,0.35900962861072905,0.5371389270976616
+COVID: LosAngeles,COVID,Clothing and Shoe Stores,0.29245861434702636,0.27590435315757206
+COVID: LosAngeles,COVID,"Community Food and Housing, and Emergency and Other Relief Services",0.3333333333333333,0.5454545454545454
+COVID: LosAngeles,COVID,"Construction, Utilities and Waste Management",0.28797083839611176,0.2065613608748481
+COVID: LosAngeles,COVID,Continuing Care Retirement Communities and Other Residential Care Facilities,0.36182902584493043,0.341948310139165
+COVID: LosAngeles,COVID,"Data Processing, Hosting, and Related Services",0.40425531914893614,0.2978723404255319
+COVID: LosAngeles,COVID,Depository Credit Intermediation,0.2810750279955207,0.23068309070548712
+COVID: LosAngeles,COVID,Drinking Places (Alcoholic Beverages),0.43201376936316693,0.5048766494549627
+COVID: LosAngeles,COVID,Electronic and Precision Equipment Repair and Maintenance,0.24,0.3
+COVID: LosAngeles,COVID,Electronics and Appliance Stores,0.32387312186978295,0.25598219254312743
+COVID: LosAngeles,COVID,Elementary and Secondary Schools,0.34245134139926353,0.7085744345081536
+COVID: LosAngeles,COVID,"Florists, Lawn and Garden Equipment and Supplies Stores",0.29658060013956733,0.23237962316817865
+COVID: LosAngeles,COVID,Furniture and Home Furnishing Stores,0.3131578947368421,0.2243421052631579
+COVID: LosAngeles,COVID,Gasoline Stations,0.15909929863418235,0.06201550387596899
+COVID: LosAngeles,COVID,General Medical and Surgical Hospitals,0.25654450261780104,0.14397905759162305
+COVID: LosAngeles,COVID,General Merchandise Stores,0.09164639091646391,0.0989456609894566
+COVID: LosAngeles,COVID,Grocery Stores,0.19990164740595034,0.1622817801819523
+COVID: LosAngeles,COVID,Grocery and Farm Product Raw Material Supplies,0.29305555555555557,0.275
+COVID: LosAngeles,COVID,Health and Personal Care Stores,0.27104300091491307,0.20333943275388838
+COVID: LosAngeles,COVID,Heavy Industries,0.3883495145631068,0.2686084142394822
+COVID: LosAngeles,COVID,Individual and Family Services,0.37050359712230213,0.5467625899280576
+COVID: LosAngeles,COVID,"Insurance, Funds, and Trusts",0.3687089715536105,0.34682713347921224
+COVID: LosAngeles,COVID,"Jewelry, Luggage, and Leather Goods Stores",0.35374149659863946,0.25170068027210885
+COVID: LosAngeles,COVID,"Junior Colleges, Colleges, Universities, and Professional Schools",0.4401041666666667,0.59375
+COVID: LosAngeles,COVID,"Justice, Public Order, Executive, Legislative, and Other General Government Support",0.3868954758190328,0.2620904836193448
+COVID: LosAngeles,COVID,Legal and Accounting Services,0.3611111111111111,0.3055555555555556
+COVID: LosAngeles,COVID,Lessors of Real Estate,0.14956982131039048,0.11912640635340833
+COVID: LosAngeles,COVID,Light Industries,0.3764861294583884,0.29722589167767505
+COVID: LosAngeles,COVID,Management of Companies and Enterprises,0.4915254237288136,0.5310734463276836
+COVID: LosAngeles,COVID,"Management, Scientific, Technical, and Design Services",0.42727272727272725,0.3
+COVID: LosAngeles,COVID,Medical and Diagnostic Laboratories,0.4,0.18888888888888888
+COVID: LosAngeles,COVID,Nondepository Credit Intermediation,0.2920353982300885,0.2920353982300885
+COVID: LosAngeles,COVID,Nursing Care Facilities (Skilled Nursing Facilities),0.34930139720558884,0.2834331337325349
+COVID: LosAngeles,COVID,"Office Supplies, Stationery, and Gift Stores",0.29754322111010006,0.26387625113739765
+COVID: LosAngeles,COVID,Offices of Dentists,0.3362131029517639,0.2606191504679626
+COVID: LosAngeles,COVID,Offices of Other Health Practitioners,0.37322782723376197,0.3231124299373557
+COVID: LosAngeles,COVID,Offices of Physicians,0.3646766169154229,0.27064676616915423
+COVID: LosAngeles,COVID,Other Information Services,0.44171779141104295,0.6595092024539877
+COVID: LosAngeles,COVID,"Outpatient Care Centers, Home Health Care Services, and Other Ambulatory Health Care Services",0.35389133627019087,0.26284875183553597
+COVID: LosAngeles,COVID,"Parks, Recreational Camps, Museums, Historical Sites, and Similar Institutions",0.24714828897338403,0.23954372623574144
+COVID: LosAngeles,COVID,Performing Arts Companies and Motion Picture Theaters,0.40492170022371365,0.5816554809843401
+COVID: LosAngeles,COVID,Personal and Household Goods Repair and Maintenance,0.29494949494949496,0.2767676767676768
+COVID: LosAngeles,COVID,Personal and Laundry Services,0.32922655715263516,0.2758384668035592
+COVID: LosAngeles,COVID,"Real Estate Agents and Brokers, and Rental and Leasing Services",0.36813186813186816,0.34065934065934067
+COVID: LosAngeles,COVID,"Religious, Grantmaking, Civic, Professional, and Similar Organizations",0.36785241055957596,0.4034247273468556
+COVID: LosAngeles,COVID,Restaurants and Other Eating Places,0.26574822474557414,0.2871494486076115
+COVID: LosAngeles,COVID,"Securities, Commodity Contracts, and Other Financial Investments and Related Activities",0.37910447761194027,0.373134328358209
+COVID: LosAngeles,COVID,"Sound Recording Industries, Broadcasting (except Internet) and Telecommunications",0.3617021276595745,0.3425531914893617
+COVID: LosAngeles,COVID,Specialty Food Stores,0.29547738693467335,0.2221105527638191
+COVID: LosAngeles,COVID,Specialty Hospitals,0.37606837606837606,0.28205128205128205
+COVID: LosAngeles,COVID,"Spectator Sports, Sports Facilities, and Other Recreation Industries",0.31789931634555624,0.3660658794282163
+COVID: LosAngeles,COVID,"Sporting Goods, Hobby, and Musical Instrument Stores",0.2770797962648557,0.23056027164685908
+COVID: LosAngeles,COVID,Technical and Trade Schools,0.3786008230452675,0.37037037037037035
+COVID: LosAngeles,COVID,Transportation and Warehousing,0.31191088260497,0.2493573264781491
+COVID: LosAngeles,COVID,"Traveler Arrangement, Reservation and Accommodation",0.3495400788436268,0.34625492772667543
+COVID: LosAngeles,COVID,Used Merchandise Stores and Other Miscellaneous Store Retailers,0.27232455117743065,0.21287013289811144
+COVID: Chicago,COVID,Activities Related to Credit Intermediation,0.3620689655172414,0.28160919540229884
+COVID: Chicago,COVID,"Administration of Public Programs, Space Research, National Security and International Affairs",0.25,0.4318181818181818
+COVID: Chicago,COVID,Administrative and Support Services,0.5081967213114754,0.3114754098360656
+COVID: Chicago,COVID,"Advertising, Public Relations, and Other Services",0.29329608938547486,0.19273743016759776
+COVID: Chicago,COVID,Automobile Dealers,0.31636363636363635,0.19272727272727272
+COVID: Chicago,COVID,"Automotive Parts, Accessories, and Tire Stores",0.2878315132605304,0.1606864274570983
+COVID: Chicago,COVID,Automotive Repair and Maintenance,0.4091743119266055,0.25871559633027524
+COVID: Chicago,COVID,"Beer, Wine, and Distilled Alcoholic Beverage Supplies",0.38974358974358975,0.36923076923076925
+COVID: Chicago,COVID,"Beer, Wine, and Liquor Stores",0.2590738423028786,0.16645807259073842
+COVID: Chicago,COVID,Book Stores and News Dealers,0.3283018867924528,0.3169811320754717
+COVID: Chicago,COVID,Child Day Care Services,0.35487661574618096,0.43301997649823737
+COVID: Chicago,COVID,Clothing and Shoe Stores,0.3018181818181818,0.29454545454545455
+COVID: Chicago,COVID,"Community Food and Housing, and Emergency and Other Relief Services",0.2037037037037037,0.4444444444444444
+COVID: Chicago,COVID,"Construction, Utilities and Waste Management",0.26907630522088355,0.1606425702811245
+COVID: Chicago,COVID,Continuing Care Retirement Communities and Other Residential Care Facilities,0.43902439024390244,0.3902439024390244
+COVID: Chicago,COVID,"Data Processing, Hosting, and Related Services",0.5942028985507246,0.463768115942029
+COVID: Chicago,COVID,Depository Credit Intermediation,0.3020439061317184,0.16956850870552612
+COVID: Chicago,COVID,Drinking Places (Alcoholic Beverages),0.3955981941309255,0.4791196388261851
+COVID: Chicago,COVID,Electronic and Precision Equipment Repair and Maintenance,0.2553191489361702,0.1702127659574468
+COVID: Chicago,COVID,Electronics and Appliance Stores,0.31216931216931215,0.24867724867724866
+COVID: Chicago,COVID,Elementary and Secondary Schools,0.28080636002271436,0.6439522998296422
+COVID: Chicago,COVID,"Florists, Lawn and Garden Equipment and Supplies Stores",0.27544097693351427,0.25780189959294436
+COVID: Chicago,COVID,Furniture and Home Furnishing Stores,0.30973451327433627,0.2245575221238938
+COVID: Chicago,COVID,Gasoline Stations,0.16256366723259763,0.07173174872665534
+COVID: Chicago,COVID,General Medical and Surgical Hospitals,0.24411764705882352,0.18529411764705883
+COVID: Chicago,COVID,General Merchandise Stores,0.10184372256365233,0.08779631255487269
+COVID: Chicago,COVID,Grocery Stores,0.20523065746458408,0.1670904467853251
+COVID: Chicago,COVID,Grocery and Farm Product Raw Material Supplies,0.3388235294117647,0.2564705882352941
+COVID: Chicago,COVID,Health and Personal Care Stores,0.2403583950136346,0.19361121932216596
+COVID: Chicago,COVID,Heavy Industries,0.3875739644970414,0.25443786982248523
+COVID: Chicago,COVID,Individual and Family Services,0.3446601941747573,0.5533980582524272
+COVID: Chicago,COVID,"Insurance, Funds, and Trusts",0.3943502824858757,0.3559322033898305
+COVID: Chicago,COVID,"Jewelry, Luggage, and Leather Goods Stores",0.3374485596707819,0.2880658436213992
+COVID: Chicago,COVID,"Junior Colleges, Colleges, Universities, and Professional Schools",0.4028776978417266,0.6366906474820144
+COVID: Chicago,COVID,"Justice, Public Order, Executive, Legislative, and Other General Government Support",0.37054631828978624,0.2589073634204275
+COVID: Chicago,COVID,Legal and Accounting Services,0.31666666666666665,0.2833333333333333
+COVID: Chicago,COVID,Lessors of Real Estate,0.15165511932255582,0.09853733641262509
+COVID: Chicago,COVID,Light Industries,0.3776041666666667,0.22916666666666666
+COVID: Chicago,COVID,Management of Companies and Enterprises,0.41545893719806765,0.4492753623188406
+COVID: Chicago,COVID,"Management, Scientific, Technical, and Design Services",0.41237113402061853,0.36082474226804123
+COVID: Chicago,COVID,Medical and Diagnostic Laboratories,0.4069767441860465,0.27906976744186046
+COVID: Chicago,COVID,Nondepository Credit Intermediation,0.40425531914893614,0.30851063829787234
+COVID: Chicago,COVID,Nursing Care Facilities (Skilled Nursing Facilities),0.4395229982964225,0.3594548551959114
+COVID: Chicago,COVID,"Office Supplies, Stationery, and Gift Stores",0.3166421207658321,0.2606774668630339
+COVID: Chicago,COVID,Offices of Dentists,0.3655280722418532,0.254416961130742
+COVID: Chicago,COVID,Offices of Other Health Practitioners,0.4118636937315944,0.31426167437946995
+COVID: Chicago,COVID,Offices of Physicians,0.38906009244992296,0.2630970724191063
+COVID: Chicago,COVID,Other Information Services,0.34049079754601225,0.6901840490797546
+COVID: Chicago,COVID,"Outpatient Care Centers, Home Health Care Services, and Other Ambulatory Health Care Services",0.3758099352051836,0.32397408207343414
+COVID: Chicago,COVID,"Parks, Recreational Camps, Museums, Historical Sites, and Similar Institutions",0.2495749744984699,0.24923495409724583
+COVID: Chicago,COVID,Performing Arts Companies and Motion Picture Theaters,0.3920704845814978,0.5991189427312775
+COVID: Chicago,COVID,Personal and Household Goods Repair and Maintenance,0.33513513513513515,0.2864864864864865
+COVID: Chicago,COVID,Personal and Laundry Services,0.37576126674786847,0.2838002436053593
+COVID: Chicago,COVID,"Real Estate Agents and Brokers, and Rental and Leasing Services",0.3620689655172414,0.3050397877984085
+COVID: Chicago,COVID,"Religious, Grantmaking, Civic, Professional, and Similar Organizations",0.37325754499932334,0.43767762890783596
+COVID: Chicago,COVID,Restaurants and Other Eating Places,0.2575657532739078,0.30499614834378785
+COVID: Chicago,COVID,"Securities, Commodity Contracts, and Other Financial Investments and Related Activities",0.43621399176954734,0.35802469135802467
+COVID: Chicago,COVID,"Sound Recording Industries, Broadcasting (except Internet) and Telecommunications",0.3253333333333333,0.3253333333333333
+COVID: Chicago,COVID,Specialty Food Stores,0.3281853281853282,0.22972972972972974
+COVID: Chicago,COVID,Specialty Hospitals,0.3605769230769231,0.2980769230769231
+COVID: Chicago,COVID,"Spectator Sports, Sports Facilities, and Other Recreation Industries",0.288135593220339,0.32228315054835494
+COVID: Chicago,COVID,"Sporting Goods, Hobby, and Musical Instrument Stores",0.24592592592592594,0.23555555555555555
+COVID: Chicago,COVID,Technical and Trade Schools,0.41849529780564265,0.3934169278996865
+COVID: Chicago,COVID,Transportation and Warehousing,0.3065764023210832,0.23017408123791103
+COVID: Chicago,COVID,"Traveler Arrangement, Reservation and Accommodation",0.41411764705882353,0.45176470588235296
+COVID: Chicago,COVID,Used Merchandise Stores and Other Miscellaneous Store Retailers,0.26733436055469956,0.19915254237288135
+COVID: Dallas,COVID,Activities Related to Credit Intermediation,0.43884892086330934,0.37410071942446044
+COVID: Dallas,COVID,"Administration of Public Programs, Space Research, National Security and International Affairs",0.3728813559322034,0.3728813559322034
+COVID: Dallas,COVID,Administrative and Support Services,0.4107142857142857,0.4642857142857143
+COVID: Dallas,COVID,"Advertising, Public Relations, and Other Services",0.3076923076923077,0.1888111888111888
+COVID: Dallas,COVID,Automobile Dealers,0.36960431654676257,0.33723021582733814
+COVID: Dallas,COVID,"Automotive Parts, Accessories, and Tire Stores",0.27266187050359714,0.239568345323741
+COVID: Dallas,COVID,Automotive Repair and Maintenance,0.4157303370786517,0.3348314606741573
+COVID: Dallas,COVID,"Beer, Wine, and Distilled Alcoholic Beverage Supplies",0.3958333333333333,0.3229166666666667
+COVID: Dallas,COVID,"Beer, Wine, and Liquor Stores",0.2584856396866841,0.2010443864229765
+COVID: Dallas,COVID,Book Stores and News Dealers,0.25161290322580643,0.3096774193548387
+COVID: Dallas,COVID,Child Day Care Services,0.3513215859030837,0.4900881057268722
+COVID: Dallas,COVID,Clothing and Shoe Stores,0.3056696795398521,0.36318816762530814
+COVID: Dallas,COVID,"Community Food and Housing, and Emergency and Other Relief Services",0.34146341463414637,0.6585365853658537
+COVID: Dallas,COVID,"Construction, Utilities and Waste Management",0.31046312178387653,0.2058319039451115
+COVID: Dallas,COVID,Continuing Care Retirement Communities and Other Residential Care Facilities,0.5425531914893617,0.43617021276595747
+COVID: Dallas,COVID,"Data Processing, Hosting, and Related Services",0.7101449275362319,0.6231884057971014
+COVID: Dallas,COVID,Depository Credit Intermediation,0.3433874709976798,0.2494199535962877
+COVID: Dallas,COVID,Drinking Places (Alcoholic Beverages),0.35661764705882354,0.3958333333333333
+COVID: Dallas,COVID,Electronic and Precision Equipment Repair and Maintenance,0.40816326530612246,0.30612244897959184
+COVID: Dallas,COVID,Electronics and Appliance Stores,0.3344226579520697,0.36492374727668847
+COVID: Dallas,COVID,Elementary and Secondary Schools,0.21621621621621623,0.47147147147147145
+COVID: Dallas,COVID,"Florists, Lawn and Garden Equipment and Supplies Stores",0.29484029484029484,0.2628992628992629
+COVID: Dallas,COVID,Furniture and Home Furnishing Stores,0.3401688781664656,0.25331724969843183
+COVID: Dallas,COVID,Gasoline Stations,0.15397703105061675,0.09783071033602722
+COVID: Dallas,COVID,General Medical and Surgical Hospitals,0.35655737704918034,0.20081967213114754
+COVID: Dallas,COVID,General Merchandise Stores,0.08626465661641541,0.10217755443886097
+COVID: Dallas,COVID,Grocery Stores,0.21216278006401462,0.2240512117055327
+COVID: Dallas,COVID,Grocery and Farm Product Raw Material Supplies,0.3298611111111111,0.2881944444444444
+COVID: Dallas,COVID,Health and Personal Care Stores,0.24643196955280686,0.21503330161750714
+COVID: Dallas,COVID,Heavy Industries,0.43467336683417085,0.3065326633165829
+COVID: Dallas,COVID,Individual and Family Services,0.3422818791946309,0.5838926174496645
+COVID: Dallas,COVID,"Insurance, Funds, and Trusts",0.44683136412459723,0.4178302900107411
+COVID: Dallas,COVID,"Jewelry, Luggage, and Leather Goods Stores",0.3598014888337469,0.3176178660049628
+COVID: Dallas,COVID,"Junior Colleges, Colleges, Universities, and Professional Schools",0.43548387096774194,0.5860215053763441
+COVID: Dallas,COVID,"Justice, Public Order, Executive, Legislative, and Other General Government Support",0.4171539961013645,0.27485380116959063
+COVID: Dallas,COVID,Legal and Accounting Services,0.4423076923076923,0.4230769230769231
+COVID: Dallas,COVID,Lessors of Real Estate,0.16556291390728478,0.1434878587196468
+COVID: Dallas,COVID,Light Industries,0.4,0.2828282828282828
+COVID: Dallas,COVID,Management of Companies and Enterprises,0.44508670520231214,0.5953757225433526
+COVID: Dallas,COVID,"Management, Scientific, Technical, and Design Services",0.45161290322580644,0.45161290322580644
+COVID: Dallas,COVID,Medical and Diagnostic Laboratories,0.3935483870967742,0.33548387096774196
+COVID: Dallas,COVID,Nondepository Credit Intermediation,0.46842105263157896,0.37894736842105264
+COVID: Dallas,COVID,Nursing Care Facilities (Skilled Nursing Facilities),0.43902439024390244,0.5
+COVID: Dallas,COVID,"Office Supplies, Stationery, and Gift Stores",0.3302540415704388,0.2748267898383372
+COVID: Dallas,COVID,Offices of Dentists,0.3782608695652174,0.28369565217391307
+COVID: Dallas,COVID,Offices of Other Health Practitioners,0.42980935875216636,0.37146158290005776
+COVID: Dallas,COVID,Offices of Physicians,0.3782876329043089,0.2932288752098489
+COVID: Dallas,COVID,Other Information Services,0.28368794326241137,0.7021276595744681
+COVID: Dallas,COVID,"Outpatient Care Centers, Home Health Care Services, and Other Ambulatory Health Care Services",0.38038496791934007,0.2804766269477543
+COVID: Dallas,COVID,"Parks, Recreational Camps, Museums, Historical Sites, and Similar Institutions",0.2570162481536189,0.24852289512555392
+COVID: Dallas,COVID,Performing Arts Companies and Motion Picture Theaters,0.379746835443038,0.6329113924050633
+COVID: Dallas,COVID,Personal and Household Goods Repair and Maintenance,0.37662337662337664,0.34415584415584416
+COVID: Dallas,COVID,Personal and Laundry Services,0.3694029850746269,0.29328358208955224
+COVID: Dallas,COVID,"Real Estate Agents and Brokers, and Rental and Leasing Services",0.42317073170731706,0.36585365853658536
+COVID: Dallas,COVID,"Religious, Grantmaking, Civic, Professional, and Similar Organizations",0.40781563126252507,0.47580876037789865
+COVID: Dallas,COVID,Restaurants and Other Eating Places,0.21918192661194136,0.2344067915526556
+COVID: Dallas,COVID,"Securities, Commodity Contracts, and Other Financial Investments and Related Activities",0.4577777777777778,0.48444444444444446
+COVID: Dallas,COVID,"Sound Recording Industries, Broadcasting (except Internet) and Telecommunications",0.36827195467422097,0.3937677053824363
+COVID: Dallas,COVID,Specialty Food Stores,0.24324324324324326,0.21081081081081082
+COVID: Dallas,COVID,Specialty Hospitals,0.416289592760181,0.25339366515837103
+COVID: Dallas,COVID,"Spectator Sports, Sports Facilities, and Other Recreation Industries",0.2750096562379297,0.2688296639629201
+COVID: Dallas,COVID,"Sporting Goods, Hobby, and Musical Instrument Stores",0.2633832976445396,0.215203426124197
+COVID: Dallas,COVID,Technical and Trade Schools,0.43846153846153846,0.4173076923076923
+COVID: Dallas,COVID,Transportation and Warehousing,0.33608815426997246,0.3002754820936639
+COVID: Dallas,COVID,"Traveler Arrangement, Reservation and Accommodation",0.35060975609756095,0.35365853658536583
+COVID: Dallas,COVID,Used Merchandise Stores and Other Miscellaneous Store Retailers,0.25610417797069995,0.20835594139989147
+COVID: Houston,COVID,Activities Related to Credit Intermediation,0.46218487394957986,0.42857142857142855
+COVID: Houston,COVID,"Administration of Public Programs, Space Research, National Security and International Affairs",0.5263157894736842,0.5789473684210527
+COVID: Houston,COVID,Administrative and Support Services,0.43243243243243246,0.40540540540540543
+COVID: Houston,COVID,"Advertising, Public Relations, and Other Services",0.3754152823920266,0.22259136212624583
+COVID: Houston,COVID,Automobile Dealers,0.36082474226804123,0.33298969072164947
+COVID: Houston,COVID,"Automotive Parts, Accessories, and Tire Stores",0.29208250166334,0.24550898203592814
+COVID: Houston,COVID,Automotive Repair and Maintenance,0.37276785714285715,0.32142857142857145
+COVID: Houston,COVID,"Beer, Wine, and Distilled Alcoholic Beverage Supplies",0.3695652173913043,0.32608695652173914
+COVID: Houston,COVID,"Beer, Wine, and Liquor Stores",0.2875,0.1825
+COVID: Houston,COVID,Book Stores and News Dealers,0.312,0.384
+COVID: Houston,COVID,Child Day Care Services,0.341534856473345,0.5008787346221442
+COVID: Houston,COVID,Clothing and Shoe Stores,0.30223880597014924,0.29850746268656714
+COVID: Houston,COVID,"Community Food and Housing, and Emergency and Other Relief Services",0.525,0.675
+COVID: Houston,COVID,"Construction, Utilities and Waste Management",0.3132530120481928,0.21858864027538727
+COVID: Houston,COVID,Continuing Care Retirement Communities and Other Residential Care Facilities,0.391304347826087,0.4492753623188406
+COVID: Houston,COVID,"Data Processing, Hosting, and Related Services",0.34615384615384615,0.5384615384615384
+COVID: Houston,COVID,Depository Credit Intermediation,0.3341176470588235,0.2211764705882353
+COVID: Houston,COVID,Drinking Places (Alcoholic Beverages),0.37058261700095513,0.41165234001910217
+COVID: Houston,COVID,Electronic and Precision Equipment Repair and Maintenance,0.35294117647058826,0.39215686274509803
+COVID: Houston,COVID,Electronics and Appliance Stores,0.3492063492063492,0.36961451247165533
+COVID: Houston,COVID,Elementary and Secondary Schools,0.2280248190279214,0.4793174767321613
+COVID: Houston,COVID,"Florists, Lawn and Garden Equipment and Supplies Stores",0.34292565947242204,0.328537170263789
+COVID: Houston,COVID,Furniture and Home Furnishing Stores,0.3386243386243386,0.30423280423280424
+COVID: Houston,COVID,Gasoline Stations,0.17475728155339806,0.09440910612654838
+COVID: Houston,COVID,General Medical and Surgical Hospitals,0.3241106719367589,0.20948616600790515
+COVID: Houston,COVID,General Merchandise Stores,0.09389671361502347,0.11455399061032864
+COVID: Houston,COVID,Grocery Stores,0.22316784869976358,0.23546099290780143
+COVID: Houston,COVID,Grocery and Farm Product Raw Material Supplies,0.3901639344262295,0.3180327868852459
+COVID: Houston,COVID,Health and Personal Care Stores,0.2532771535580524,0.24250936329588016
+COVID: Houston,COVID,Heavy Industries,0.40046296296296297,0.3402777777777778
+COVID: Houston,COVID,Individual and Family Services,0.3671875,0.5078125
+COVID: Houston,COVID,"Insurance, Funds, and Trusts",0.4191780821917808,0.42191780821917807
+COVID: Houston,COVID,"Jewelry, Luggage, and Leather Goods Stores",0.3865979381443299,0.3788659793814433
+COVID: Houston,COVID,"Junior Colleges, Colleges, Universities, and Professional Schools",0.42777777777777776,0.6333333333333333
+COVID: Houston,COVID,"Justice, Public Order, Executive, Legislative, and Other General Government Support",0.42424242424242425,0.3076923076923077
+COVID: Houston,COVID,Legal and Accounting Services,0.375,0.375
+COVID: Houston,COVID,Lessors of Real Estate,0.16819571865443425,0.1559633027522936
+COVID: Houston,COVID,Light Industries,0.4084507042253521,0.3028169014084507
+COVID: Houston,COVID,Management of Companies and Enterprises,0.39097744360902253,0.5714285714285714
+COVID: Houston,COVID,"Management, Scientific, Technical, and Design Services",0.4666666666666667,0.4444444444444444
+COVID: Houston,COVID,Medical and Diagnostic Laboratories,0.42857142857142855,0.33613445378151263
+COVID: Houston,COVID,Nondepository Credit Intermediation,0.4462809917355372,0.371900826446281
+COVID: Houston,COVID,Nursing Care Facilities (Skilled Nursing Facilities),0.44129554655870445,0.4898785425101215
+COVID: Houston,COVID,"Office Supplies, Stationery, and Gift Stores",0.29707112970711297,0.25732217573221755
+COVID: Houston,COVID,Offices of Dentists,0.3592592592592593,0.29703703703703704
+COVID: Houston,COVID,Offices of Other Health Practitioners,0.4219948849104859,0.38704177323103156
+COVID: Houston,COVID,Offices of Physicians,0.37990685296074517,0.3047238855622089
+COVID: Houston,COVID,Other Information Services,0.4056603773584906,0.6698113207547169
+COVID: Houston,COVID,"Outpatient Care Centers, Home Health Care Services, and Other Ambulatory Health Care Services",0.40852819807427787,0.3356258596973865
+COVID: Houston,COVID,"Parks, Recreational Camps, Museums, Historical Sites, and Similar Institutions",0.28778228141285467,0.280833815865663
+COVID: Houston,COVID,Performing Arts Companies and Motion Picture Theaters,0.3697478991596639,0.6470588235294118
+COVID: Houston,COVID,Personal and Household Goods Repair and Maintenance,0.3516483516483517,0.4725274725274725
+COVID: Houston,COVID,Personal and Laundry Services,0.38315217391304346,0.32971014492753625
+COVID: Houston,COVID,"Real Estate Agents and Brokers, and Rental and Leasing Services",0.40583232077764275,0.34750911300121506
+COVID: Houston,COVID,"Religious, Grantmaking, Civic, Professional, and Similar Organizations",0.4037363777893098,0.47483134405812144
+COVID: Houston,COVID,Restaurants and Other Eating Places,0.22667582837074363,0.22682852343869292
+COVID: Houston,COVID,"Securities, Commodity Contracts, and Other Financial Investments and Related Activities",0.4411764705882353,0.4294117647058823
+COVID: Houston,COVID,"Sound Recording Industries, Broadcasting (except Internet) and Telecommunications",0.3682795698924731,0.3467741935483871
+COVID: Houston,COVID,Specialty Food Stores,0.2572298325722983,0.2085235920852359
+COVID: Houston,COVID,Specialty Hospitals,0.4774193548387097,0.36774193548387096
+COVID: Houston,COVID,"Spectator Sports, Sports Facilities, and Other Recreation Industries",0.27241379310344827,0.2642241379310345
+COVID: Houston,COVID,"Sporting Goods, Hobby, and Musical Instrument Stores",0.26380368098159507,0.20368098159509201
+COVID: Houston,COVID,Technical and Trade Schools,0.39587242026266417,0.3883677298311445
+COVID: Houston,COVID,Transportation and Warehousing,0.3601108033240997,0.3407202216066482
+COVID: Houston,COVID,"Traveler Arrangement, Reservation and Accommodation",0.3673245614035088,0.39144736842105265
+COVID: Houston,COVID,Used Merchandise Stores and Other Miscellaneous Store Retailers,0.27177700348432055,0.2415795586527294
+COVID: Washington,COVID,Activities Related to Credit Intermediation,0.39622641509433965,0.4339622641509434
+COVID: Washington,COVID,"Administration of Public Programs, Space Research, National Security and International Affairs",0.3945578231292517,0.3469387755102041
+COVID: Washington,COVID,Administrative and Support Services,0.40816326530612246,0.46938775510204084
+COVID: Washington,COVID,"Advertising, Public Relations, and Other Services",0.2742616033755274,0.17721518987341772
+COVID: Washington,COVID,Automobile Dealers,0.3167808219178082,0.1695205479452055
+COVID: Washington,COVID,"Automotive Parts, Accessories, and Tire Stores",0.25038880248833595,0.16485225505443235
+COVID: Washington,COVID,Automotive Repair and Maintenance,0.3697916666666667,0.296875
+COVID: Washington,COVID,"Beer, Wine, and Distilled Alcoholic Beverage Supplies",0.24757281553398058,0.21844660194174756
+COVID: Washington,COVID,"Beer, Wine, and Liquor Stores",0.21458333333333332,0.1375
+COVID: Washington,COVID,Book Stores and News Dealers,0.32432432432432434,0.30405405405405406
+COVID: Washington,COVID,Child Day Care Services,0.36554132712456344,0.5343422584400466
+COVID: Washington,COVID,Clothing and Shoe Stores,0.2978723404255319,0.26443768996960487
+COVID: Washington,COVID,"Community Food and Housing, and Emergency and Other Relief Services",0.43636363636363634,0.5454545454545454
+COVID: Washington,COVID,"Construction, Utilities and Waste Management",0.2625570776255708,0.18949771689497716
+COVID: Washington,COVID,Continuing Care Retirement Communities and Other Residential Care Facilities,0.3333333333333333,0.4444444444444444
+COVID: Washington,COVID,"Data Processing, Hosting, and Related Services",0.5258620689655172,0.3879310344827586
+COVID: Washington,COVID,Depository Credit Intermediation,0.3252279635258359,0.22644376899696048
+COVID: Washington,COVID,Drinking Places (Alcoholic Beverages),0.44398340248962653,0.47164591977869985
+COVID: Washington,COVID,Electronic and Precision Equipment Repair and Maintenance,0.32142857142857145,0.42857142857142855
+COVID: Washington,COVID,Electronics and Appliance Stores,0.27978339350180503,0.29061371841155237
+COVID: Washington,COVID,Elementary and Secondary Schools,0.3137966804979253,0.7282157676348547
+COVID: Washington,COVID,"Florists, Lawn and Garden Equipment and Supplies Stores",0.2996742671009772,0.23127035830618892
+COVID: Washington,COVID,Furniture and Home Furnishing Stores,0.31237721021611004,0.2180746561886051
+COVID: Washington,COVID,Gasoline Stations,0.15797317436661698,0.06482861400894188
+COVID: Washington,COVID,General Medical and Surgical Hospitals,0.216,0.136
+COVID: Washington,COVID,General Merchandise Stores,0.09945750452079566,0.081374321880651
+COVID: Washington,COVID,Grocery Stores,0.17682263329706202,0.14526659412404788
+COVID: Washington,COVID,Grocery and Farm Product Raw Material Supplies,0.33658536585365856,0.2780487804878049
+COVID: Washington,COVID,Health and Personal Care Stores,0.248868778280543,0.19909502262443438
+COVID: Washington,COVID,Heavy Industries,0.3786407766990291,0.27184466019417475
+COVID: Washington,COVID,Individual and Family Services,0.4015151515151515,0.5151515151515151
+COVID: Washington,COVID,"Insurance, Funds, and Trusts",0.384375,0.30625
+COVID: Washington,COVID,"Jewelry, Luggage, and Leather Goods Stores",0.29707112970711297,0.25523012552301255
+COVID: Washington,COVID,"Junior Colleges, Colleges, Universities, and Professional Schools",0.39086294416243655,0.6091370558375635
+COVID: Washington,COVID,"Justice, Public Order, Executive, Legislative, and Other General Government Support",0.411214953271028,0.3052959501557632
+COVID: Washington,COVID,Legal and Accounting Services,0.3684210526315789,0.39473684210526316
+COVID: Washington,COVID,Lessors of Real Estate,0.11720430107526882,0.09247311827956989
+COVID: Washington,COVID,Light Industries,0.34615384615384615,0.3076923076923077
+COVID: Washington,COVID,Management of Companies and Enterprises,0.5,0.6774193548387096
+COVID: Washington,COVID,"Management, Scientific, Technical, and Design Services",0.6470588235294118,0.29411764705882354
+COVID: Washington,COVID,Medical and Diagnostic Laboratories,0.27956989247311825,0.22580645161290322
+COVID: Washington,COVID,Nondepository Credit Intermediation,0.2857142857142857,0.23809523809523808
+COVID: Washington,COVID,Nursing Care Facilities (Skilled Nursing Facilities),0.5217391304347826,0.42028985507246375
+COVID: Washington,COVID,"Office Supplies, Stationery, and Gift Stores",0.2479108635097493,0.2395543175487465
+COVID: Washington,COVID,Offices of Dentists,0.3613950691521347,0.2723992784125075
+COVID: Washington,COVID,Offices of Other Health Practitioners,0.40636846095526913,0.3434420015163002
+COVID: Washington,COVID,Offices of Physicians,0.35502210991787747,0.27668982943777637
+COVID: Washington,COVID,Other Information Services,0.4,0.7625
+COVID: Washington,COVID,"Outpatient Care Centers, Home Health Care Services, and Other Ambulatory Health Care Services",0.3751987281399046,0.3052464228934817
+COVID: Washington,COVID,"Parks, Recreational Camps, Museums, Historical Sites, and Similar Institutions",0.2805755395683453,0.22439191503939707
+COVID: Washington,COVID,Performing Arts Companies and Motion Picture Theaters,0.42201834862385323,0.6605504587155964
+COVID: Washington,COVID,Personal and Household Goods Repair and Maintenance,0.32407407407407407,0.37037037037037035
+COVID: Washington,COVID,Personal and Laundry Services,0.3250915750915751,0.31959706959706957
+COVID: Washington,COVID,"Real Estate Agents and Brokers, and Rental and Leasing Services",0.3173913043478261,0.2782608695652174
+COVID: Washington,COVID,"Religious, Grantmaking, Civic, Professional, and Similar Organizations",0.368186638388123,0.4222693531283139
+COVID: Washington,COVID,Restaurants and Other Eating Places,0.2665979960670475,0.27352748384680214
+COVID: Washington,COVID,"Securities, Commodity Contracts, and Other Financial Investments and Related Activities",0.35344827586206895,0.3706896551724138
+COVID: Washington,COVID,"Sound Recording Industries, Broadcasting (except Internet) and Telecommunications",0.32934131736526945,0.3712574850299401
+COVID: Washington,COVID,Specialty Food Stores,0.2972027972027972,0.23076923076923078
+COVID: Washington,COVID,Specialty Hospitals,0.381294964028777,0.2517985611510791
+COVID: Washington,COVID,"Spectator Sports, Sports Facilities, and Other Recreation Industries",0.2733990147783251,0.30008210180623973
+COVID: Washington,COVID,"Sporting Goods, Hobby, and Musical Instrument Stores",0.27426810477657937,0.1617873651771957
+COVID: Washington,COVID,Technical and Trade Schools,0.38846153846153847,0.39615384615384613
+COVID: Washington,COVID,Transportation and Warehousing,0.270935960591133,0.25779967159277506
+COVID: Washington,COVID,"Traveler Arrangement, Reservation and Accommodation",0.39077340569877883,0.3487109905020353
+COVID: Washington,COVID,Used Merchandise Stores and Other Miscellaneous Store Retailers,0.26510878323932313,0.1925866236905721
+COVID: Philadelphia,COVID,Activities Related to Credit Intermediation,0.42857142857142855,0.42857142857142855
+COVID: Philadelphia,COVID,"Administration of Public Programs, Space Research, National Security and International Affairs",0.352112676056338,0.323943661971831
+COVID: Philadelphia,COVID,Administrative and Support Services,0.5853658536585366,0.5365853658536586
+COVID: Philadelphia,COVID,"Advertising, Public Relations, and Other Services",0.26625386996904027,0.18575851393188855
+COVID: Philadelphia,COVID,Automobile Dealers,0.3262316910785619,0.1904127829560586
+COVID: Philadelphia,COVID,"Automotive Parts, Accessories, and Tire Stores",0.288021534320323,0.17227456258411844
+COVID: Philadelphia,COVID,Automotive Repair and Maintenance,0.32,0.236
+COVID: Philadelphia,COVID,"Beer, Wine, and Distilled Alcoholic Beverage Supplies",0.37823834196891193,0.32124352331606215
+COVID: Philadelphia,COVID,"Beer, Wine, and Liquor Stores",0.22288261515601784,0.1411589895988113
+COVID: Philadelphia,COVID,Book Stores and News Dealers,0.31746031746031744,0.30687830687830686
+COVID: Philadelphia,COVID,Child Day Care Services,0.31413612565445026,0.4848167539267016
+COVID: Philadelphia,COVID,Clothing and Shoe Stores,0.2911392405063291,0.2742616033755274
+COVID: Philadelphia,COVID,"Community Food and Housing, and Emergency and Other Relief Services",0.2909090909090909,0.4
+COVID: Philadelphia,COVID,"Construction, Utilities and Waste Management",0.2711864406779661,0.19915254237288135
+COVID: Philadelphia,COVID,Continuing Care Retirement Communities and Other Residential Care Facilities,0.5263157894736842,0.34210526315789475
+COVID: Philadelphia,COVID,"Data Processing, Hosting, and Related Services",0.5454545454545454,0.5
+COVID: Philadelphia,COVID,Depository Credit Intermediation,0.30288461538461536,0.17548076923076922
+COVID: Philadelphia,COVID,Drinking Places (Alcoholic Beverages),0.3590047393364929,0.4940758293838863
+COVID: Philadelphia,COVID,Electronic and Precision Equipment Repair and Maintenance,0.2647058823529412,0.3235294117647059
+COVID: Philadelphia,COVID,Electronics and Appliance Stores,0.2635814889336016,0.30181086519114686
+COVID: Philadelphia,COVID,Elementary and Secondary Schools,0.260543580131209,0.6551077788191191
+COVID: Philadelphia,COVID,"Florists, Lawn and Garden Equipment and Supplies Stores",0.25625,0.21666666666666667
+COVID: Philadelphia,COVID,Furniture and Home Furnishing Stores,0.2756183745583039,0.19964664310954064
+COVID: Philadelphia,COVID,Gasoline Stations,0.18828828828828828,0.08648648648648649
+COVID: Philadelphia,COVID,General Medical and Surgical Hospitals,0.3010752688172043,0.23655913978494625
+COVID: Philadelphia,COVID,General Merchandise Stores,0.09547123623011015,0.10771113831089352
+COVID: Philadelphia,COVID,Grocery Stores,0.16063738156761412,0.1843238587424634
+COVID: Philadelphia,COVID,Grocery and Farm Product Raw Material Supplies,0.3111111111111111,0.28
+COVID: Philadelphia,COVID,Health and Personal Care Stores,0.20588235294117646,0.1954459203036053
+COVID: Philadelphia,COVID,Heavy Industries,0.39271255060728744,0.21052631578947367
+COVID: Philadelphia,COVID,Individual and Family Services,0.30201342281879195,0.5369127516778524
+COVID: Philadelphia,COVID,"Insurance, Funds, and Trusts",0.3811965811965812,0.3418803418803419
+COVID: Philadelphia,COVID,"Jewelry, Luggage, and Leather Goods Stores",0.30666666666666664,0.24666666666666667
+COVID: Philadelphia,COVID,"Junior Colleges, Colleges, Universities, and Professional Schools",0.3901098901098901,0.5989010989010989
+COVID: Philadelphia,COVID,"Justice, Public Order, Executive, Legislative, and Other General Government Support",0.3609341825902335,0.2823779193205945
+COVID: Philadelphia,COVID,Legal and Accounting Services,0.3902439024390244,0.34146341463414637
+COVID: Philadelphia,COVID,Lessors of Real Estate,0.11636828644501279,0.08184143222506395
+COVID: Philadelphia,COVID,Light Industries,0.3597122302158273,0.23381294964028776
+COVID: Philadelphia,COVID,Management of Companies and Enterprises,0.506578947368421,0.5657894736842105
+COVID: Philadelphia,COVID,"Management, Scientific, Technical, and Design Services",0.5072463768115942,0.4492753623188406
+COVID: Philadelphia,COVID,Medical and Diagnostic Laboratories,0.28169014084507044,0.2112676056338028
+COVID: Philadelphia,COVID,Nondepository Credit Intermediation,0.2,0.16666666666666666
+COVID: Philadelphia,COVID,Nursing Care Facilities (Skilled Nursing Facilities),0.45689655172413796,0.3994252873563218
+COVID: Philadelphia,COVID,"Office Supplies, Stationery, and Gift Stores",0.2537313432835821,0.23880597014925373
+COVID: Philadelphia,COVID,Offices of Dentists,0.3469055374592834,0.256243213897937
+COVID: Philadelphia,COVID,Offices of Other Health Practitioners,0.3799519807923169,0.32713085234093636
+COVID: Philadelphia,COVID,Offices of Physicians,0.36070381231671556,0.2820136852394917
+COVID: Philadelphia,COVID,Other Information Services,0.4187192118226601,0.6206896551724138
+COVID: Philadelphia,COVID,"Outpatient Care Centers, Home Health Care Services, and Other Ambulatory Health Care Services",0.3805970149253731,0.3164179104477612
+COVID: Philadelphia,COVID,"Parks, Recreational Camps, Museums, Historical Sites, and Similar Institutions",0.2795957651588065,0.2507218479307026
+COVID: Philadelphia,COVID,Performing Arts Companies and Motion Picture Theaters,0.2972972972972973,0.6396396396396397
+COVID: Philadelphia,COVID,Personal and Household Goods Repair and Maintenance,0.3561643835616438,0.3013698630136986
+COVID: Philadelphia,COVID,Personal and Laundry Services,0.3299922898997687,0.3138010794140324
+COVID: Philadelphia,COVID,"Real Estate Agents and Brokers, and Rental and Leasing Services",0.3490909090909091,0.29454545454545455
+COVID: Philadelphia,COVID,"Religious, Grantmaking, Civic, Professional, and Similar Organizations",0.3577850429096853,0.4374744585206375
+COVID: Philadelphia,COVID,Restaurants and Other Eating Places,0.24716141338904532,0.29530384231083656
+COVID: Philadelphia,COVID,"Securities, Commodity Contracts, and Other Financial Investments and Related Activities",0.4205128205128205,0.40512820512820513
+COVID: Philadelphia,COVID,"Sound Recording Industries, Broadcasting (except Internet) and Telecommunications",0.37,0.295
+COVID: Philadelphia,COVID,Specialty Food Stores,0.2629310344827586,0.25862068965517243
+COVID: Philadelphia,COVID,Specialty Hospitals,0.33088235294117646,0.2867647058823529
+COVID: Philadelphia,COVID,"Spectator Sports, Sports Facilities, and Other Recreation Industries",0.24778761061946902,0.27835880933226065
+COVID: Philadelphia,COVID,"Sporting Goods, Hobby, and Musical Instrument Stores",0.26658163265306123,0.21045918367346939
+COVID: Philadelphia,COVID,Technical and Trade Schools,0.37681159420289856,0.3140096618357488
+COVID: Philadelphia,COVID,Transportation and Warehousing,0.30014430014430016,0.22510822510822512
+COVID: Philadelphia,COVID,"Traveler Arrangement, Reservation and Accommodation",0.4152542372881356,0.3877118644067797
+COVID: Philadelphia,COVID,Used Merchandise Stores and Other Miscellaneous Store Retailers,0.2740189445196211,0.18538565629228687
+COVID: Atlanta,COVID,Activities Related to Credit Intermediation,0.41935483870967744,0.43010752688172044
+COVID: Atlanta,COVID,"Administration of Public Programs, Space Research, National Security and International Affairs",0.22950819672131148,0.18032786885245902
+COVID: Atlanta,COVID,Administrative and Support Services,0.4375,0.359375
+COVID: Atlanta,COVID,"Advertising, Public Relations, and Other Services",0.35376044568245124,0.233983286908078
+COVID: Atlanta,COVID,Automobile Dealers,0.3562058526740666,0.2795156407669021
+COVID: Atlanta,COVID,"Automotive Parts, Accessories, and Tire Stores",0.2778761061946903,0.19911504424778761
+COVID: Atlanta,COVID,Automotive Repair and Maintenance,0.36160714285714285,0.26339285714285715
+COVID: Atlanta,COVID,"Beer, Wine, and Distilled Alcoholic Beverage Supplies",0.3177570093457944,0.2616822429906542
+COVID: Atlanta,COVID,"Beer, Wine, and Liquor Stores",0.18032786885245902,0.16666666666666666
+COVID: Atlanta,COVID,Book Stores and News Dealers,0.3656716417910448,0.39552238805970147
+COVID: Atlanta,COVID,Child Day Care Services,0.39800995024875624,0.5238095238095238
+COVID: Atlanta,COVID,Clothing and Shoe Stores,0.26783310901749663,0.25841184387617766
+COVID: Atlanta,COVID,"Community Food and Housing, and Emergency and Other Relief Services",0.3448275862068966,0.7241379310344828
+COVID: Atlanta,COVID,"Construction, Utilities and Waste Management",0.2718978102189781,0.18065693430656934
+COVID: Atlanta,COVID,Continuing Care Retirement Communities and Other Residential Care Facilities,0.4528301886792453,0.5660377358490566
+COVID: Atlanta,COVID,"Data Processing, Hosting, and Related Services",0.5526315789473685,0.47368421052631576
+COVID: Atlanta,COVID,Depository Credit Intermediation,0.3093858632676709,0.22943221320973348
+COVID: Atlanta,COVID,Drinking Places (Alcoholic Beverages),0.3720538720538721,0.43602693602693604
+COVID: Atlanta,COVID,Electronic and Precision Equipment Repair and Maintenance,0.38095238095238093,0.47619047619047616
+COVID: Atlanta,COVID,Electronics and Appliance Stores,0.3180379746835443,0.30537974683544306
+COVID: Atlanta,COVID,Elementary and Secondary Schools,0.25276872964169383,0.5902280130293159
+COVID: Atlanta,COVID,"Florists, Lawn and Garden Equipment and Supplies Stores",0.28337874659400547,0.26430517711171664
+COVID: Atlanta,COVID,Furniture and Home Furnishing Stores,0.3565340909090909,0.2684659090909091
+COVID: Atlanta,COVID,Gasoline Stations,0.13453650533223954,0.10787530762920426
+COVID: Atlanta,COVID,General Medical and Surgical Hospitals,0.31788079470198677,0.2251655629139073
+COVID: Atlanta,COVID,General Merchandise Stores,0.08990825688073395,0.08990825688073395
+COVID: Atlanta,COVID,Grocery Stores,0.19731258840169733,0.18458274398868457
+COVID: Atlanta,COVID,Grocery and Farm Product Raw Material Supplies,0.3745173745173745,0.3745173745173745
+COVID: Atlanta,COVID,Health and Personal Care Stores,0.2293103448275862,0.20344827586206896
+COVID: Atlanta,COVID,Heavy Industries,0.41009463722397477,0.2870662460567823
+COVID: Atlanta,COVID,Individual and Family Services,0.40476190476190477,0.5873015873015873
+COVID: Atlanta,COVID,"Insurance, Funds, and Trusts",0.4317617866004963,0.3598014888337469
+COVID: Atlanta,COVID,"Jewelry, Luggage, and Leather Goods Stores",0.2848101265822785,0.26582278481012656
+COVID: Atlanta,COVID,"Junior Colleges, Colleges, Universities, and Professional Schools",0.3977272727272727,0.6647727272727273
+COVID: Atlanta,COVID,"Justice, Public Order, Executive, Legislative, and Other General Government Support",0.3433333333333333,0.26
+COVID: Atlanta,COVID,Legal and Accounting Services,0.41379310344827586,0.3448275862068966
+COVID: Atlanta,COVID,Lessors of Real Estate,0.15985401459854015,0.1364963503649635
+COVID: Atlanta,COVID,Light Industries,0.3824451410658307,0.329153605015674
+COVID: Atlanta,COVID,Management of Companies and Enterprises,0.4748603351955307,0.5642458100558659
+COVID: Atlanta,COVID,"Management, Scientific, Technical, and Design Services",0.4230769230769231,0.4230769230769231
+COVID: Atlanta,COVID,Medical and Diagnostic Laboratories,0.4057971014492754,0.2898550724637681
+COVID: Atlanta,COVID,Nondepository Credit Intermediation,0.4098360655737705,0.36065573770491804
+COVID: Atlanta,COVID,Nursing Care Facilities (Skilled Nursing Facilities),0.48520710059171596,0.5443786982248521
+COVID: Atlanta,COVID,"Office Supplies, Stationery, and Gift Stores",0.29620253164556964,0.2708860759493671
+COVID: Atlanta,COVID,Offices of Dentists,0.36105476673427994,0.2704530087897228
+COVID: Atlanta,COVID,Offices of Other Health Practitioners,0.41424501424501425,0.37777777777777777
+COVID: Atlanta,COVID,Offices of Physicians,0.3665202537823328,0.2977061981454368
+COVID: Atlanta,COVID,Other Information Services,0.36486486486486486,0.6486486486486487
+COVID: Atlanta,COVID,"Outpatient Care Centers, Home Health Care Services, and Other Ambulatory Health Care Services",0.37733142037302725,0.3601147776183644
+COVID: Atlanta,COVID,"Parks, Recreational Camps, Museums, Historical Sites, and Similar Institutions",0.3145859085290482,0.2861557478368356
+COVID: Atlanta,COVID,Performing Arts Companies and Motion Picture Theaters,0.31896551724137934,0.6810344827586207
+COVID: Atlanta,COVID,Personal and Household Goods Repair and Maintenance,0.3508771929824561,0.32456140350877194
+COVID: Atlanta,COVID,Personal and Laundry Services,0.35714285714285715,0.3152302243211334
+COVID: Atlanta,COVID,"Real Estate Agents and Brokers, and Rental and Leasing Services",0.42875647668393785,0.3873056994818653
+COVID: Atlanta,COVID,"Religious, Grantmaking, Civic, Professional, and Similar Organizations",0.4296473181484203,0.4785084496693608
+COVID: Atlanta,COVID,Restaurants and Other Eating Places,0.22553604517779935,0.24300714726903733
+COVID: Atlanta,COVID,"Securities, Commodity Contracts, and Other Financial Investments and Related Activities",0.4973544973544973,0.5079365079365079
+COVID: Atlanta,COVID,"Sound Recording Industries, Broadcasting (except Internet) and Telecommunications",0.376425855513308,0.3688212927756654
+COVID: Atlanta,COVID,Specialty Food Stores,0.299625468164794,0.23220973782771537
+COVID: Atlanta,COVID,Specialty Hospitals,0.36666666666666664,0.32666666666666666
+COVID: Atlanta,COVID,"Spectator Sports, Sports Facilities, and Other Recreation Industries",0.2576584137641628,0.27738145195132186
+COVID: Atlanta,COVID,"Sporting Goods, Hobby, and Musical Instrument Stores",0.21710526315789475,0.19210526315789472
+COVID: Atlanta,COVID,Technical and Trade Schools,0.36936936936936937,0.39864864864864863
+COVID: Atlanta,COVID,Transportation and Warehousing,0.3506311360448808,0.30995792426367463
+COVID: Atlanta,COVID,"Traveler Arrangement, Reservation and Accommodation",0.37318840579710144,0.43478260869565216
+COVID: Atlanta,COVID,Used Merchandise Stores and Other Miscellaneous Store Retailers,0.2607610729881472,0.20898315658140987
+COVID: Miami,COVID,Activities Related to Credit Intermediation,0.38596491228070173,0.4327485380116959
+COVID: Miami,COVID,"Administration of Public Programs, Space Research, National Security and International Affairs",0.3684210526315789,0.40789473684210525
+COVID: Miami,COVID,Administrative and Support Services,0.358974358974359,0.38461538461538464
+COVID: Miami,COVID,"Advertising, Public Relations, and Other Services",0.3173076923076923,0.28846153846153844
+COVID: Miami,COVID,Automobile Dealers,0.3784648187633262,0.2835820895522388
+COVID: Miami,COVID,"Automotive Parts, Accessories, and Tire Stores",0.34241531664212077,0.2658321060382916
+COVID: Miami,COVID,Automotive Repair and Maintenance,0.39375,0.33125
+COVID: Miami,COVID,"Beer, Wine, and Distilled Alcoholic Beverage Supplies",0.4032258064516129,0.3064516129032258
+COVID: Miami,COVID,"Beer, Wine, and Liquor Stores",0.2404692082111437,0.17888563049853373
+COVID: Miami,COVID,Book Stores and News Dealers,0.24242424242424243,0.2727272727272727
+COVID: Miami,COVID,Child Day Care Services,0.3372093023255814,0.4738372093023256
+COVID: Miami,COVID,Clothing and Shoe Stores,0.29904306220095694,0.24880382775119617
+COVID: Miami,COVID,"Community Food and Housing, and Emergency and Other Relief Services",0.3333333333333333,0.5128205128205128
+COVID: Miami,COVID,"Construction, Utilities and Waste Management",0.315884476534296,0.22382671480144403
+COVID: Miami,COVID,Continuing Care Retirement Communities and Other Residential Care Facilities,0.43103448275862066,0.4827586206896552
+COVID: Miami,COVID,"Data Processing, Hosting, and Related Services",0.5483870967741935,0.5161290322580645
+COVID: Miami,COVID,Depository Credit Intermediation,0.304921968787515,0.23769507803121248
+COVID: Miami,COVID,Drinking Places (Alcoholic Beverages),0.3782267115600449,0.3557800224466891
+COVID: Miami,COVID,Electronic and Precision Equipment Repair and Maintenance,0.29069767441860467,0.3372093023255814
+COVID: Miami,COVID,Electronics and Appliance Stores,0.34152046783625734,0.31812865497076026
+COVID: Miami,COVID,Elementary and Secondary Schools,0.2847953216374269,0.5807017543859649
+COVID: Miami,COVID,"Florists, Lawn and Garden Equipment and Supplies Stores",0.32045088566827695,0.26247987117552335
+COVID: Miami,COVID,Furniture and Home Furnishing Stores,0.3442028985507246,0.25
+COVID: Miami,COVID,Gasoline Stations,0.1594885598923284,0.10296096904441454
+COVID: Miami,COVID,General Medical and Surgical Hospitals,0.3352941176470588,0.2235294117647059
+COVID: Miami,COVID,General Merchandise Stores,0.112565445026178,0.1400523560209424
+COVID: Miami,COVID,Grocery Stores,0.20481220657276994,0.2300469483568075
+COVID: Miami,COVID,Grocery and Farm Product Raw Material Supplies,0.3412698412698413,0.31216931216931215
+COVID: Miami,COVID,Health and Personal Care Stores,0.2499001996007984,0.22315369261477047
+COVID: Miami,COVID,Heavy Industries,0.4160206718346253,0.27906976744186046
+COVID: Miami,COVID,Individual and Family Services,0.4117647058823529,0.4803921568627451
+COVID: Miami,COVID,"Insurance, Funds, and Trusts",0.386066763425254,0.3991291727140784
+COVID: Miami,COVID,"Jewelry, Luggage, and Leather Goods Stores",0.31712062256809337,0.29571984435797666
+COVID: Miami,COVID,"Junior Colleges, Colleges, Universities, and Professional Schools",0.4143646408839779,0.6519337016574586
+COVID: Miami,COVID,"Justice, Public Order, Executive, Legislative, and Other General Government Support",0.43896103896103894,0.3168831168831169
+COVID: Miami,COVID,Legal and Accounting Services,0.2,0.35
+COVID: Miami,COVID,Lessors of Real Estate,0.15229885057471265,0.11015325670498084
+COVID: Miami,COVID,Light Industries,0.3888888888888889,0.31555555555555553
+COVID: Miami,COVID,Management of Companies and Enterprises,0.5,0.73
+COVID: Miami,COVID,"Management, Scientific, Technical, and Design Services",0.36486486486486486,0.35135135135135137
+COVID: Miami,COVID,Medical and Diagnostic Laboratories,0.43119266055045874,0.3211009174311927
+COVID: Miami,COVID,Nondepository Credit Intermediation,0.38095238095238093,0.4166666666666667
+COVID: Miami,COVID,Nursing Care Facilities (Skilled Nursing Facilities),0.4336734693877551,0.49489795918367346
+COVID: Miami,COVID,"Office Supplies, Stationery, and Gift Stores",0.3333333333333333,0.24768518518518517
+COVID: Miami,COVID,Offices of Dentists,0.33926031294452347,0.317923186344239
+COVID: Miami,COVID,Offices of Other Health Practitioners,0.38672622846202936,0.3637523931078494
+COVID: Miami,COVID,Offices of Physicians,0.3627287853577371,0.3083749306711037
+COVID: Miami,COVID,Other Information Services,0.32,0.67
+COVID: Miami,COVID,"Outpatient Care Centers, Home Health Care Services, and Other Ambulatory Health Care Services",0.3886792452830189,0.32955974842767294
+COVID: Miami,COVID,"Parks, Recreational Camps, Museums, Historical Sites, and Similar Institutions",0.25124041497519173,0.2927379341452413
+COVID: Miami,COVID,Performing Arts Companies and Motion Picture Theaters,0.384,0.56
+COVID: Miami,COVID,Personal and Household Goods Repair and Maintenance,0.3413173652694611,0.31137724550898205
+COVID: Miami,COVID,Personal and Laundry Services,0.3227176220806794,0.3375796178343949
+COVID: Miami,COVID,"Real Estate Agents and Brokers, and Rental and Leasing Services",0.3532388663967611,0.3977732793522267
+COVID: Miami,COVID,"Religious, Grantmaking, Civic, Professional, and Similar Organizations",0.35918367346938773,0.46100966702470464
+COVID: Miami,COVID,Restaurants and Other Eating Places,0.257006874669487,0.24034902168164993
+COVID: Miami,COVID,"Securities, Commodity Contracts, and Other Financial Investments and Related Activities",0.373134328358209,0.3880597014925373
+COVID: Miami,COVID,"Sound Recording Industries, Broadcasting (except Internet) and Telecommunications",0.3638676844783715,0.35368956743002544
+COVID: Miami,COVID,Specialty Food Stores,0.3147208121827411,0.22588832487309646
+COVID: Miami,COVID,Specialty Hospitals,0.3546099290780142,0.41134751773049644
+COVID: Miami,COVID,"Spectator Sports, Sports Facilities, and Other Recreation Industries",0.25410396716826267,0.24931600547195623
+COVID: Miami,COVID,"Sporting Goods, Hobby, and Musical Instrument Stores",0.2922922922922923,0.2042042042042042
+COVID: Miami,COVID,Technical and Trade Schools,0.3516699410609037,0.3654223968565815
+COVID: Miami,COVID,Transportation and Warehousing,0.29324324324324325,0.33783783783783783
+COVID: Miami,COVID,"Traveler Arrangement, Reservation and Accommodation",0.3544973544973545,0.3619047619047619
+COVID: Miami,COVID,Used Merchandise Stores and Other Miscellaneous Store Retailers,0.2810126582278481,0.21873417721518987
+COVID: Phoenix,COVID,Activities Related to Credit Intermediation,0.5174825174825175,0.46153846153846156
+COVID: Phoenix,COVID,"Administration of Public Programs, Space Research, National Security and International Affairs",0.34375,0.390625
+COVID: Phoenix,COVID,Administrative and Support Services,0.6666666666666666,0.5
+COVID: Phoenix,COVID,"Advertising, Public Relations, and Other Services",0.37640449438202245,0.2752808988764045
+COVID: Phoenix,COVID,Automobile Dealers,0.33931484502446985,0.29200652528548127
+COVID: Phoenix,COVID,"Automotive Parts, Accessories, and Tire Stores",0.2875,0.22604166666666667
+COVID: Phoenix,COVID,Automotive Repair and Maintenance,0.34513274336283184,0.2949852507374631
+COVID: Phoenix,COVID,"Beer, Wine, and Distilled Alcoholic Beverage Supplies",0.3787878787878788,0.30303030303030304
+COVID: Phoenix,COVID,"Beer, Wine, and Liquor Stores",0.27941176470588236,0.19117647058823528
+COVID: Phoenix,COVID,Book Stores and News Dealers,0.32978723404255317,0.32978723404255317
+COVID: Phoenix,COVID,Child Day Care Services,0.3475,0.5516666666666666
+COVID: Phoenix,COVID,Clothing and Shoe Stores,0.2618556701030928,0.22061855670103092
+COVID: Phoenix,COVID,"Community Food and Housing, and Emergency and Other Relief Services",0.38461538461538464,0.6153846153846154
+COVID: Phoenix,COVID,"Construction, Utilities and Waste Management",0.24813895781637718,0.22084367245657568
+COVID: Phoenix,COVID,Continuing Care Retirement Communities and Other Residential Care Facilities,0.4583333333333333,0.3333333333333333
+COVID: Phoenix,COVID,"Data Processing, Hosting, and Related Services",0.5428571428571428,0.2857142857142857
+COVID: Phoenix,COVID,Depository Credit Intermediation,0.32093933463796476,0.24853228962818003
+COVID: Phoenix,COVID,Drinking Places (Alcoholic Beverages),0.35700197238658776,0.4635108481262327
+COVID: Phoenix,COVID,Electronic and Precision Equipment Repair and Maintenance,0.4444444444444444,0.25925925925925924
+COVID: Phoenix,COVID,Electronics and Appliance Stores,0.3072289156626506,0.3634538152610442
+COVID: Phoenix,COVID,Elementary and Secondary Schools,0.3392330383480826,0.6474926253687315
+COVID: Phoenix,COVID,"Florists, Lawn and Garden Equipment and Supplies Stores",0.30392156862745096,0.24019607843137256
+COVID: Phoenix,COVID,Furniture and Home Furnishing Stores,0.30648330058939094,0.23968565815324164
+COVID: Phoenix,COVID,Gasoline Stations,0.13728323699421965,0.06358381502890173
+COVID: Phoenix,COVID,General Medical and Surgical Hospitals,0.3627450980392157,0.27450980392156865
+COVID: Phoenix,COVID,General Merchandise Stores,0.10488245931283906,0.0922242314647378
+COVID: Phoenix,COVID,Grocery Stores,0.1905940594059406,0.15099009900990099
+COVID: Phoenix,COVID,Grocery and Farm Product Raw Material Supplies,0.30656934306569344,0.34306569343065696
+COVID: Phoenix,COVID,Health and Personal Care Stores,0.2534864643150123,0.2132895816242822
+COVID: Phoenix,COVID,Heavy Industries,0.39285714285714285,0.3107142857142857
+COVID: Phoenix,COVID,Individual and Family Services,0.37373737373737376,0.6464646464646465
+COVID: Phoenix,COVID,"Insurance, Funds, and Trusts",0.41019955654101997,0.4035476718403548
+COVID: Phoenix,COVID,"Jewelry, Luggage, and Leather Goods Stores",0.35377358490566035,0.30660377358490565
+COVID: Phoenix,COVID,"Junior Colleges, Colleges, Universities, and Professional Schools",0.45774647887323944,0.647887323943662
+COVID: Phoenix,COVID,"Justice, Public Order, Executive, Legislative, and Other General Government Support",0.462406015037594,0.40225563909774437
+COVID: Phoenix,COVID,Legal and Accounting Services,0.21568627450980393,0.3137254901960784
+COVID: Phoenix,COVID,Lessors of Real Estate,0.15151515151515152,0.13166144200626959
+COVID: Phoenix,COVID,Light Industries,0.3544857768052516,0.27571115973741794
+COVID: Phoenix,COVID,Management of Companies and Enterprises,0.5643564356435643,0.6336633663366337
+COVID: Phoenix,COVID,"Management, Scientific, Technical, and Design Services",0.4716981132075472,0.5283018867924528
+COVID: Phoenix,COVID,Medical and Diagnostic Laboratories,0.3411764705882353,0.32941176470588235
+COVID: Phoenix,COVID,Nondepository Credit Intermediation,0.3523809523809524,0.3238095238095238
+COVID: Phoenix,COVID,Nursing Care Facilities (Skilled Nursing Facilities),0.5057471264367817,0.47701149425287354
+COVID: Phoenix,COVID,"Office Supplies, Stationery, and Gift Stores",0.2819548872180451,0.2556390977443609
+COVID: Phoenix,COVID,Offices of Dentists,0.339258114374034,0.26738794435857804
+COVID: Phoenix,COVID,Offices of Other Health Practitioners,0.425,0.37567567567567567
+COVID: Phoenix,COVID,Offices of Physicians,0.3945945945945946,0.3039039039039039
+COVID: Phoenix,COVID,Other Information Services,0.36486486486486486,0.7972972972972973
+COVID: Phoenix,COVID,"Outpatient Care Centers, Home Health Care Services, and Other Ambulatory Health Care Services",0.4119496855345912,0.36477987421383645
+COVID: Phoenix,COVID,"Parks, Recreational Camps, Museums, Historical Sites, and Similar Institutions",0.22343096234309623,0.2778242677824268
+COVID: Phoenix,COVID,Performing Arts Companies and Motion Picture Theaters,0.33962264150943394,0.5849056603773585
+COVID: Phoenix,COVID,Personal and Household Goods Repair and Maintenance,0.3888888888888889,0.3819444444444444
+COVID: Phoenix,COVID,Personal and Laundry Services,0.375,0.3313679245283019
+COVID: Phoenix,COVID,"Real Estate Agents and Brokers, and Rental and Leasing Services",0.38746438746438744,0.33903133903133903
+COVID: Phoenix,COVID,"Religious, Grantmaking, Civic, Professional, and Similar Organizations",0.3763167453686887,0.4671267707954958
+COVID: Phoenix,COVID,Restaurants and Other Eating Places,0.2258222276561927,0.2107837143905123
+COVID: Phoenix,COVID,"Securities, Commodity Contracts, and Other Financial Investments and Related Activities",0.43386243386243384,0.48148148148148145
+COVID: Phoenix,COVID,"Sound Recording Industries, Broadcasting (except Internet) and Telecommunications",0.36904761904761907,0.39285714285714285
+COVID: Phoenix,COVID,Specialty Food Stores,0.26545454545454544,0.21454545454545454
+COVID: Phoenix,COVID,Specialty Hospitals,0.37681159420289856,0.2826086956521739
+COVID: Phoenix,COVID,"Spectator Sports, Sports Facilities, and Other Recreation Industries",0.26987951807228916,0.2640963855421687
+COVID: Phoenix,COVID,"Sporting Goods, Hobby, and Musical Instrument Stores",0.27219796215429404,0.23726346433770015
+COVID: Phoenix,COVID,Technical and Trade Schools,0.3542319749216301,0.4043887147335423
+COVID: Phoenix,COVID,Transportation and Warehousing,0.30295566502463056,0.2881773399014778
+COVID: Phoenix,COVID,"Traveler Arrangement, Reservation and Accommodation",0.3670886075949367,0.3818565400843882
+COVID: Phoenix,COVID,Used Merchandise Stores and Other Miscellaneous Store Retailers,0.24860335195530725,0.21438547486033518
+Wildfire: Los Angeles,Wildfire,Activities Related to Credit Intermediation,0.314540059347181,0.31750741839762614
+Wildfire: Los Angeles,Wildfire,"Administration of Public Programs, Space Research, National Security and International Affairs",0.3557692307692308,0.33653846153846156
+Wildfire: Los Angeles,Wildfire,Administrative and Support Services,0.23809523809523808,0.19047619047619047
+Wildfire: Los Angeles,Wildfire,"Advertising, Public Relations, and Other Services",0.33170731707317075,0.3804878048780488
+Wildfire: Los Angeles,Wildfire,Automobile Dealers,0.3211219232970807,0.31310818546078995
+Wildfire: Los Angeles,Wildfire,"Automotive Parts, Accessories, and Tire Stores",0.3168631006346328,0.300090661831369
+Wildfire: Los Angeles,Wildfire,Automotive Repair and Maintenance,0.3463414634146341,0.3463414634146341
+Wildfire: Los Angeles,Wildfire,"Beer, Wine, and Distilled Alcoholic Beverage Supplies",0.3333333333333333,0.31746031746031744
+Wildfire: Los Angeles,Wildfire,"Beer, Wine, and Liquor Stores",0.29894937917860553,0.32760267430754536
+Wildfire: Los Angeles,Wildfire,Book Stores and News Dealers,0.32129277566539927,0.29277566539923955
+Wildfire: Los Angeles,Wildfire,Child Day Care Services,0.30620985010706636,0.3986438258386866
+Wildfire: Los Angeles,Wildfire,Clothing and Shoe Stores,0.2868108862526169,0.2288904396371249
+Wildfire: Los Angeles,Wildfire,"Community Food and Housing, and Emergency and Other Relief Services",0.3424657534246575,0.4383561643835616
+Wildfire: Los Angeles,Wildfire,"Construction, Utilities and Waste Management",0.30633284241531666,0.30338733431516934
+Wildfire: Los Angeles,Wildfire,Continuing Care Retirement Communities and Other Residential Care Facilities,0.3068893528183716,0.33402922755741127
+Wildfire: Los Angeles,Wildfire,"Data Processing, Hosting, and Related Services",0.20408163265306123,0.24489795918367346
+Wildfire: Los Angeles,Wildfire,Depository Credit Intermediation,0.34251497005988024,0.3664670658682635
+Wildfire: Los Angeles,Wildfire,Drinking Places (Alcoholic Beverages),0.3277082199237888,0.29178007621121393
+Wildfire: Los Angeles,Wildfire,Electronic and Precision Equipment Repair and Maintenance,0.3756218905472637,0.35323383084577115
+Wildfire: Los Angeles,Wildfire,Electronics and Appliance Stores,0.31093836757357024,0.3448084397556913
+Wildfire: Los Angeles,Wildfire,Elementary and Secondary Schools,0.26982931726907633,0.43172690763052207
+Wildfire: Los Angeles,Wildfire,"Florists, Lawn and Garden Equipment and Supplies Stores",0.30952380952380953,0.29365079365079366
+Wildfire: Los Angeles,Wildfire,Furniture and Home Furnishing Stores,0.31343283582089554,0.2949253731343284
+Wildfire: Los Angeles,Wildfire,Gasoline Stations,0.26073407202216065,0.2226454293628809
+Wildfire: Los Angeles,Wildfire,General Medical and Surgical Hospitals,0.29765013054830286,0.19321148825065274
+Wildfire: Los Angeles,Wildfire,General Merchandise Stores,0.19140919366993217,0.11002260738507913
+Wildfire: Los Angeles,Wildfire,Grocery Stores,0.25224511357633383,0.25752773375594296
+Wildfire: Los Angeles,Wildfire,Grocery and Farm Product Raw Material Supplies,0.2935323383084577,0.33665008291873966
+Wildfire: Los Angeles,Wildfire,Health and Personal Care Stores,0.2819241259608232,0.27522935779816515
+Wildfire: Los Angeles,Wildfire,Heavy Industries,0.33657587548638135,0.3638132295719844
+Wildfire: Los Angeles,Wildfire,Individual and Family Services,0.3081395348837209,0.4186046511627907
+Wildfire: Los Angeles,Wildfire,"Insurance, Funds, and Trusts",0.31585220500595945,0.36471990464839094
+Wildfire: Los Angeles,Wildfire,"Jewelry, Luggage, and Leather Goods Stores",0.3089005235602094,0.299925205684368
+Wildfire: Los Angeles,Wildfire,"Junior Colleges, Colleges, Universities, and Professional Schools",0.2517814726840855,0.3752969121140142
+Wildfire: Los Angeles,Wildfire,"Justice, Public Order, Executive, Legislative, and Other General Government Support",0.31353135313531355,0.3201320132013201
+Wildfire: Los Angeles,Wildfire,Legal and Accounting Services,0.35398230088495575,0.34513274336283184
+Wildfire: Los Angeles,Wildfire,Lessors of Real Estate,0.18638239339752408,0.14718019257221457
+Wildfire: Los Angeles,Wildfire,Light Industries,0.3157894736842105,0.3007518796992481
+Wildfire: Los Angeles,Wildfire,Management of Companies and Enterprises,0.3695652173913043,0.29891304347826086
+Wildfire: Los Angeles,Wildfire,"Management, Scientific, Technical, and Design Services",,
+Wildfire: Los Angeles,Wildfire,Medical and Diagnostic Laboratories,0.2857142857142857,0.3516483516483517
+Wildfire: Los Angeles,Wildfire,Nondepository Credit Intermediation,0.2796610169491525,0.2966101694915254
+Wildfire: Los Angeles,Wildfire,Nursing Care Facilities (Skilled Nursing Facilities),0.3462414578587699,0.30068337129840544
+Wildfire: Los Angeles,Wildfire,"Office Supplies, Stationery, and Gift Stores",0.3073351903435469,0.28969359331476324
+Wildfire: Los Angeles,Wildfire,Offices of Dentists,0.34308943089430893,0.36666666666666664
+Wildfire: Los Angeles,Wildfire,Offices of Other Health Practitioners,0.3317427857305158,0.3567371052033629
+Wildfire: Los Angeles,Wildfire,Offices of Physicians,0.32082922013820336,0.34698914116485685
+Wildfire: Los Angeles,Wildfire,Other Information Services,0.32753623188405795,0.3652173913043478
+Wildfire: Los Angeles,Wildfire,"Outpatient Care Centers, Home Health Care Services, and Other Ambulatory Health Care Services",0.33925049309664695,0.3254437869822485
+Wildfire: Los Angeles,Wildfire,"Parks, Recreational Camps, Museums, Historical Sites, and Similar Institutions",0.30493610623903783,0.3129541468303683
+Wildfire: Los Angeles,Wildfire,Performing Arts Companies and Motion Picture Theaters,0.2964705882352941,0.2752941176470588
+Wildfire: Los Angeles,Wildfire,Personal and Household Goods Repair and Maintenance,0.34657039711191334,0.37906137184115524
+Wildfire: Los Angeles,Wildfire,Personal and Laundry Services,0.31302681992337167,0.3513409961685824
+Wildfire: Los Angeles,Wildfire,"Real Estate Agents and Brokers, and Rental and Leasing Services",0.33441769681197137,0.36694860117111255
+Wildfire: Los Angeles,Wildfire,"Religious, Grantmaking, Civic, Professional, and Similar Organizations",0.3241322484292924,0.38325265217839116
+Wildfire: Los Angeles,Wildfire,Restaurants and Other Eating Places,0.2874971749993722,0.2542249453833212
+Wildfire: Los Angeles,Wildfire,"Securities, Commodity Contracts, and Other Financial Investments and Related Activities",0.35523114355231145,0.39172749391727496
+Wildfire: Los Angeles,Wildfire,"Sound Recording Industries, Broadcasting (except Internet) and Telecommunications",0.3027681660899654,0.32698961937716264
+Wildfire: Los Angeles,Wildfire,Specialty Food Stores,0.29576624925462136,0.30292188431723316
+Wildfire: Los Angeles,Wildfire,Specialty Hospitals,0.34237995824634654,0.37995824634655534
+Wildfire: Los Angeles,Wildfire,"Spectator Sports, Sports Facilities, and Other Recreation Industries",0.3031408836178809,0.305486771797211
+Wildfire: Los Angeles,Wildfire,"Sporting Goods, Hobby, and Musical Instrument Stores",0.3094886195684304,0.27549512267218446
+Wildfire: Los Angeles,Wildfire,Technical and Trade Schools,0.3384390955506929,0.37199124726477023
+Wildfire: Los Angeles,Wildfire,Transportation and Warehousing,0.31925675675675674,0.3217905405405405
+Wildfire: Los Angeles,Wildfire,"Traveler Arrangement, Reservation and Accommodation",0.2999369880277253,0.24889729048519219
+Wildfire: Los Angeles,Wildfire,Used Merchandise Stores and Other Miscellaneous Store Retailers,0.31069907291405663,0.28313705838135805
+Wildfire: Oxnard,Wildfire,Activities Related to Credit Intermediation,0.4166666666666667,0.4166666666666667
+Wildfire: Oxnard,Wildfire,"Administration of Public Programs, Space Research, National Security and International Affairs",,
+Wildfire: Oxnard,Wildfire,Administrative and Support Services,,
+Wildfire: Oxnard,Wildfire,"Advertising, Public Relations, and Other Services",0.391304347826087,0.43478260869565216
+Wildfire: Oxnard,Wildfire,Automobile Dealers,0.42857142857142855,0.3163265306122449
+Wildfire: Oxnard,Wildfire,"Automotive Parts, Accessories, and Tire Stores",0.3987341772151899,0.379746835443038
+Wildfire: Oxnard,Wildfire,Automotive Repair and Maintenance,0.3157894736842105,0.47368421052631576
+Wildfire: Oxnard,Wildfire,"Beer, Wine, and Distilled Alcoholic Beverage Supplies",0.48717948717948717,0.28205128205128205
+Wildfire: Oxnard,Wildfire,"Beer, Wine, and Liquor Stores",0.2823529411764706,0.27058823529411763
+Wildfire: Oxnard,Wildfire,Book Stores and News Dealers,0.2702702702702703,0.2972972972972973
+Wildfire: Oxnard,Wildfire,Child Day Care Services,0.3155080213903743,0.35294117647058826
+Wildfire: Oxnard,Wildfire,Clothing and Shoe Stores,0.20967741935483872,0.1774193548387097
+Wildfire: Oxnard,Wildfire,"Community Food and Housing, and Emergency and Other Relief Services",,
+Wildfire: Oxnard,Wildfire,"Construction, Utilities and Waste Management",0.2777777777777778,0.3333333333333333
+Wildfire: Oxnard,Wildfire,Continuing Care Retirement Communities and Other Residential Care Facilities,0.36363636363636365,0.21212121212121213
+Wildfire: Oxnard,Wildfire,Depository Credit Intermediation,0.3561643835616438,0.2876712328767123
+Wildfire: Oxnard,Wildfire,Drinking Places (Alcoholic Beverages),0.2972972972972973,0.33783783783783783
+Wildfire: Oxnard,Wildfire,Electronic and Precision Equipment Repair and Maintenance,0.25,0.5
+Wildfire: Oxnard,Wildfire,Electronics and Appliance Stores,0.35772357723577236,0.3333333333333333
+Wildfire: Oxnard,Wildfire,Elementary and Secondary Schools,0.2446043165467626,0.4892086330935252
+Wildfire: Oxnard,Wildfire,"Florists, Lawn and Garden Equipment and Supplies Stores",0.32432432432432434,0.3108108108108108
+Wildfire: Oxnard,Wildfire,Furniture and Home Furnishing Stores,0.3068181818181818,0.19318181818181818
+Wildfire: Oxnard,Wildfire,Gasoline Stations,0.2617801047120419,0.2198952879581152
+Wildfire: Oxnard,Wildfire,General Medical and Surgical Hospitals,0.14705882352941177,0.2647058823529412
+Wildfire: Oxnard,Wildfire,General Merchandise Stores,0.13043478260869565,0.13043478260869565
+Wildfire: Oxnard,Wildfire,Grocery Stores,0.2918149466192171,0.2918149466192171
+Wildfire: Oxnard,Wildfire,Grocery and Farm Product Raw Material Supplies,0.15789473684210525,0.2631578947368421
+Wildfire: Oxnard,Wildfire,Health and Personal Care Stores,0.26865671641791045,0.263681592039801
+Wildfire: Oxnard,Wildfire,Heavy Industries,0.34285714285714286,0.42857142857142855
+Wildfire: Oxnard,Wildfire,Individual and Family Services,0.21212121212121213,0.42424242424242425
+Wildfire: Oxnard,Wildfire,"Insurance, Funds, and Trusts",0.30666666666666664,0.3466666666666667
+Wildfire: Oxnard,Wildfire,"Jewelry, Luggage, and Leather Goods Stores",0.29411764705882354,0.23529411764705882
+Wildfire: Oxnard,Wildfire,"Junior Colleges, Colleges, Universities, and Professional Schools",0.3333333333333333,0.3333333333333333
+Wildfire: Oxnard,Wildfire,"Justice, Public Order, Executive, Legislative, and Other General Government Support",0.26666666666666666,0.3333333333333333
+Wildfire: Oxnard,Wildfire,Legal and Accounting Services,,
+Wildfire: Oxnard,Wildfire,Lessors of Real Estate,0.1565217391304348,0.1565217391304348
+Wildfire: Oxnard,Wildfire,Light Industries,0.1,0.2
+Wildfire: Oxnard,Wildfire,Management of Companies and Enterprises,,
+Wildfire: Oxnard,Wildfire,"Management, Scientific, Technical, and Design Services",,
+Wildfire: Oxnard,Wildfire,Medical and Diagnostic Laboratories,0.36363636363636365,0.45454545454545453
+Wildfire: Oxnard,Wildfire,Nondepository Credit Intermediation,,
+Wildfire: Oxnard,Wildfire,Nursing Care Facilities (Skilled Nursing Facilities),0.42105263157894735,0.42105263157894735
+Wildfire: Oxnard,Wildfire,"Office Supplies, Stationery, and Gift Stores",0.3103448275862069,0.27586206896551724
+Wildfire: Oxnard,Wildfire,Offices of Dentists,0.3452914798206278,0.3991031390134529
+Wildfire: Oxnard,Wildfire,Offices of Other Health Practitioners,0.3089700996677741,0.3122923588039867
+Wildfire: Oxnard,Wildfire,Offices of Physicians,0.3413173652694611,0.3532934131736527
+Wildfire: Oxnard,Wildfire,Other Information Services,0.2222222222222222,0.5
+Wildfire: Oxnard,Wildfire,"Outpatient Care Centers, Home Health Care Services, and Other Ambulatory Health Care Services",0.3561643835616438,0.410958904109589
+Wildfire: Oxnard,Wildfire,"Parks, Recreational Camps, Museums, Historical Sites, and Similar Institutions",0.2938496583143508,0.33029612756264237
+Wildfire: Oxnard,Wildfire,Performing Arts Companies and Motion Picture Theaters,0.26666666666666666,0.16666666666666666
+Wildfire: Oxnard,Wildfire,Personal and Household Goods Repair and Maintenance,0.35714285714285715,0.39285714285714285
+Wildfire: Oxnard,Wildfire,Personal and Laundry Services,0.32222222222222224,0.3277777777777778
+Wildfire: Oxnard,Wildfire,"Real Estate Agents and Brokers, and Rental and Leasing Services",0.32978723404255317,0.3723404255319149
+Wildfire: Oxnard,Wildfire,"Religious, Grantmaking, Civic, Professional, and Similar Organizations",0.3325942350332594,0.376940133037694
+Wildfire: Oxnard,Wildfire,Restaurants and Other Eating Places,0.27347357619291945,0.2319138019497178
+Wildfire: Oxnard,Wildfire,"Securities, Commodity Contracts, and Other Financial Investments and Related Activities",0.5,0.5833333333333334
+Wildfire: Oxnard,Wildfire,"Sound Recording Industries, Broadcasting (except Internet) and Telecommunications",0.35714285714285715,0.39285714285714285
+Wildfire: Oxnard,Wildfire,Specialty Food Stores,0.2727272727272727,0.29545454545454547
+Wildfire: Oxnard,Wildfire,Specialty Hospitals,0.3783783783783784,0.35135135135135137
+Wildfire: Oxnard,Wildfire,"Spectator Sports, Sports Facilities, and Other Recreation Industries",0.3056092843326886,0.2862669245647969
+Wildfire: Oxnard,Wildfire,"Sporting Goods, Hobby, and Musical Instrument Stores",0.33175355450236965,0.2938388625592417
+Wildfire: Oxnard,Wildfire,Technical and Trade Schools,0.296875,0.390625
+Wildfire: Oxnard,Wildfire,Transportation and Warehousing,0.30158730158730157,0.30158730158730157
+Wildfire: Oxnard,Wildfire,"Traveler Arrangement, Reservation and Accommodation",0.4606741573033708,0.23595505617977527
+Wildfire: Oxnard,Wildfire,Used Merchandise Stores and Other Miscellaneous Store Retailers,0.31875,0.296875
+Wildfire: San Francisco,Wildfire,Activities Related to Credit Intermediation,0.4074074074074074,0.46296296296296297
+Wildfire: San Francisco,Wildfire,"Administration of Public Programs, Space Research, National Security and International Affairs",0.4634146341463415,0.36585365853658536
+Wildfire: San Francisco,Wildfire,Administrative and Support Services,0.43478260869565216,0.5217391304347826
+Wildfire: San Francisco,Wildfire,"Advertising, Public Relations, and Other Services",0.2619047619047619,0.2857142857142857
+Wildfire: San Francisco,Wildfire,Automobile Dealers,0.33535353535353535,0.2808080808080808
+Wildfire: San Francisco,Wildfire,"Automotive Parts, Accessories, and Tire Stores",0.3057692307692308,0.3057692307692308
+Wildfire: San Francisco,Wildfire,Automotive Repair and Maintenance,0.22641509433962265,0.2641509433962264
+Wildfire: San Francisco,Wildfire,"Beer, Wine, and Distilled Alcoholic Beverage Supplies",0.34394904458598724,0.33121019108280253
+Wildfire: San Francisco,Wildfire,"Beer, Wine, and Liquor Stores",0.3037974683544304,0.3037974683544304
+Wildfire: San Francisco,Wildfire,Book Stores and News Dealers,0.2873134328358209,0.30223880597014924
+Wildfire: San Francisco,Wildfire,Child Day Care Services,0.29821843532145625,0.4027885360185902
+Wildfire: San Francisco,Wildfire,Clothing and Shoe Stores,0.2762836185819071,0.19070904645476772
+Wildfire: San Francisco,Wildfire,"Community Food and Housing, and Emergency and Other Relief Services",0.23684210526315788,0.18421052631578946
+Wildfire: San Francisco,Wildfire,"Construction, Utilities and Waste Management",0.2751937984496124,0.24806201550387597
+Wildfire: San Francisco,Wildfire,Continuing Care Retirement Communities and Other Residential Care Facilities,0.30120481927710846,0.357429718875502
+Wildfire: San Francisco,Wildfire,"Data Processing, Hosting, and Related Services",0.5789473684210527,0.5789473684210527
+Wildfire: San Francisco,Wildfire,Depository Credit Intermediation,0.3004115226337449,0.32510288065843623
+Wildfire: San Francisco,Wildfire,Drinking Places (Alcoholic Beverages),0.2919369786839666,0.2789620018535681
+Wildfire: San Francisco,Wildfire,Electronic and Precision Equipment Repair and Maintenance,0.3274336283185841,0.336283185840708
+Wildfire: San Francisco,Wildfire,Electronics and Appliance Stores,0.3020833333333333,0.29583333333333334
+Wildfire: San Francisco,Wildfire,Elementary and Secondary Schools,0.28661087866108786,0.45327754532775455
+Wildfire: San Francisco,Wildfire,"Florists, Lawn and Garden Equipment and Supplies Stores",0.3182751540041068,0.3080082135523614
+Wildfire: San Francisco,Wildfire,Furniture and Home Furnishing Stores,0.34541984732824427,0.30725190839694655
+Wildfire: San Francisco,Wildfire,Gasoline Stations,0.23387978142076501,0.23387978142076501
+Wildfire: San Francisco,Wildfire,General Medical and Surgical Hospitals,0.3051948051948052,0.21428571428571427
+Wildfire: San Francisco,Wildfire,General Merchandise Stores,0.14106583072100312,0.09090909090909091
+Wildfire: San Francisco,Wildfire,Grocery Stores,0.2607282184655397,0.26527958387516254
+Wildfire: San Francisco,Wildfire,Grocery and Farm Product Raw Material Supplies,0.3815028901734104,0.2658959537572254
+Wildfire: San Francisco,Wildfire,Health and Personal Care Stores,0.23706896551724138,0.20474137931034483
+Wildfire: San Francisco,Wildfire,Heavy Industries,0.3088235294117647,0.3161764705882353
+Wildfire: San Francisco,Wildfire,Individual and Family Services,0.3230769230769231,0.5384615384615384
+Wildfire: San Francisco,Wildfire,"Insurance, Funds, and Trusts",0.2946859903381642,0.4251207729468599
+Wildfire: San Francisco,Wildfire,"Jewelry, Luggage, and Leather Goods Stores",0.33181818181818185,0.32045454545454544
+Wildfire: San Francisco,Wildfire,"Junior Colleges, Colleges, Universities, and Professional Schools",0.27044025157232704,0.44025157232704404
+Wildfire: San Francisco,Wildfire,"Justice, Public Order, Executive, Legislative, and Other General Government Support",0.32441471571906355,0.3177257525083612
+Wildfire: San Francisco,Wildfire,Legal and Accounting Services,0.275,0.325
+Wildfire: San Francisco,Wildfire,Lessors of Real Estate,0.16985138004246284,0.14012738853503184
+Wildfire: San Francisco,Wildfire,Light Industries,0.358974358974359,0.3974358974358974
+Wildfire: San Francisco,Wildfire,Management of Companies and Enterprises,0.25663716814159293,0.30973451327433627
+Wildfire: San Francisco,Wildfire,"Management, Scientific, Technical, and Design Services",,
+Wildfire: San Francisco,Wildfire,Medical and Diagnostic Laboratories,0.4,0.3142857142857143
+Wildfire: San Francisco,Wildfire,Nondepository Credit Intermediation,0.2608695652173913,0.43478260869565216
+Wildfire: San Francisco,Wildfire,Nursing Care Facilities (Skilled Nursing Facilities),0.296551724137931,0.3103448275862069
+Wildfire: San Francisco,Wildfire,"Office Supplies, Stationery, and Gift Stores",0.2983425414364641,0.2983425414364641
+Wildfire: San Francisco,Wildfire,Offices of Dentists,0.32248803827751193,0.36363636363636365
+Wildfire: San Francisco,Wildfire,Offices of Other Health Practitioners,0.3302540415704388,0.3377598152424942
+Wildfire: San Francisco,Wildfire,Offices of Physicians,0.31977559607293127,0.3267882187938289
+Wildfire: San Francisco,Wildfire,Other Information Services,0.3860294117647059,0.4227941176470588
+Wildfire: San Francisco,Wildfire,"Outpatient Care Centers, Home Health Care Services, and Other Ambulatory Health Care Services",0.36056338028169016,0.3436619718309859
+Wildfire: San Francisco,Wildfire,"Parks, Recreational Camps, Museums, Historical Sites, and Similar Institutions",0.31463009143807147,0.37281795511221943
+Wildfire: San Francisco,Wildfire,Performing Arts Companies and Motion Picture Theaters,0.30978260869565216,0.34782608695652173
+Wildfire: San Francisco,Wildfire,Personal and Household Goods Repair and Maintenance,0.3113207547169811,0.3160377358490566
+Wildfire: San Francisco,Wildfire,Personal and Laundry Services,0.3448979591836735,0.33163265306122447
+Wildfire: San Francisco,Wildfire,"Real Estate Agents and Brokers, and Rental and Leasing Services",0.30536130536130535,0.34498834498834496
+Wildfire: San Francisco,Wildfire,"Religious, Grantmaking, Civic, Professional, and Similar Organizations",0.29742473703300687,0.34892999637286903
+Wildfire: San Francisco,Wildfire,Restaurants and Other Eating Places,0.29927980794878634,0.25920245398773006
+Wildfire: San Francisco,Wildfire,"Securities, Commodity Contracts, and Other Financial Investments and Related Activities",0.38028169014084506,0.4084507042253521
+Wildfire: San Francisco,Wildfire,"Sound Recording Industries, Broadcasting (except Internet) and Telecommunications",0.31092436974789917,0.33613445378151263
+Wildfire: San Francisco,Wildfire,Specialty Food Stores,0.3160621761658031,0.3298791018998273
+Wildfire: San Francisco,Wildfire,Specialty Hospitals,0.3469387755102041,0.3163265306122449
+Wildfire: San Francisco,Wildfire,"Spectator Sports, Sports Facilities, and Other Recreation Industries",0.30303030303030304,0.30099067599067597
+Wildfire: San Francisco,Wildfire,"Sporting Goods, Hobby, and Musical Instrument Stores",0.3188539741219963,0.28650646950092423
+Wildfire: San Francisco,Wildfire,Technical and Trade Schools,0.27350427350427353,0.3504273504273504
+Wildfire: San Francisco,Wildfire,Transportation and Warehousing,0.2860520094562648,0.30260047281323876
+Wildfire: San Francisco,Wildfire,"Traveler Arrangement, Reservation and Accommodation",0.289875173370319,0.26768377253814146
+Wildfire: San Francisco,Wildfire,Used Merchandise Stores and Other Miscellaneous Store Retailers,0.3004081632653061,0.26612244897959186
+Wildfire: Sacramento,Wildfire,Activities Related to Credit Intermediation,0.26506024096385544,0.3614457831325301
+Wildfire: Sacramento,Wildfire,"Administration of Public Programs, Space Research, National Security and International Affairs",0.1875,0.28125
+Wildfire: Sacramento,Wildfire,Administrative and Support Services,0.35,0.55
+Wildfire: Sacramento,Wildfire,"Advertising, Public Relations, and Other Services",0.36923076923076925,0.3384615384615385
+Wildfire: Sacramento,Wildfire,Automobile Dealers,0.32935560859188545,0.3317422434367542
+Wildfire: Sacramento,Wildfire,"Automotive Parts, Accessories, and Tire Stores",0.2928416485900217,0.25379609544468545
+Wildfire: Sacramento,Wildfire,Automotive Repair and Maintenance,0.28378378378378377,0.3783783783783784
+Wildfire: Sacramento,Wildfire,"Beer, Wine, and Distilled Alcoholic Beverage Supplies",0.3391304347826087,0.3130434782608696
+Wildfire: Sacramento,Wildfire,"Beer, Wine, and Liquor Stores",0.3057324840764331,0.27388535031847133
+Wildfire: Sacramento,Wildfire,Book Stores and News Dealers,0.3333333333333333,0.25555555555555554
+Wildfire: Sacramento,Wildfire,Child Day Care Services,0.33117932148626816,0.3974151857835218
+Wildfire: Sacramento,Wildfire,Clothing and Shoe Stores,0.23076923076923078,0.14423076923076922
+Wildfire: Sacramento,Wildfire,"Community Food and Housing, and Emergency and Other Relief Services",0.3,0.2
+Wildfire: Sacramento,Wildfire,"Construction, Utilities and Waste Management",0.2722222222222222,0.2833333333333333
+Wildfire: Sacramento,Wildfire,Continuing Care Retirement Communities and Other Residential Care Facilities,0.3458646616541353,0.39097744360902253
+Wildfire: Sacramento,Wildfire,"Data Processing, Hosting, and Related Services",,
+Wildfire: Sacramento,Wildfire,Depository Credit Intermediation,0.3132530120481928,0.30120481927710846
+Wildfire: Sacramento,Wildfire,Drinking Places (Alcoholic Beverages),0.3163265306122449,0.2619047619047619
+Wildfire: Sacramento,Wildfire,Electronic and Precision Equipment Repair and Maintenance,0.38,0.36
+Wildfire: Sacramento,Wildfire,Electronics and Appliance Stores,0.34684684684684686,0.26576576576576577
+Wildfire: Sacramento,Wildfire,Elementary and Secondary Schools,0.2816326530612245,0.5687074829931973
+Wildfire: Sacramento,Wildfire,"Florists, Lawn and Garden Equipment and Supplies Stores",0.3208955223880597,0.3208955223880597
+Wildfire: Sacramento,Wildfire,Furniture and Home Furnishing Stores,0.2792452830188679,0.2490566037735849
+Wildfire: Sacramento,Wildfire,Gasoline Stations,0.2549295774647887,0.2295774647887324
+Wildfire: Sacramento,Wildfire,General Medical and Surgical Hospitals,0.2459016393442623,0.13114754098360656
+Wildfire: Sacramento,Wildfire,General Merchandise Stores,0.1618705035971223,0.07553956834532374
+Wildfire: Sacramento,Wildfire,Grocery Stores,0.2862903225806452,0.27553763440860213
+Wildfire: Sacramento,Wildfire,Grocery and Farm Product Raw Material Supplies,0.359375,0.265625
+Wildfire: Sacramento,Wildfire,Health and Personal Care Stores,0.26990291262135924,0.19029126213592232
+Wildfire: Sacramento,Wildfire,Heavy Industries,0.40625,0.3854166666666667
+Wildfire: Sacramento,Wildfire,Individual and Family Services,0.34210526315789475,0.47368421052631576
+Wildfire: Sacramento,Wildfire,"Insurance, Funds, and Trusts",0.2983425414364641,0.3314917127071823
+Wildfire: Sacramento,Wildfire,"Jewelry, Luggage, and Leather Goods Stores",0.3356643356643357,0.27972027972027974
+Wildfire: Sacramento,Wildfire,"Junior Colleges, Colleges, Universities, and Professional Schools",0.25925925925925924,0.5432098765432098
+Wildfire: Sacramento,Wildfire,"Justice, Public Order, Executive, Legislative, and Other General Government Support",0.3395061728395062,0.345679012345679
+Wildfire: Sacramento,Wildfire,Legal and Accounting Services,0.35294117647058826,0.29411764705882354
+Wildfire: Sacramento,Wildfire,Lessors of Real Estate,0.18662952646239556,0.17270194986072424
+Wildfire: Sacramento,Wildfire,Light Industries,0.37142857142857144,0.34285714285714286
+Wildfire: Sacramento,Wildfire,Management of Companies and Enterprises,0.3333333333333333,0.4
+Wildfire: Sacramento,Wildfire,"Management, Scientific, Technical, and Design Services",,
+Wildfire: Sacramento,Wildfire,Medical and Diagnostic Laboratories,0.3333333333333333,0.42857142857142855
+Wildfire: Sacramento,Wildfire,Nondepository Credit Intermediation,0.3333333333333333,0.2222222222222222
+Wildfire: Sacramento,Wildfire,Nursing Care Facilities (Skilled Nursing Facilities),0.2833333333333333,0.15
+Wildfire: Sacramento,Wildfire,"Office Supplies, Stationery, and Gift Stores",0.3235294117647059,0.3352941176470588
+Wildfire: Sacramento,Wildfire,Offices of Dentists,0.38221528861154447,0.37597503900156004
+Wildfire: Sacramento,Wildfire,Offices of Other Health Practitioners,0.3528009535160906,0.3730631704410012
+Wildfire: Sacramento,Wildfire,Offices of Physicians,0.35194585448392557,0.3248730964467005
+Wildfire: Sacramento,Wildfire,Other Information Services,0.328125,0.390625
+Wildfire: Sacramento,Wildfire,"Outpatient Care Centers, Home Health Care Services, and Other Ambulatory Health Care Services",0.2926829268292683,0.35365853658536583
+Wildfire: Sacramento,Wildfire,"Parks, Recreational Camps, Museums, Historical Sites, and Similar Institutions",0.3023255813953488,0.4263565891472868
+Wildfire: Sacramento,Wildfire,Performing Arts Companies and Motion Picture Theaters,0.22413793103448276,0.22413793103448276
+Wildfire: Sacramento,Wildfire,Personal and Household Goods Repair and Maintenance,0.3783783783783784,0.4189189189189189
+Wildfire: Sacramento,Wildfire,Personal and Laundry Services,0.3045977011494253,0.32375478927203066
+Wildfire: Sacramento,Wildfire,"Real Estate Agents and Brokers, and Rental and Leasing Services",0.2996845425867508,0.3280757097791798
+Wildfire: Sacramento,Wildfire,"Religious, Grantmaking, Civic, Professional, and Similar Organizations",0.3047619047619048,0.3706959706959707
+Wildfire: Sacramento,Wildfire,Restaurants and Other Eating Places,0.28708473974062887,0.23343400248712026
+Wildfire: Sacramento,Wildfire,"Securities, Commodity Contracts, and Other Financial Investments and Related Activities",0.45121951219512196,0.43902439024390244
+Wildfire: Sacramento,Wildfire,"Sound Recording Industries, Broadcasting (except Internet) and Telecommunications",0.4142857142857143,0.34285714285714286
+Wildfire: Sacramento,Wildfire,Specialty Food Stores,0.2985781990521327,0.2843601895734597
+Wildfire: Sacramento,Wildfire,Specialty Hospitals,0.3235294117647059,0.3088235294117647
+Wildfire: Sacramento,Wildfire,"Spectator Sports, Sports Facilities, and Other Recreation Industries",0.290625,0.2796875
+Wildfire: Sacramento,Wildfire,"Sporting Goods, Hobby, and Musical Instrument Stores",0.30868761552680224,0.24029574861367836
+Wildfire: Sacramento,Wildfire,Technical and Trade Schools,0.3645320197044335,0.4039408866995074
+Wildfire: Sacramento,Wildfire,Transportation and Warehousing,0.2801724137931034,0.2974137931034483
+Wildfire: Sacramento,Wildfire,"Traveler Arrangement, Reservation and Accommodation",0.2921686746987952,0.29518072289156627
+Wildfire: Sacramento,Wildfire,Used Merchandise Stores and Other Miscellaneous Store Retailers,0.2837465564738292,0.2699724517906336
+Hurricane: Miami,Hurricane,Activities Related to Credit Intermediation,0.3333333333333333,0.31666666666666665
+Hurricane: Miami,Hurricane,"Administration of Public Programs, Space Research, National Security and International Affairs",0.34615384615384615,0.40384615384615385
+Hurricane: Miami,Hurricane,Administrative and Support Services,0.375,0.4583333333333333
+Hurricane: Miami,Hurricane,"Advertising, Public Relations, and Other Services",0.3798449612403101,0.32558139534883723
+Hurricane: Miami,Hurricane,Automobile Dealers,0.3560864618885097,0.31399317406143346
+Hurricane: Miami,Hurricane,"Automotive Parts, Accessories, and Tire Stores",0.3014586709886548,0.32576985413290116
+Hurricane: Miami,Hurricane,Automotive Repair and Maintenance,0.47368421052631576,0.39473684210526316
+Hurricane: Miami,Hurricane,"Beer, Wine, and Distilled Alcoholic Beverage Supplies",0.5098039215686274,0.43137254901960786
+Hurricane: Miami,Hurricane,"Beer, Wine, and Liquor Stores",0.31438127090301005,0.2809364548494983
+Hurricane: Miami,Hurricane,Book Stores and News Dealers,0.3391304347826087,0.3565217391304348
+Hurricane: Miami,Hurricane,Child Day Care Services,0.3351449275362319,0.3496376811594203
+Hurricane: Miami,Hurricane,Clothing and Shoe Stores,0.25487012987012986,0.2012987012987013
+Hurricane: Miami,Hurricane,"Community Food and Housing, and Emergency and Other Relief Services",0.21875,0.21875
+Hurricane: Miami,Hurricane,"Construction, Utilities and Waste Management",0.29832935560859186,0.3126491646778043
+Hurricane: Miami,Hurricane,Continuing Care Retirement Communities and Other Residential Care Facilities,0.3225806451612903,0.5161290322580645
+Hurricane: Miami,Hurricane,"Data Processing, Hosting, and Related Services",0.3793103448275862,0.3793103448275862
+Hurricane: Miami,Hurricane,Depository Credit Intermediation,0.34880239520958084,0.32335329341317365
+Hurricane: Miami,Hurricane,Drinking Places (Alcoholic Beverages),0.34923076923076923,0.33692307692307694
+Hurricane: Miami,Hurricane,Electronic and Precision Equipment Repair and Maintenance,0.2857142857142857,0.2987012987012987
+Hurricane: Miami,Hurricane,Electronics and Appliance Stores,0.32628797886393657,0.3474240422721268
+Hurricane: Miami,Hurricane,Elementary and Secondary Schools,0.2752912323727774,0.404659717964439
+Hurricane: Miami,Hurricane,"Florists, Lawn and Garden Equipment and Supplies Stores",0.36271186440677966,0.3152542372881356
+Hurricane: Miami,Hurricane,Furniture and Home Furnishing Stores,0.31408450704225355,0.2859154929577465
+Hurricane: Miami,Hurricane,Gasoline Stations,0.2348586810228802,0.20995962314939434
+Hurricane: Miami,Hurricane,General Medical and Surgical Hospitals,0.2980132450331126,0.2582781456953642
+Hurricane: Miami,Hurricane,General Merchandise Stores,0.16375838926174496,0.10604026845637583
+Hurricane: Miami,Hurricane,Grocery Stores,0.21805555555555556,0.21736111111111112
+Hurricane: Miami,Hurricane,Grocery and Farm Product Raw Material Supplies,0.3277310924369748,0.37815126050420167
+Hurricane: Miami,Hurricane,Health and Personal Care Stores,0.26073926073926074,0.24025974025974026
+Hurricane: Miami,Hurricane,Heavy Industries,0.35,0.37
+Hurricane: Miami,Hurricane,Individual and Family Services,0.3148148148148148,0.3333333333333333
+Hurricane: Miami,Hurricane,"Insurance, Funds, and Trusts",0.350561797752809,0.39775280898876403
+Hurricane: Miami,Hurricane,"Jewelry, Luggage, and Leather Goods Stores",0.32688172043010755,0.3311827956989247
+Hurricane: Miami,Hurricane,"Junior Colleges, Colleges, Universities, and Professional Schools",0.3375796178343949,0.3885350318471338
+Hurricane: Miami,Hurricane,"Justice, Public Order, Executive, Legislative, and Other General Government Support",0.3047337278106509,0.3520710059171598
+Hurricane: Miami,Hurricane,Legal and Accounting Services,0.3333333333333333,0.3
+Hurricane: Miami,Hurricane,Lessors of Real Estate,0.1347785108388313,0.12064090480678605
+Hurricane: Miami,Hurricane,Light Industries,0.36129032258064514,0.38064516129032255
+Hurricane: Miami,Hurricane,Management of Companies and Enterprises,0.358695652173913,0.5108695652173914
+Hurricane: Miami,Hurricane,"Management, Scientific, Technical, and Design Services",,
+Hurricane: Miami,Hurricane,Medical and Diagnostic Laboratories,0.35443037974683544,0.4050632911392405
+Hurricane: Miami,Hurricane,Nondepository Credit Intermediation,0.32608695652173914,0.3695652173913043
+Hurricane: Miami,Hurricane,Nursing Care Facilities (Skilled Nursing Facilities),0.32857142857142857,0.32857142857142857
+Hurricane: Miami,Hurricane,"Office Supplies, Stationery, and Gift Stores",0.31092436974789917,0.35294117647058826
+Hurricane: Miami,Hurricane,Offices of Dentists,0.32344497607655504,0.35311004784688993
+Hurricane: Miami,Hurricane,Offices of Other Health Practitioners,0.3402898550724638,0.36869565217391304
+Hurricane: Miami,Hurricane,Offices of Physicians,0.3448773448773449,0.37518037518037517
+Hurricane: Miami,Hurricane,Other Information Services,0.3181818181818182,0.625
+Hurricane: Miami,Hurricane,"Outpatient Care Centers, Home Health Care Services, and Other Ambulatory Health Care Services",0.34980237154150196,0.3675889328063241
+Hurricane: Miami,Hurricane,"Parks, Recreational Camps, Museums, Historical Sites, and Similar Institutions",0.3055681303757356,0.28564961521050247
+Hurricane: Miami,Hurricane,Performing Arts Companies and Motion Picture Theaters,0.3163265306122449,0.30612244897959184
+Hurricane: Miami,Hurricane,Personal and Household Goods Repair and Maintenance,0.381294964028777,0.35251798561151076
+Hurricane: Miami,Hurricane,Personal and Laundry Services,0.35480859010270777,0.3464052287581699
+Hurricane: Miami,Hurricane,"Real Estate Agents and Brokers, and Rental and Leasing Services",0.3627797408716137,0.3745583038869258
+Hurricane: Miami,Hurricane,"Religious, Grantmaking, Civic, Professional, and Similar Organizations",0.3289545703338807,0.35002736726874656
+Hurricane: Miami,Hurricane,Restaurants and Other Eating Places,0.28274647887323945,0.2585387323943662
+Hurricane: Miami,Hurricane,"Securities, Commodity Contracts, and Other Financial Investments and Related Activities",0.3298429319371728,0.3612565445026178
+Hurricane: Miami,Hurricane,"Sound Recording Industries, Broadcasting (except Internet) and Telecommunications",0.26245847176079734,0.2857142857142857
+Hurricane: Miami,Hurricane,Specialty Food Stores,0.3469785575048733,0.34307992202729043
+Hurricane: Miami,Hurricane,Specialty Hospitals,0.3680297397769517,0.379182156133829
+Hurricane: Miami,Hurricane,"Spectator Sports, Sports Facilities, and Other Recreation Industries",0.2894385026737968,0.28643048128342247
+Hurricane: Miami,Hurricane,"Sporting Goods, Hobby, and Musical Instrument Stores",0.3129411764705882,0.29411764705882354
+Hurricane: Miami,Hurricane,Technical and Trade Schools,0.32929782082324455,0.36561743341404357
+Hurricane: Miami,Hurricane,Transportation and Warehousing,0.32656514382402707,0.38578680203045684
+Hurricane: Miami,Hurricane,"Traveler Arrangement, Reservation and Accommodation",0.3311331133113311,0.33003300330033003
+Hurricane: Miami,Hurricane,Used Merchandise Stores and Other Miscellaneous Store Retailers,0.28021248339973437,0.2596281540504648
+Hurricane: Tampa,Hurricane,Activities Related to Credit Intermediation,0.3064516129032258,0.25806451612903225
+Hurricane: Tampa,Hurricane,"Administration of Public Programs, Space Research, National Security and International Affairs",0.38461538461538464,0.34615384615384615
+Hurricane: Tampa,Hurricane,Administrative and Support Services,0.17647058823529413,0.47058823529411764
+Hurricane: Tampa,Hurricane,"Advertising, Public Relations, and Other Services",0.3125,0.375
+Hurricane: Tampa,Hurricane,Automobile Dealers,0.3833718244803695,0.3579676674364896
+Hurricane: Tampa,Hurricane,"Automotive Parts, Accessories, and Tire Stores",0.3310626702997275,0.3228882833787466
+Hurricane: Tampa,Hurricane,Automotive Repair and Maintenance,0.33043478260869563,0.3652173913043478
+Hurricane: Tampa,Hurricane,"Beer, Wine, and Distilled Alcoholic Beverage Supplies",0.3815789473684211,0.4342105263157895
+Hurricane: Tampa,Hurricane,"Beer, Wine, and Liquor Stores",0.2695035460992908,0.22695035460992907
+Hurricane: Tampa,Hurricane,Book Stores and News Dealers,0.2222222222222222,0.2777777777777778
+Hurricane: Tampa,Hurricane,Child Day Care Services,0.3072100313479624,0.38087774294670845
+Hurricane: Tampa,Hurricane,Clothing and Shoe Stores,0.23232323232323232,0.18181818181818182
+Hurricane: Tampa,Hurricane,"Community Food and Housing, and Emergency and Other Relief Services",0.35714285714285715,0.5
+Hurricane: Tampa,Hurricane,"Construction, Utilities and Waste Management",0.26382978723404255,0.2297872340425532
+Hurricane: Tampa,Hurricane,Continuing Care Retirement Communities and Other Residential Care Facilities,0.2916666666666667,0.375
+Hurricane: Tampa,Hurricane,"Data Processing, Hosting, and Related Services",0.6,0.8
+Hurricane: Tampa,Hurricane,Depository Credit Intermediation,0.28878281622911695,0.324582338902148
+Hurricane: Tampa,Hurricane,Drinking Places (Alcoholic Beverages),0.34156378600823045,0.31275720164609055
+Hurricane: Tampa,Hurricane,Electronic and Precision Equipment Repair and Maintenance,0.352112676056338,0.3380281690140845
+Hurricane: Tampa,Hurricane,Electronics and Appliance Stores,0.33112582781456956,0.31788079470198677
+Hurricane: Tampa,Hurricane,Elementary and Secondary Schools,0.2865707434052758,0.49160671462829736
+Hurricane: Tampa,Hurricane,"Florists, Lawn and Garden Equipment and Supplies Stores",0.36363636363636365,0.2840909090909091
+Hurricane: Tampa,Hurricane,Furniture and Home Furnishing Stores,0.2834890965732087,0.26479750778816197
+Hurricane: Tampa,Hurricane,Gasoline Stations,0.23076923076923078,0.2076923076923077
+Hurricane: Tampa,Hurricane,General Medical and Surgical Hospitals,0.3364485981308411,0.18691588785046728
+Hurricane: Tampa,Hurricane,General Merchandise Stores,0.1452991452991453,0.08717948717948718
+Hurricane: Tampa,Hurricane,Grocery Stores,0.244140625,0.216796875
+Hurricane: Tampa,Hurricane,Grocery and Farm Product Raw Material Supplies,0.3013698630136986,0.3424657534246575
+Hurricane: Tampa,Hurricane,Health and Personal Care Stores,0.2618816682832202,0.23278370514064015
+Hurricane: Tampa,Hurricane,Heavy Industries,0.41578947368421054,0.39473684210526316
+Hurricane: Tampa,Hurricane,Individual and Family Services,0.234375,0.4375
+Hurricane: Tampa,Hurricane,"Insurance, Funds, and Trusts",0.38022813688212925,0.40304182509505704
+Hurricane: Tampa,Hurricane,"Jewelry, Luggage, and Leather Goods Stores",0.3192771084337349,0.30120481927710846
+Hurricane: Tampa,Hurricane,"Junior Colleges, Colleges, Universities, and Professional Schools",0.35064935064935066,0.36363636363636365
+Hurricane: Tampa,Hurricane,"Justice, Public Order, Executive, Legislative, and Other General Government Support",0.2914285714285714,0.28
+Hurricane: Tampa,Hurricane,Legal and Accounting Services,0.2857142857142857,0.21428571428571427
+Hurricane: Tampa,Hurricane,Lessors of Real Estate,0.1736930860033727,0.12647554806070826
+Hurricane: Tampa,Hurricane,Light Industries,0.3697478991596639,0.3949579831932773
+Hurricane: Tampa,Hurricane,Management of Companies and Enterprises,0.4576271186440678,0.3389830508474576
+Hurricane: Tampa,Hurricane,"Management, Scientific, Technical, and Design Services",,
+Hurricane: Tampa,Hurricane,Medical and Diagnostic Laboratories,0.4393939393939394,0.48484848484848486
+Hurricane: Tampa,Hurricane,Nondepository Credit Intermediation,0.39285714285714285,0.35714285714285715
+Hurricane: Tampa,Hurricane,Nursing Care Facilities (Skilled Nursing Facilities),0.32558139534883723,0.3643410852713178
+Hurricane: Tampa,Hurricane,"Office Supplies, Stationery, and Gift Stores",0.30120481927710846,0.3433734939759036
+Hurricane: Tampa,Hurricane,Offices of Dentists,0.31955922865013775,0.37327823691460055
+Hurricane: Tampa,Hurricane,Offices of Other Health Practitioners,0.337782340862423,0.3459958932238193
+Hurricane: Tampa,Hurricane,Offices of Physicians,0.3492647058823529,0.35018382352941174
+Hurricane: Tampa,Hurricane,Other Information Services,0.4166666666666667,0.6875
+Hurricane: Tampa,Hurricane,"Outpatient Care Centers, Home Health Care Services, and Other Ambulatory Health Care Services",0.3522727272727273,0.3977272727272727
+Hurricane: Tampa,Hurricane,"Parks, Recreational Camps, Museums, Historical Sites, and Similar Institutions",0.31022222222222223,0.2986666666666667
+Hurricane: Tampa,Hurricane,Performing Arts Companies and Motion Picture Theaters,0.21428571428571427,0.32142857142857145
+Hurricane: Tampa,Hurricane,Personal and Household Goods Repair and Maintenance,0.32075471698113206,0.37735849056603776
+Hurricane: Tampa,Hurricane,Personal and Laundry Services,0.3493635077793494,0.36916548797736914
+Hurricane: Tampa,Hurricane,"Real Estate Agents and Brokers, and Rental and Leasing Services",0.29684601113172543,0.3747680890538033
+Hurricane: Tampa,Hurricane,"Religious, Grantmaking, Civic, Professional, and Similar Organizations",0.3313373253493014,0.3408183632734531
+Hurricane: Tampa,Hurricane,Restaurants and Other Eating Places,0.27358326068003486,0.253182214472537
+Hurricane: Tampa,Hurricane,"Securities, Commodity Contracts, and Other Financial Investments and Related Activities",0.34408602150537637,0.27956989247311825
+Hurricane: Tampa,Hurricane,"Sound Recording Industries, Broadcasting (except Internet) and Telecommunications",0.38317757009345793,0.4205607476635514
+Hurricane: Tampa,Hurricane,Specialty Food Stores,0.3613138686131387,0.3175182481751825
+Hurricane: Tampa,Hurricane,Specialty Hospitals,0.33519553072625696,0.4134078212290503
+Hurricane: Tampa,Hurricane,"Spectator Sports, Sports Facilities, and Other Recreation Industries",0.3019768234492161,0.2992501704158146
+Hurricane: Tampa,Hurricane,"Sporting Goods, Hobby, and Musical Instrument Stores",0.2965235173824131,0.24335378323108384
+Hurricane: Tampa,Hurricane,Technical and Trade Schools,0.31840796019900497,0.373134328358209
+Hurricane: Tampa,Hurricane,Transportation and Warehousing,0.39768339768339767,0.42084942084942084
+Hurricane: Tampa,Hurricane,"Traveler Arrangement, Reservation and Accommodation",0.3591549295774648,0.352112676056338
+Hurricane: Tampa,Hurricane,Used Merchandise Stores and Other Miscellaneous Store Retailers,0.3060388945752303,0.24974411463664278
+Hurricane: Cape Coral,Hurricane,Activities Related to Credit Intermediation,0.4166666666666667,0.3333333333333333
+Hurricane: Cape Coral,Hurricane,"Administration of Public Programs, Space Research, National Security and International Affairs",0.45454545454545453,0.2727272727272727
+Hurricane: Cape Coral,Hurricane,Administrative and Support Services,,
+Hurricane: Cape Coral,Hurricane,"Advertising, Public Relations, and Other Services",0.4375,0.4375
+Hurricane: Cape Coral,Hurricane,Automobile Dealers,0.36538461538461536,0.4326923076923077
+Hurricane: Cape Coral,Hurricane,"Automotive Parts, Accessories, and Tire Stores",0.30808080808080807,0.3383838383838384
+Hurricane: Cape Coral,Hurricane,Automotive Repair and Maintenance,0.19230769230769232,0.3076923076923077
+Hurricane: Cape Coral,Hurricane,"Beer, Wine, and Distilled Alcoholic Beverage Supplies",0.2727272727272727,0.36363636363636365
+Hurricane: Cape Coral,Hurricane,"Beer, Wine, and Liquor Stores",0.23529411764705882,0.2647058823529412
+Hurricane: Cape Coral,Hurricane,Book Stores and News Dealers,0.2777777777777778,0.3333333333333333
+Hurricane: Cape Coral,Hurricane,Child Day Care Services,0.32142857142857145,0.35714285714285715
+Hurricane: Cape Coral,Hurricane,Clothing and Shoe Stores,0.27522935779816515,0.22935779816513763
+Hurricane: Cape Coral,Hurricane,"Community Food and Housing, and Emergency and Other Relief Services",,
+Hurricane: Cape Coral,Hurricane,"Construction, Utilities and Waste Management",0.3283582089552239,0.3582089552238806
+Hurricane: Cape Coral,Hurricane,Continuing Care Retirement Communities and Other Residential Care Facilities,,
+Hurricane: Cape Coral,Hurricane,Depository Credit Intermediation,0.23423423423423423,0.36036036036036034
+Hurricane: Cape Coral,Hurricane,Drinking Places (Alcoholic Beverages),0.3,0.34444444444444444
+Hurricane: Cape Coral,Hurricane,Electronic and Precision Equipment Repair and Maintenance,0.3125,0.3125
+Hurricane: Cape Coral,Hurricane,Electronics and Appliance Stores,0.3382352941176471,0.29411764705882354
+Hurricane: Cape Coral,Hurricane,Elementary and Secondary Schools,0.23125,0.38125
+Hurricane: Cape Coral,Hurricane,"Florists, Lawn and Garden Equipment and Supplies Stores",0.3125,0.3958333333333333
+Hurricane: Cape Coral,Hurricane,Furniture and Home Furnishing Stores,0.33636363636363636,0.2818181818181818
+Hurricane: Cape Coral,Hurricane,Gasoline Stations,0.2542372881355932,0.1807909604519774
+Hurricane: Cape Coral,Hurricane,General Medical and Surgical Hospitals,0.2777777777777778,0.2777777777777778
+Hurricane: Cape Coral,Hurricane,General Merchandise Stores,0.19230769230769232,0.09615384615384616
+Hurricane: Cape Coral,Hurricane,Grocery Stores,0.25,0.21610169491525424
+Hurricane: Cape Coral,Hurricane,Grocery and Farm Product Raw Material Supplies,0.3333333333333333,0.4666666666666667
+Hurricane: Cape Coral,Hurricane,Health and Personal Care Stores,0.22522522522522523,0.22072072072072071
+Hurricane: Cape Coral,Hurricane,Heavy Industries,0.36363636363636365,0.4727272727272727
+Hurricane: Cape Coral,Hurricane,Individual and Family Services,0.2,0.4
+Hurricane: Cape Coral,Hurricane,"Insurance, Funds, and Trusts",0.22916666666666666,0.3958333333333333
+Hurricane: Cape Coral,Hurricane,"Jewelry, Luggage, and Leather Goods Stores",0.23636363636363636,0.2727272727272727
+Hurricane: Cape Coral,Hurricane,"Junior Colleges, Colleges, Universities, and Professional Schools",,
+Hurricane: Cape Coral,Hurricane,"Justice, Public Order, Executive, Legislative, and Other General Government Support",0.3125,0.5
+Hurricane: Cape Coral,Hurricane,Legal and Accounting Services,,
+Hurricane: Cape Coral,Hurricane,Lessors of Real Estate,0.1781609195402299,0.14942528735632185
+Hurricane: Cape Coral,Hurricane,Light Industries,0.4117647058823529,0.5
+Hurricane: Cape Coral,Hurricane,Management of Companies and Enterprises,0.2727272727272727,0.45454545454545453
+Hurricane: Cape Coral,Hurricane,"Management, Scientific, Technical, and Design Services",,
+Hurricane: Cape Coral,Hurricane,Medical and Diagnostic Laboratories,0.26666666666666666,0.4666666666666667
+Hurricane: Cape Coral,Hurricane,Nondepository Credit Intermediation,,
+Hurricane: Cape Coral,Hurricane,Nursing Care Facilities (Skilled Nursing Facilities),0.5833333333333334,0.5416666666666666
+Hurricane: Cape Coral,Hurricane,"Office Supplies, Stationery, and Gift Stores",0.2682926829268293,0.2926829268292683
+Hurricane: Cape Coral,Hurricane,Offices of Dentists,0.3235294117647059,0.36764705882352944
+Hurricane: Cape Coral,Hurricane,Offices of Other Health Practitioners,0.273972602739726,0.3470319634703196
+Hurricane: Cape Coral,Hurricane,Offices of Physicians,0.3498233215547703,0.37809187279151946
+Hurricane: Cape Coral,Hurricane,Other Information Services,0.46153846153846156,0.46153846153846156
+Hurricane: Cape Coral,Hurricane,"Outpatient Care Centers, Home Health Care Services, and Other Ambulatory Health Care Services",0.3050847457627119,0.4406779661016949
+Hurricane: Cape Coral,Hurricane,"Parks, Recreational Camps, Museums, Historical Sites, and Similar Institutions",0.32806324110671936,0.34782608695652173
+Hurricane: Cape Coral,Hurricane,Performing Arts Companies and Motion Picture Theaters,0.3333333333333333,0.4
+Hurricane: Cape Coral,Hurricane,Personal and Household Goods Repair and Maintenance,0.08333333333333333,0.4166666666666667
+Hurricane: Cape Coral,Hurricane,Personal and Laundry Services,0.3167701863354037,0.39751552795031053
+Hurricane: Cape Coral,Hurricane,"Real Estate Agents and Brokers, and Rental and Leasing Services",0.2962962962962963,0.38271604938271603
+Hurricane: Cape Coral,Hurricane,"Religious, Grantmaking, Civic, Professional, and Similar Organizations",0.2360097323600973,0.30413625304136255
+Hurricane: Cape Coral,Hurricane,Restaurants and Other Eating Places,0.26410835214446954,0.23325808878856283
+Hurricane: Cape Coral,Hurricane,"Securities, Commodity Contracts, and Other Financial Investments and Related Activities",0.2692307692307692,0.4230769230769231
+Hurricane: Cape Coral,Hurricane,"Sound Recording Industries, Broadcasting (except Internet) and Telecommunications",0.25,0.15
+Hurricane: Cape Coral,Hurricane,Specialty Food Stores,0.3225806451612903,0.3225806451612903
+Hurricane: Cape Coral,Hurricane,Specialty Hospitals,0.2916666666666667,0.22916666666666666
+Hurricane: Cape Coral,Hurricane,"Spectator Sports, Sports Facilities, and Other Recreation Industries",0.29923273657289,0.2864450127877238
+Hurricane: Cape Coral,Hurricane,"Sporting Goods, Hobby, and Musical Instrument Stores",0.25196850393700787,0.3228346456692913
+Hurricane: Cape Coral,Hurricane,Technical and Trade Schools,0.2682926829268293,0.2926829268292683
+Hurricane: Cape Coral,Hurricane,Transportation and Warehousing,0.25,0.2647058823529412
+Hurricane: Cape Coral,Hurricane,"Traveler Arrangement, Reservation and Accommodation",0.37410071942446044,0.460431654676259
+Hurricane: Cape Coral,Hurricane,Used Merchandise Stores and Other Miscellaneous Store Retailers,0.27555555555555555,0.24444444444444444
+Hurricane: Sarasota,Hurricane,Activities Related to Credit Intermediation,,
+Hurricane: Sarasota,Hurricane,"Administration of Public Programs, Space Research, National Security and International Affairs",,
+Hurricane: Sarasota,Hurricane,Administrative and Support Services,,
+Hurricane: Sarasota,Hurricane,"Advertising, Public Relations, and Other Services",0.37142857142857144,0.5142857142857142
+Hurricane: Sarasota,Hurricane,Automobile Dealers,0.3706896551724138,0.4224137931034483
+Hurricane: Sarasota,Hurricane,"Automotive Parts, Accessories, and Tire Stores",0.34328358208955223,0.39800995024875624
+Hurricane: Sarasota,Hurricane,Automotive Repair and Maintenance,0.5555555555555556,0.3333333333333333
+Hurricane: Sarasota,Hurricane,"Beer, Wine, and Distilled Alcoholic Beverage Supplies",0.1875,0.3125
+Hurricane: Sarasota,Hurricane,"Beer, Wine, and Liquor Stores",0.20512820512820512,0.23076923076923078
+Hurricane: Sarasota,Hurricane,Book Stores and News Dealers,0.29411764705882354,0.35294117647058826
+Hurricane: Sarasota,Hurricane,Child Day Care Services,0.2789115646258503,0.35374149659863946
+Hurricane: Sarasota,Hurricane,Clothing and Shoe Stores,0.30864197530864196,0.20987654320987653
+Hurricane: Sarasota,Hurricane,"Community Food and Housing, and Emergency and Other Relief Services",,
+Hurricane: Sarasota,Hurricane,"Construction, Utilities and Waste Management",0.35064935064935066,0.2597402597402597
+Hurricane: Sarasota,Hurricane,Continuing Care Retirement Communities and Other Residential Care Facilities,0.2,0.4
+Hurricane: Sarasota,Hurricane,"Data Processing, Hosting, and Related Services",,
+Hurricane: Sarasota,Hurricane,Depository Credit Intermediation,0.4014084507042254,0.36619718309859156
+Hurricane: Sarasota,Hurricane,Drinking Places (Alcoholic Beverages),0.39805825242718446,0.4174757281553398
+Hurricane: Sarasota,Hurricane,Electronic and Precision Equipment Repair and Maintenance,0.3333333333333333,0.23809523809523808
+Hurricane: Sarasota,Hurricane,Electronics and Appliance Stores,0.41975308641975306,0.3950617283950617
+Hurricane: Sarasota,Hurricane,Elementary and Secondary Schools,0.2356020942408377,0.450261780104712
+Hurricane: Sarasota,Hurricane,"Florists, Lawn and Garden Equipment and Supplies Stores",0.3137254901960784,0.29411764705882354
+Hurricane: Sarasota,Hurricane,Furniture and Home Furnishing Stores,0.27205882352941174,0.29411764705882354
+Hurricane: Sarasota,Hurricane,Gasoline Stations,0.22279792746113988,0.18134715025906736
+Hurricane: Sarasota,Hurricane,General Medical and Surgical Hospitals,0.19230769230769232,0.2692307692307692
+Hurricane: Sarasota,Hurricane,General Merchandise Stores,0.0958904109589041,0.07534246575342465
+Hurricane: Sarasota,Hurricane,Grocery Stores,0.22784810126582278,0.2109704641350211
+Hurricane: Sarasota,Hurricane,Grocery and Farm Product Raw Material Supplies,0.3076923076923077,0.23076923076923078
+Hurricane: Sarasota,Hurricane,Health and Personal Care Stores,0.25,0.2245762711864407
+Hurricane: Sarasota,Hurricane,Heavy Industries,0.3333333333333333,0.40476190476190477
+Hurricane: Sarasota,Hurricane,Individual and Family Services,0.5294117647058824,0.5294117647058824
+Hurricane: Sarasota,Hurricane,"Insurance, Funds, and Trusts",0.2982456140350877,0.3508771929824561
+Hurricane: Sarasota,Hurricane,"Jewelry, Luggage, and Leather Goods Stores",0.43478260869565216,0.34782608695652173
+Hurricane: Sarasota,Hurricane,"Junior Colleges, Colleges, Universities, and Professional Schools",0.15789473684210525,0.2631578947368421
+Hurricane: Sarasota,Hurricane,"Justice, Public Order, Executive, Legislative, and Other General Government Support",0.32075471698113206,0.4339622641509434
+Hurricane: Sarasota,Hurricane,Legal and Accounting Services,,
+Hurricane: Sarasota,Hurricane,Lessors of Real Estate,0.16091954022988506,0.15517241379310345
+Hurricane: Sarasota,Hurricane,Light Industries,0.2727272727272727,0.3333333333333333
+Hurricane: Sarasota,Hurricane,Management of Companies and Enterprises,0.5833333333333334,0.4166666666666667
+Hurricane: Sarasota,Hurricane,"Management, Scientific, Technical, and Design Services",,
+Hurricane: Sarasota,Hurricane,Medical and Diagnostic Laboratories,0.6923076923076923,0.6923076923076923
+Hurricane: Sarasota,Hurricane,Nondepository Credit Intermediation,,
+Hurricane: Sarasota,Hurricane,Nursing Care Facilities (Skilled Nursing Facilities),0.46808510638297873,0.425531914893617
+Hurricane: Sarasota,Hurricane,"Office Supplies, Stationery, and Gift Stores",0.3382352941176471,0.3382352941176471
+Hurricane: Sarasota,Hurricane,Offices of Dentists,0.36082474226804123,0.4329896907216495
+Hurricane: Sarasota,Hurricane,Offices of Other Health Practitioners,0.3235294117647059,0.34967320261437906
+Hurricane: Sarasota,Hurricane,Offices of Physicians,0.3855932203389831,0.4067796610169492
+Hurricane: Sarasota,Hurricane,Other Information Services,0.5,0.5
+Hurricane: Sarasota,Hurricane,"Outpatient Care Centers, Home Health Care Services, and Other Ambulatory Health Care Services",0.3188405797101449,0.42028985507246375
+Hurricane: Sarasota,Hurricane,"Parks, Recreational Camps, Museums, Historical Sites, and Similar Institutions",0.29620253164556964,0.27341772151898736
+Hurricane: Sarasota,Hurricane,Performing Arts Companies and Motion Picture Theaters,0.3076923076923077,0.5384615384615384
+Hurricane: Sarasota,Hurricane,Personal and Household Goods Repair and Maintenance,0.3,0.4
+Hurricane: Sarasota,Hurricane,Personal and Laundry Services,0.2824858757062147,0.3898305084745763
+Hurricane: Sarasota,Hurricane,"Real Estate Agents and Brokers, and Rental and Leasing Services",0.33587786259541985,0.37404580152671757
+Hurricane: Sarasota,Hurricane,"Religious, Grantmaking, Civic, Professional, and Similar Organizations",0.3273092369477912,0.3433734939759036
+Hurricane: Sarasota,Hurricane,Restaurants and Other Eating Places,0.276332899869961,0.217815344603381
+Hurricane: Sarasota,Hurricane,"Securities, Commodity Contracts, and Other Financial Investments and Related Activities",0.2857142857142857,0.42857142857142855
+Hurricane: Sarasota,Hurricane,"Sound Recording Industries, Broadcasting (except Internet) and Telecommunications",0.29411764705882354,0.29411764705882354
+Hurricane: Sarasota,Hurricane,Specialty Food Stores,0.3194444444444444,0.2638888888888889
+Hurricane: Sarasota,Hurricane,Specialty Hospitals,0.2777777777777778,0.42592592592592593
+Hurricane: Sarasota,Hurricane,"Spectator Sports, Sports Facilities, and Other Recreation Industries",0.23672566371681417,0.2411504424778761
+Hurricane: Sarasota,Hurricane,"Sporting Goods, Hobby, and Musical Instrument Stores",0.25547445255474455,0.30656934306569344
+Hurricane: Sarasota,Hurricane,Technical and Trade Schools,0.35135135135135137,0.35135135135135137
+Hurricane: Sarasota,Hurricane,Transportation and Warehousing,0.4032258064516129,0.46774193548387094
+Hurricane: Sarasota,Hurricane,"Traveler Arrangement, Reservation and Accommodation",0.34074074074074073,0.34074074074074073
+Hurricane: Sarasota,Hurricane,Used Merchandise Stores and Other Miscellaneous Store Retailers,0.2605633802816901,0.2640845070422535
